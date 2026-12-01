@@ -1074,6 +1074,9 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 /* PRODUCTS AND SHOPPING CART */
+
+/* PRODUCTS AND SHARED SHOPPING CART */
+
 const cartProducts = {
   cream: {
     name: "جردن وان کرم سفید",
@@ -1099,37 +1102,89 @@ const cartProducts = {
     name: "کیف پرادا",
     price: 5800000,
     image: "images/women-bag.jpg",
+    sizeId: "",
     hasSize: false
   }
 };
 
-let cart = [];
-try {
-  cart = JSON.parse(localStorage.getItem("rosepina-cart")) || [];
-  if (!Array.isArray(cart)) cart = [];
-} catch (error) {
-  cart = [];
+const SHARED_CART_KEY = "rosepina_shared_cart_v1";
+
+function getSharedCart() {
+  if (window.RosepinaCart) {
+    return window.RosepinaCart.get();
+  }
+
+  try {
+    return JSON.parse(
+      localStorage.getItem(SHARED_CART_KEY) || "[]"
+    );
+  } catch (e) {
+    return [];
+  }
 }
 
+let cart = getSharedCart();
+
 function saveCart() {
-  localStorage.setItem("rosepina-cart", JSON.stringify(cart));
+  if (window.RosepinaCart) {
+    window.RosepinaCart.save(cart);
+  } else {
+    localStorage.setItem(
+      SHARED_CART_KEY,
+      JSON.stringify(cart)
+    );
+  }
+
   renderCart();
 }
 
 function addToCart(id) {
   const product = cartProducts[id];
+
   if (!product) return;
 
   let size = "";
+
   if (product.hasSize) {
     const select = document.getElementById(product.sizeId);
-    if (!select) return;
+
+    if (!select) {
+      alert("لطفاً سایز محصول را انتخاب کنید.");
+      return;
+    }
+
     size = select.value;
+
+    if (!size) {
+      alert("لطفاً سایز محصول را انتخاب کنید.");
+      return;
+    }
   }
 
-  const existing = cart.find(item => item.id === id && item.size === size);
-  if (existing) existing.quantity += 1;
-  else cart.push({id, size, quantity:1});
+  cart = getSharedCart();
+
+  const existing = cart.find(item =>
+    (item.id || item.product) === id &&
+    (item.size || "") === size &&
+    !(item.color || "")
+  );
+
+  if (existing) {
+    existing.quantity =
+      (Number(existing.quantity) || 1) + 1;
+  } else {
+    cart.push({
+      id: id,
+      product: id,
+      name: product.name,
+      size: size,
+      color: "",
+      colorName: "",
+      quantity: 1,
+      price: product.price,
+      image: product.image
+    });
+  }
 
   saveCart();
   openCart();
@@ -1139,32 +1194,51 @@ function renderCart() {
   const container = document.getElementById("cart-items");
   const countElement = document.getElementById("cart-count");
   const totalElement = document.getElementById("cart-total");
-  if (!container || !countElement || !totalElement) return;
 
-  cart = cart.filter(item =>
-    cartProducts[item.id] &&
-    Number.isInteger(item.quantity) &&
-    item.quantity > 0
+  if (!container || !countElement || !totalElement) {
+    return;
+  }
+
+  cart = getSharedCart().filter(item =>
+    item && Number(item.quantity) > 0
   );
 
-  const count = cart.reduce((sum, item) => sum + item.quantity, 0);
-  countElement.textContent = count.toLocaleString("fa-IR");
+  const count = cart.reduce((sum, item) =>
+    sum + (Number(item.quantity) || 0), 0
+  );
+
+  countElement.textContent =
+    count.toLocaleString("fa-IR");
 
   if (!cart.length) {
-    container.innerHTML = '<div class="cart-empty">سبد خرید شما خالی است.</div>';
+    container.innerHTML =
+      '<div class="cart-empty">سبد خرید شما خالی است.</div>';
   } else {
     container.innerHTML = cart.map((item, index) => {
-      const product = cartProducts[item.id];
+      const name =
+        item.name || item.product || item.id || "محصول";
+
+      const price = Number(item.price) || 0;
+      const image = item.image || "";
+      const quantity = Number(item.quantity) || 1;
+
+      const details = [
+        item.size ? "سایز: " + item.size : "",
+        item.colorName || item.color
+          ? "رنگ: " + (item.colorName || item.color)
+          : ""
+      ].filter(Boolean).join(" | ");
+
       return `
         <div class="cart-item">
-          <img src="${product.image}" alt="${product.name}">
+          ${image ? `<img src="${image}" alt="${name}">` : ""}
           <div class="cart-item-info">
-            <strong>${product.name}</strong>
-            <small>${item.size ? "سایز: " + item.size : "بدون انتخاب سایز"}</small>
-            <small>${product.price.toLocaleString("fa-IR")} تومان</small>
+            <strong>${name}</strong>
+            <small>${details || " "}</small>
+            <small>${price.toLocaleString("fa-IR")} تومان</small>
             <div class="cart-quantity">
               <button type="button" onclick="changeQuantity(${index},1)">+</button>
-              <span>${item.quantity.toLocaleString("fa-IR")}</span>
+              <span>${quantity.toLocaleString("fa-IR")}</span>
               <button type="button" onclick="changeQuantity(${index},-1)">−</button>
               <button type="button" class="cart-remove" onclick="removeItem(${index})">حذف</button>
             </div>
@@ -1175,61 +1249,119 @@ function renderCart() {
   }
 
   const total = cart.reduce((sum, item) =>
-    sum + cartProducts[item.id].price * item.quantity, 0
+    sum + (Number(item.price) || 0) *
+    (Number(item.quantity) || 1), 0
   );
-  totalElement.textContent = total.toLocaleString("fa-IR") + " تومان";
+
+  totalElement.textContent =
+    total.toLocaleString("fa-IR") + " تومان";
 }
 
 function changeQuantity(index, amount) {
+  cart = getSharedCart();
+
   if (!cart[index]) return;
-  cart[index].quantity += amount;
-  if (cart[index].quantity <= 0) cart.splice(index, 1);
+
+  cart[index].quantity =
+    (Number(cart[index].quantity) || 1) + amount;
+
+  if (cart[index].quantity <= 0) {
+    cart.splice(index, 1);
+  }
+
   saveCart();
 }
 
 function removeItem(index) {
+  cart = getSharedCart();
+
+  if (!cart[index]) return;
+
   cart.splice(index, 1);
   saveCart();
 }
 
 function openCart() {
-  document.getElementById("cart-overlay").classList.add("open");
+  const overlay = document.getElementById("cart-overlay");
+
+  if (!overlay) return;
+
+  overlay.classList.add("open");
   document.body.style.overflow = "hidden";
 }
 
 function closeCart(event) {
-  if (event && event.target.id !== "cart-overlay") return;
-  document.getElementById("cart-overlay").classList.remove("open");
+  if (event && event.target.id !== "cart-overlay") {
+    return;
+  }
+
+  const overlay = document.getElementById("cart-overlay");
+
+  if (!overlay) return;
+
+  overlay.classList.remove("open");
   document.body.style.overflow = "";
 }
 
 function checkoutCart() {
+  cart = getSharedCart();
+
   if (!cart.length) {
     alert("سبد خرید شما خالی است.");
     return;
   }
 
-  let message = "سلام، می‌خواهم از ROSEPINA سفارش ثبت کنم 🌸\n\n";
+  let message =
+    "سلام، می‌خواهم از ROSEPINA سفارش ثبت کنم 🌸\n\n";
 
   cart.forEach((item, index) => {
-    const product = cartProducts[item.id];
+    const name =
+      item.name || item.product || item.id || "محصول";
+
+    const price = Number(item.price) || 0;
+    const quantity = Number(item.quantity) || 1;
+
     message +=
-      (index + 1) + ". " + product.name + "\n" +
+      (index + 1) + ". " + name + "\n" +
       (item.size ? "سایز: " + item.size + "\n" : "") +
-      "تعداد: " + item.quantity + "\n" +
-      "قیمت: " + (product.price * item.quantity).toLocaleString("fa-IR") +
+      (item.colorName || item.color
+        ? "رنگ: " + (item.colorName || item.color) + "\n"
+        : "") +
+      "تعداد: " + quantity + "\n" +
+      "قیمت: " +
+      (price * quantity).toLocaleString("fa-IR") +
       " تومان\n\n";
   });
 
   const total = cart.reduce((sum, item) =>
-    sum + cartProducts[item.id].price * item.quantity, 0
+    sum + (Number(item.price) || 0) *
+    (Number(item.quantity) || 1), 0
   );
 
-  message += "مبلغ کل: " + total.toLocaleString("fa-IR") + " تومان";
+  message +=
+    "مبلغ کل: " + total.toLocaleString("fa-IR") +
+    " تومان";
 
-  const url = "https://wa.me/989120193510?text=" + encodeURIComponent(message);
+  const url =
+    "https://wa.me/989120193510?text=" +
+    encodeURIComponent(message);
+
   window.open(url, "_blank");
 }
+
+/* CART SYNCHRONIZATION */
+
+window.addEventListener("rosepina-cart-updated", function() {
+  cart = getSharedCart();
+  renderCart();
+});
+
+window.addEventListener("storage", function(event) {
+  if (event.key === SHARED_CART_KEY) {
+    cart = getSharedCart();
+    renderCart();
+  }
+});
 
 /* PHONE NUMBER POPUP */
 function showPhoneNumber() {
