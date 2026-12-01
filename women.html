@@ -219,7 +219,6 @@ body{margin:0;background:#fff;color:#292929;font-family:"Vazirmatn",sans-serif}
 <div class="men-empty-message"><span class="men-empty-mark">01</span><strong>شلوارهای ROSEPINA</strong>محصولات این دسته به‌زودی اضافه می‌شوند.</div>
 </section>
 
-<!-- فقط محصولات این دسته تغییر کرده‌اند -->
 <section class="men-category-products" id="category-sets">
 <div class="men-category-top">
 <div><span class="eyebrow">ROSEPINA / WOMEN</span><h2>ست سویشرت و شلوار</h2></div>
@@ -368,6 +367,9 @@ body{margin:0;background:#fff;color:#292929;font-family:"Vazirmatn",sans-serif}
 </div>
 </section>
 
+<!-- cart.js باید قبل از کد اصلی بارگذاری شود -->
+<script src="cart.js"></script>
+
 <script>
 function showWomenCategory(category){
 const categories=document.getElementById("women-categories");
@@ -385,7 +387,6 @@ if(categories){categories.style.display="block";categories.scrollIntoView({behav
 
 const WHATSAPP_NUMBER="989120193510";
 const WOMEN_PRICE=12800000;
-const CART_STORAGE_KEY="rosepina_women_cart_v1";
 
 const womenProducts={
 "black-basic":{
@@ -419,20 +420,28 @@ colors:[
 }
 };
 
+/* سبد خرید مشترک */
 let womenCart=[];
 let selectedWomenProductId="";
 let selectedWomenColor=null;
 let selectedWomenSize="";
 
-try{
-const saved=JSON.parse(localStorage.getItem(CART_STORAGE_KEY)||"[]");
-if(Array.isArray(saved))womenCart=saved;
-}catch(error){womenCart=[];}
-
-function formatPrice(value){
-return Number(value).toLocaleString("fa-IR")+" تومان";
+/* دریافت سبد خرید از cart.js */
+function getSharedCart(){
+if(window.RosepinaCart){
+return window.RosepinaCart.get();
+}
+return [];
 }
 
+womenCart=getSharedCart();
+
+/* تبدیل قیمت */
+function formatPrice(value){
+return Number(value||0).toLocaleString("fa-IR")+" تومان";
+}
+
+/* بازکردن مشخصات محصول */
 function openWomenProduct(productId){
 const product=womenProducts[productId];
 if(!product)return;
@@ -458,6 +467,7 @@ modal.setAttribute("aria-hidden","false");
 document.body.style.overflow="hidden";
 }
 
+/* نمایش رنگ‌ها */
 function renderWomenColorOptions(){
 const container=document.getElementById("women-color-options");
 const product=womenProducts[selectedWomenProductId];
@@ -473,6 +483,7 @@ container.appendChild(button);
 });
 }
 
+/* انتخاب رنگ */
 function selectWomenColor(colorId){
 const product=womenProducts[selectedWomenProductId];
 if(!product)return;
@@ -491,6 +502,7 @@ button.classList.toggle("selected",button.textContent===color.name);
 });
 }
 
+/* بستن پنجره محصول */
 function closeWomenProduct(){
 const modal=document.getElementById("women-product-modal");
 modal.classList.remove("open");
@@ -502,6 +514,7 @@ function closeProductOnBackdrop(event){
 if(event.target.id==="women-product-modal")closeWomenProduct();
 }
 
+/* انتخاب سایز */
 function selectWomenSize(size,button){
 selectedWomenSize=size;
 document.querySelectorAll(".product-size-button").forEach(item=>item.classList.remove("selected"));
@@ -512,6 +525,7 @@ addButton.disabled=false;
 addButton.textContent="افزودن به سبد خرید";
 }
 
+/* افزودن محصول به سبد مشترک */
 function addSelectedWomenProduct(){
 if(!selectedWomenProductId||!selectedWomenColor){
 alert("لطفاً رنگ محصول را انتخاب کنید.");
@@ -525,43 +539,61 @@ return;
 const product=womenProducts[selectedWomenProductId];
 
 addWomenCartItem({
+id:selectedWomenProductId+"-"+selectedWomenColor.id+"-"+selectedWomenSize,
 product:selectedWomenProductId,
 name:product.name,
 price:WOMEN_PRICE,
 color:selectedWomenColor.id,
 colorName:selectedWomenColor.name,
 size:selectedWomenSize,
-quantity:1
+quantity:1,
+image:selectedWomenColor.image
 });
 
 closeWomenProduct();
 }
 
+/* شناسه هر محصول در سبد */
 function cartItemKey(item){
-return [item.product,item.color,item.size].join("|");
+return [
+item.product||item.id||item.name,
+item.color||"",
+item.size||""
+].join("|");
 }
 
+/* ذخیره در سبد مشترک */
 function saveWomenCart(){
-try{localStorage.setItem(CART_STORAGE_KEY,JSON.stringify(womenCart));}catch(error){}
+if(window.RosepinaCart){
+window.RosepinaCart.save(womenCart);
+}
 renderWomenCart();
 }
 
+/* افزودن محصول */
 function addWomenCartItem(item){
 const key=cartItemKey(item);
 const existing=womenCart.find(product=>cartItemKey(product)===key);
 
-if(existing)existing.quantity=Math.min(20,existing.quantity+item.quantity);
-else womenCart.push(item);
+if(existing){
+existing.quantity=Math.min(20,Number(existing.quantity||1)+item.quantity);
+}else{
+womenCart.push(item);
+}
 
 saveWomenCart();
 alert("محصول با رنگ "+item.colorName+" و سایز "+item.size+" به سبد خرید اضافه شد.");
 }
 
+/* جلوگیری از تزریق HTML */
 function escapeCartText(value){
-return String(value).replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+return String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
 }
 
+/* نمایش تمام محصولات سبد مشترک */
 function renderWomenCart(){
+womenCart=getSharedCart();
+
 const count=womenCart.reduce((sum,item)=>sum+Number(item.quantity||0),0);
 const countNode=document.getElementById("cart-count");
 if(countNode)countNode.textContent=count.toLocaleString("fa-IR");
@@ -579,44 +611,58 @@ return;
 itemsNode.innerHTML=womenCart.map((item,index)=>`
 <div class="cart-item">
 <div>
-<h3>${escapeCartText(item.name)}</h3>
-<p>رنگ: ${escapeCartText(item.colorName||"—")}</p>
+<h3>${escapeCartText(item.name||item.product||"محصول")}</h3>
+<p>رنگ: ${escapeCartText(item.colorName||item.color||"—")}</p>
 <p>سایز: ${escapeCartText(item.size||"—")}</p>
 <p>قیمت واحد: ${formatPrice(item.price)}</p>
 <div class="cart-item-actions">
 <button class="cart-quantity-button" type="button" onclick="changeWomenCartQuantity(${index},1)">+</button>
-<strong>${Number(item.quantity).toLocaleString("fa-IR")}</strong>
+<strong>${Number(item.quantity||0).toLocaleString("fa-IR")}</strong>
 <button class="cart-quantity-button" type="button" onclick="changeWomenCartQuantity(${index},-1)">−</button>
 <button class="cart-remove" type="button" onclick="removeWomenCartItem(${index})">حذف</button>
 </div>
 </div>
-<div class="cart-item-price">${formatPrice(item.price*item.quantity)}</div>
+<div class="cart-item-price">${formatPrice(Number(item.price||0)*Number(item.quantity||0))}</div>
 </div>`).join("");
 
-const total=womenCart.reduce((sum,item)=>sum+item.price*item.quantity,0);
+const total=womenCart.reduce((sum,item)=>sum+Number(item.price||0)*Number(item.quantity||0),0);
 totalNode.textContent=formatPrice(total);
 }
 
+/* تغییر تعداد */
 function changeWomenCartQuantity(index,change){
+womenCart=getSharedCart();
 if(!womenCart[index])return;
-womenCart[index].quantity+=change;
-if(womenCart[index].quantity<1)womenCart.splice(index,1);
-else if(womenCart[index].quantity>20)womenCart[index].quantity=20;
+
+womenCart[index].quantity=Number(womenCart[index].quantity||1)+change;
+
+if(womenCart[index].quantity<1){
+womenCart.splice(index,1);
+}else if(womenCart[index].quantity>20){
+womenCart[index].quantity=20;
+}
+
 saveWomenCart();
 }
 
+/* حذف */
 function removeWomenCartItem(index){
+womenCart=getSharedCart();
+if(!womenCart[index])return;
 womenCart.splice(index,1);
 saveWomenCart();
 }
 
+/* خالی کردن */
 function clearWomenCart(){
+womenCart=getSharedCart();
 if(!womenCart.length)return;
 if(!confirm("سبد خرید کاملاً خالی شود؟"))return;
 womenCart=[];
 saveWomenCart();
 }
 
+/* بازکردن سبد */
 function openWomenCart(){
 const cart=document.getElementById("men-cart");
 cart.classList.add("open");
@@ -625,6 +671,7 @@ document.body.style.overflow="hidden";
 renderWomenCart();
 }
 
+/* بستن سبد */
 function closeWomenCart(){
 const cart=document.getElementById("men-cart");
 cart.classList.remove("open");
@@ -636,23 +683,27 @@ function closeCartOnBackdrop(event){
 if(event.target.id==="men-cart")closeWomenCart();
 }
 
+/* ثبت سفارش واتساپ */
 function checkoutWomenCart(){
+womenCart=getSharedCart();
+
 if(!womenCart.length){
 alert("سبد خرید شما خالی است.");
 return;
 }
 
 const lines=womenCart.map((item,index)=>
-(index+1)+") "+item.name+"\n"+
-"رنگ: "+(item.colorName||"—")+"\n"+
+(index+1)+") "+(item.name||item.product||"محصول")+"\n"+
+"رنگ: "+(item.colorName||item.color||"—")+"\n"+
 "سایز: "+(item.size||"—")+"\n"+
 "تعداد: "+item.quantity+"\n"+
 "قیمت واحد: "+formatPrice(item.price)+"\n"+
-"جمع: "+formatPrice(item.price*item.quantity)
+"جمع: "+formatPrice(Number(item.price||0)*Number(item.quantity||0))
 );
 
-const total=womenCart.reduce((sum,item)=>sum+item.price*item.quantity,0);
-const message="سلام، می‌خواهم سفارش خود را از بخش زنانه ROSEPINA ثبت کنم 🌸\n\n"+
+const total=womenCart.reduce((sum,item)=>sum+Number(item.price||0)*Number(item.quantity||0),0);
+
+const message="سلام، می‌خواهم سفارش خود را از ROSEPINA ثبت کنم 🌸\n\n"+
 lines.join("\n\n")+"\n\n"+
 "مبلغ کل: "+formatPrice(total)+"\n\n"+
 "لطفاً موجودی و نحوه ارسال را تأیید کنید.";
@@ -661,6 +712,21 @@ const whatsappUrl="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(m
 window.open(whatsappUrl,"_blank");
 }
 
+/* به‌روزرسانی خودکار هنگام تغییر سبد در صفحات دیگر */
+window.addEventListener("rosepina-cart-updated",function(){
+womenCart=getSharedCart();
+renderWomenCart();
+});
+
+/* هماهنگی بین تب‌ها */
+window.addEventListener("storage",function(event){
+if(event.key===window.RosepinaCart?.key){
+womenCart=getSharedCart();
+renderWomenCart();
+}
+});
+
+/* بستن با Escape */
 document.addEventListener("keydown",function(event){
 if(event.key==="Escape"){
 closeWomenProduct();
@@ -668,6 +734,7 @@ closeWomenCart();
 }
 });
 
+/* نمایش اولیه */
 renderWomenCart();
 </script>
 </body>
