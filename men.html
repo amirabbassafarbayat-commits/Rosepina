@@ -17,7 +17,6 @@ body{background:#f5f0e9}
 button,input,textarea{font-family:inherit}
 button{cursor:pointer}
 
-/* هدر */
 body > header{
  width:100%;
  min-height:100px;
@@ -49,7 +48,6 @@ body > header a:first-child img{
 }
 body > header a:last-child{white-space:nowrap}
 
-/* بنر مردانه */
 body > .hero{
  min-height:0 !important;
  height:auto !important;
@@ -73,10 +71,8 @@ body > .hero img{
  background:none !important;
 }
 
-/* معرفی */
 .intro{text-align:center;padding:40px 15px;color:#777;background:#fff}
 
-/* دسته بندی */
 .categories,.category-products{padding:30px 5% 60px}
 .heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}
 .heading h2{font-size:23px;font-weight:600}
@@ -90,7 +86,6 @@ body > .hero img{
 }
 .category-card span{display:block;padding:13px;font-size:13px}
 
-/* صفحات دسته بندی */
 .category-products{display:none}
 .category-products.active{display:block}
 .category-top{
@@ -100,7 +95,6 @@ body > .hero img{
 .category-top h2{font-size:22px}
 .back-button{background:#fff;border:1px solid #ddd;padding:10px 15px;color:#292929}
 
-/* محصولات */
 .sneakers-grid{
  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;
 }
@@ -123,7 +117,6 @@ body > .hero img{
  color:#777;font-size:13px;
 }
 
-/* فرم سفارش */
 #sneaker-order,#shirt-order,#sweater-order{
  display:none;position:fixed;inset:0;z-index:10001;
  background:#fff;overflow-y:auto;padding:25px 18px;
@@ -151,7 +144,6 @@ body > .hero img{
 }
 .order-price{font-weight:700}
 
-/* گالری پیراهن و بافت */
 #shirt-order .gallery,#sweater-order .gallery{
  position:relative;margin:15px auto;background:#f5f5f5;
 }
@@ -169,7 +161,6 @@ body > .hero img{
  background:#333;color:#fff;padding:4px 12px;border-radius:20px;font-size:11px;
 }
 
-/* سبد خرید */
 .cart-floating{
  position:fixed;left:15px;bottom:15px;z-index:9000;
  background:#292929;color:#fff;border:0;border-radius:30px;
@@ -208,16 +199,13 @@ body > .hero img{
 .checkout{background:#292929;color:#fff}
 .clear-cart{background:#fff;border:1px solid #ddd;color:#777}
 
-/* موبایل */
 @media(max-width:700px){
  body > header{
   min-height:90px;
   padding:5px 4% !important;
  }
  body > header a:first-child img{
-  width:80px !important;
-  height:80px !important;
-  max-width:80px !important;
+  width:80px !important;height:80px !important;max-width:80px !important;
  }
  body > header a:last-child{font-size:12px !important}
  .category-grid{grid-template-columns:repeat(2,1fr);gap:10px}
@@ -230,9 +218,7 @@ body > .hero img{
 }
 @media(max-width:360px){
  body > header a:first-child img{
-  width:70px !important;
-  height:70px !important;
-  max-width:70px !important;
+  width:70px !important;height:70px !important;max-width:70px !important;
  }
  body > header a:last-child{font-size:11px !important}
 }
@@ -242,7 +228,7 @@ body > .hero img{
 <body>
 
 <header>
-<a href="index.html"><img src="logo.png" alt="ROSEPINA"></a>
+<a href="index.html"><img src="logo.svg" alt="ROSEPINA"></a>
 <a href="index.html">بازگشت به صفحه اصلی ↗</a>
 </header>
 
@@ -269,7 +255,6 @@ body > .hero img{
 </div>
 </section>
 
-<!-- کتونی‌ها -->
 <section class="category-products" id="category-sneakers">
 <div class="category-top">
 <h2>کتونی مردانه</h2>
@@ -292,38 +277,21 @@ body > .hero img{
 <img src="images/black-sneaker.png" alt="جوردن وان">
 <div class="sneaker-info"><h3>جوردن وان</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('jordan-one-black')">انتخاب سایز</button></div>
 </article>
-
-<!-- سه کتونی جدید -->
 <article class="sneaker-card">
 <img src="images/cream-sneaker.png" alt="کتونی اسپرت کرم کلاسیک">
-<div class="sneaker-info">
-<h3>کتونی اسپرت کرم کلاسیک</h3>
-<p>۳,۰۰۰,۰۰۰ تومان</p>
-<button onclick="openSneakerOrder('cream-classic')">انتخاب سایز</button>
-</div>
+<div class="sneaker-info"><h3>کتونی اسپرت کرم کلاسیک</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('cream-classic')">انتخاب سایز</button></div>
 </article>
-
 <article class="sneaker-card">
 <img src="images/brown-sneaker.png" alt="کتونی اسپرت قهوه‌ای ROSE">
-<div class="sneaker-info">
-<h3>کتونی اسپرت قهوه‌ای ROSE</h3>
-<p>۳,۰۰۰,۰۰۰ تومان</p>
-<button onclick="openSneakerOrder('brown-rose')">انتخاب سایز</button>
-</div>
+<div class="sneaker-info"><h3>کتونی اسپرت قهوه‌ای ROSE</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('brown-rose')">انتخاب سایز</button></div>
 </article>
-
 <article class="sneaker-card">
 <img src="images/jordan-blue-white.png" alt="جردن وان آبی و سفید">
-<div class="sneaker-info">
-<h3>جردن وان آبی و سفید</h3>
-<p>۳,۰۰۰,۰۰۰ تومان</p>
-<button onclick="openSneakerOrder('jordan-blue-white')">انتخاب سایز</button>
-</div>
+<div class="sneaker-info"><h3>جردن وان آبی و سفید</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('jordan-blue-white')">انتخاب سایز</button></div>
 </article>
 </div>
 </section>
 
-<!-- پیراهن -->
 <section class="category-products" id="category-shirts">
 <div class="category-top"><h2>پیراهن مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
 <div class="sneakers-grid">
@@ -334,14 +302,12 @@ body > .hero img{
 </div>
 </section>
 
-<!-- سایر دسته‌ها -->
 <section class="category-products" id="category-pants"><div class="category-top"><h2>شلوار</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
 <section class="category-products" id="category-sunglasses"><div class="category-top"><h2>عینک آفتابی</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
 <section class="category-products" id="category-sets"><div class="category-top"><h2>ست لباس</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
 <section class="category-products" id="category-shorts"><div class="category-top"><h2>شلوارک</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
 <section class="category-products" id="category-tshirts"><div class="category-top"><h2>رکابی و تیشرت</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
 
-<!-- بافت -->
 <section class="category-products" id="category-knitwear">
 <div class="category-top"><h2>بافت و پلیور</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
 <div class="sneakers-grid">
@@ -352,7 +318,6 @@ body > .hero img{
 </div>
 </section>
 
-<!-- فرم سفارش کتونی -->
 <section id="sneaker-order">
 <div class="order-inner">
 <button class="back-button" onclick="closeOrder('sneaker-order')">بازگشت</button>
@@ -374,7 +339,6 @@ body > .hero img{
 </div>
 </section>
 
-<!-- فرم سفارش پیراهن -->
 <section id="shirt-order">
 <div class="order-inner">
 <button class="back-button" onclick="closeOrder('shirt-order')">بازگشت</button>
@@ -411,7 +375,6 @@ body > .hero img{
 </div>
 </section>
 
-<!-- فرم سفارش بافت -->
 <section id="sweater-order">
 <div class="order-inner">
 <button class="back-button" onclick="closeOrder('sweater-order')">بازگشت</button>
@@ -438,8 +401,8 @@ body > .hero img{
 </div>
 </section>
 
-<!-- سبد خرید -->
 <button class="cart-floating" onclick="openCart()">سبد خرید <span id="cart-count">۰</span></button>
+
 <section id="men-cart" onclick="cartBackdrop(event)">
 <div class="cart-panel">
 <div class="cart-header"><h2>سبد خرید ROSEPINA</h2><button class="cart-close" onclick="closeCart()">بستن ×</button></div>
@@ -450,6 +413,7 @@ body > .hero img{
 </div>
 </section>
 
+<script src="cart.js"></script>
 <script>
 const WHATSAPP_NUMBER="989120193510";
 const prices={sneaker:3000000,shirt:2000000,sweater:3000000};
@@ -489,10 +453,12 @@ let shirtSlide=0;
 let sweaterColor="charcoal";
 let sweaterSlide=0;
 
-try{
- cart=JSON.parse(localStorage.getItem("rosepina_cart")||"[]");
- if(!Array.isArray(cart))cart=[];
-}catch(e){cart=[]}
+function loadSharedCart(){
+ try{
+  cart=window.RosepinaCart.get();
+  if(!Array.isArray(cart))cart=[];
+ }catch(e){cart=[]}
+}
 
 /* دسته بندی */
 function showCategory(name){
@@ -521,9 +487,7 @@ function openSneakerOrder(id){
  const p=sneakers[id];
  if(!p)return;
 
- const image=document.getElementById("sneaker-image");
- image.src=p.image;
-
+ document.getElementById("sneaker-image").src=p.image;
  document.getElementById("sneaker-name").textContent=p.name;
  document.getElementById("sneaker-size-label").textContent="سایز انتخابی: انتخاب نشده";
  document.getElementById("sneaker-quantity").value=1;
@@ -545,12 +509,20 @@ function addSneakerToCart(){
  if(!sneakerSize)return alert("لطفاً سایز کتونی را انتخاب کنید.");
  const qty=validQuantity("sneaker-quantity");
  if(!qty)return;
+ const p=sneakers[selectedSneaker];
+
  addItem({
   product:"sneaker-"+selectedSneaker,
-  name:sneakers[selectedSneaker].name,
-  size:sneakerSize,color:"",colorName:"—",
-  quantity:qty,price:prices.sneaker
+  id:"sneaker-"+selectedSneaker,
+  name:p.name,
+  image:p.image,
+  size:sneakerSize,
+  color:"",
+  colorName:"—",
+  quantity:qty,
+  price:prices.sneaker
  });
+
  closeOrder("sneaker-order");
  openCart();
 }
@@ -559,7 +531,9 @@ function addSneakerToCart(){
 const shirtImages=["images/shirt-cotton-colors.png",...Object.values(shirtColors).map(x=>x.image)];
 
 function openShirtOrder(){
- shirtColor="";shirtSize="";shirtSlide=0;
+ shirtColor="";
+ shirtSize="";
+ shirtSlide=0;
  document.getElementById("shirt-quantity").value=1;
  document.getElementById("shirt-color-label").textContent="رنگ انتخابی: انتخاب نشده";
  document.getElementById("shirt-size-label").textContent="سایز انتخابی: انتخاب نشده";
@@ -583,8 +557,7 @@ function changeShirtSlide(n){
 
 function selectShirtColor(color){
  shirtColor=color;
- const index=Object.keys(shirtColors).indexOf(color)+1;
- shirtSlide=index;
+ shirtSlide=Object.keys(shirtColors).indexOf(color)+1;
  updateShirtSlide();
  document.getElementById("shirt-color-label").textContent="رنگ انتخابی: "+shirtColors[color].name;
  document.querySelectorAll("#shirt-order .color-options button").forEach(b=>b.classList.toggle("active",b.dataset.color===color));
@@ -601,12 +574,21 @@ function addShirtToCart(){
  if(!shirtSize)return alert("لطفاً سایز پیراهن را انتخاب کنید.");
  const qty=validQuantity("shirt-quantity");
  if(!qty)return;
+
  addItem({
-  product:"shirt",name:"پیراهن نخی مردانه",size:shirtSize,
-  color:shirtColor,colorName:shirtColors[shirtColor].name,
-  quantity:qty,price:prices.shirt
+  product:"shirt",
+  id:"shirt",
+  name:"پیراهن نخی مردانه",
+  image:shirtColors[shirtColor].image,
+  size:shirtSize,
+  color:shirtColor,
+  colorName:shirtColors[shirtColor].name,
+  quantity:qty,
+  price:prices.shirt
  });
- closeOrder("shirt-order");openCart();
+
+ closeOrder("shirt-order");
+ openCart();
 }
 
 /* بافت */
@@ -640,19 +622,27 @@ function selectSweaterColor(color){
  if(sweaterSlide>=0)updateSweaterSlide();
 }
 
-/* افزودن بافت به سبد خرید */
 function addSweaterToCart(){
  const qty=validQuantity("sweater-quantity");
  if(!qty)return;
+
  addItem({
-  product:"sweater",name:"بافت یقه‌اسکی",size:"Free Size",
-  color:sweaterColor,colorName:sweaterColors[sweaterColor].name,
-  quantity:qty,price:prices.sweater
+  product:"sweater",
+  id:"sweater",
+  name:"بافت یقه‌اسکی",
+  image:sweaterColors[sweaterColor].image,
+  size:"Free Size",
+  color:sweaterColor,
+  colorName:sweaterColors[sweaterColor].name,
+  quantity:qty,
+  price:prices.sweater
  });
- closeOrder("sweater-order");openCart();
+
+ closeOrder("sweater-order");
+ openCart();
 }
 
-/* سبد خرید */
+/* سبد خرید مشترک */
 function validQuantity(id){
  const n=Number(document.getElementById(id).value);
  if(!Number.isInteger(n)||n<1||n>20){
@@ -663,33 +653,54 @@ function validQuantity(id){
 }
 
 function addItem(item){
- const old=cart.find(x=>x.product===item.product&&x.size===item.size&&x.color===item.color);
- if(old)old.quantity=Math.min(20,old.quantity+item.quantity);
- else cart.push(item);
+ loadSharedCart();
+
+ const old=cart.find(x=>
+  (x.product||x.id)===item.product &&
+  x.size===item.size &&
+  (x.color||"")===(item.color||"")
+ );
+
+ if(old){
+  old.quantity=Math.min(20,(Number(old.quantity)||0)+item.quantity);
+ }else{
+  cart.push(item);
+ }
+
  saveCart();
  alert("محصول به سبد خرید اضافه شد.");
 }
 
 function saveCart(){
- try{localStorage.setItem("rosepina_cart",JSON.stringify(cart));}catch(e){}
+ window.RosepinaCart.save(cart);
  renderCart();
 }
 
-function money(n){return Number(n).toLocaleString("fa-IR")+" تومان"}
+function money(n){
+ return Number(n).toLocaleString("fa-IR")+" تومان";
+}
 
 function renderCart(){
- document.getElementById("cart-count").textContent=cart.reduce((s,x)=>s+x.quantity,0).toLocaleString("fa-IR");
+ loadSharedCart();
+
+ document.getElementById("cart-count").textContent=
+  cart.reduce((s,x)=>s+(Number(x.quantity)||0),0).toLocaleString("fa-IR");
+
  const area=document.getElementById("cart-items");
+
  if(!cart.length){
   area.innerHTML='<div class="cart-empty">سبد خرید شما خالی است.</div>';
   document.getElementById("cart-total").textContent="۰ تومان";
   return;
  }
+
  area.innerHTML=cart.map((x,i)=>`
  <div class="cart-item">
+ <div style="display:flex;gap:12px;align-items:flex-start">
+ ${x.image?`<img src="${safe(x.image)}" alt="" style="width:75px;height:75px;object-fit:cover;border-radius:6px">`:""}
  <div>
- <h3>${safe(x.name)}</h3>
- <p>رنگ: ${safe(x.colorName||"—")} | سایز: ${safe(x.size)}</p>
+ <h3>${safe(x.name||x.product||"محصول")}</h3>
+ <p>رنگ: ${safe(x.colorName||"—")} | سایز: ${safe(x.size||"—")}</p>
  <p>${money(x.price)} × ${x.quantity}</p>
  <div class="cart-item-actions">
  <button onclick="changeQty(${i},1)">+</button>
@@ -698,31 +709,52 @@ function renderCart(){
  <button onclick="removeItem(${i})">حذف</button>
  </div>
  </div>
- <div class="cart-item-price">${money(x.price*x.quantity)}</div>
+ </div>
+ <div class="cart-item-price">${money(Number(x.price)*Number(x.quantity))}</div>
  </div>`).join("");
- document.getElementById("cart-total").textContent=money(cart.reduce((s,x)=>s+x.price*x.quantity,0));
+
+ document.getElementById("cart-total").textContent=
+  money(cart.reduce((s,x)=>s+(Number(x.price)||0)*(Number(x.quantity)||0),0));
 }
 
 function safe(s){
- return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ return String(s??"").replace(/[&<>"']/g,c=>({
+ "&":"&amp;",
+ "<":"&lt;",
+ ">":"&gt;",
+ '"':"&quot;",
+ "'":"&#39;"
+ }[c]));
 }
 
 function changeQty(i,n){
+ loadSharedCart();
  if(!cart[i])return;
- cart[i].quantity+=n;
+
+ cart[i].quantity=(Number(cart[i].quantity)||0)+n;
  if(cart[i].quantity<1)cart.splice(i,1);
  if(cart[i]&&cart[i].quantity>20)cart[i].quantity=20;
  saveCart();
 }
 
-function removeItem(i){cart.splice(i,1);saveCart()}
+function removeItem(i){
+ loadSharedCart();
+ cart.splice(i,1);
+ saveCart();
+}
 
 function clearCart(){
+ loadSharedCart();
  if(!cart.length)return;
- if(confirm("سبد خرید خالی شود؟")){cart=[];saveCart()}
+
+ if(confirm("سبد خرید خالی شود؟")){
+  cart=[];
+  saveCart();
+ }
 }
 
 function openCart(){
+ renderCart();
  document.getElementById("men-cart").classList.add("open");
  document.body.style.overflow="hidden";
 }
@@ -732,25 +764,36 @@ function closeCart(){
  document.body.style.overflow="";
 }
 
-function cartBackdrop(e){if(e.target.id==="men-cart")closeCart()}
+function cartBackdrop(e){
+ if(e.target.id==="men-cart")closeCart();
+}
 
 function checkoutCart(){
+ loadSharedCart();
  if(!cart.length)return alert("سبد خرید خالی است.");
+
  const lines=cart.map((x,i)=>
-  (i+1)+". "+x.name+
+  (i+1)+". "+(x.name||x.product||"محصول")+
   "\nرنگ: "+(x.colorName||"—")+
-  "\nسایز: "+x.size+
+  "\nسایز: "+(x.size||"—")+
   "\nتعداد: "+x.quantity+
   "\nقیمت: "+money(x.price*x.quantity)
  );
+
  const total=cart.reduce((s,x)=>s+x.price*x.quantity,0);
+
  const message="سلام، برای ثبت سفارش از ROSEPINA پیام می‌دهم.\n\n"+
  lines.join("\n\n")+"\n\nمبلغ کل: "+money(total)+
  "\nلطفاً موجودی و نحوه ارسال را تأیید کنید.";
+
  window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
 }
 
-/* نمایش اولیه سبد خرید */
+window.addEventListener("rosepina-cart-updated",renderCart);
+window.addEventListener("storage",function(e){
+ if(e.key==="rosepina_shared_cart_v1")renderCart();
+});
+
 renderCart();
 </script>
 
