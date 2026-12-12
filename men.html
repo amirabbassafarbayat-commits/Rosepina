@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -56,7 +57,7 @@ body>.hero img{display:block!important;width:100%!important;height:auto!importan
 .sneaker-info button,.action-button{background:#292929;color:white;border:0;padding:12px 18px;width:100%;font-size:13px}
 .empty-message{text-align:center;padding:55px 15px;background:#fff;color:#777;font-size:13px;border-radius:8px}
 
-#sneaker-order,#shirt-order,#sweater-order,#hoodie-order,#catch-order,#flyhigh-order,#knight-order,#impossible-order{
+#sneaker-order,#shirt-order,#sweater-order,#hoodie-order,#catch-order,#flyhigh-order,#knight-order,#impossible-order,#whiteart-order{
 display:none;position:fixed;inset:0;z-index:10001;background:#f5f0e9;
 overflow-y:auto;padding:25px 18px
 }
@@ -201,13 +202,22 @@ body>header a:last-child{font-size:11px!important}
 <div class="product-info"><h3>سویشرت شوالیه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openKnightOrder()">انتخاب رنگ و سایز</button></div>
 </article>
 
-<!-- محصول جدید IMPOSSIBLE -->
 <article class="product-card">
 <img src="images/impossible-black.jpg" alt="دورس IMPOSSIBLE مشکی">
 <div class="product-info">
 <h3>دورس IMPOSSIBLE</h3>
 <p>۶,۸۰۰,۰۰۰ تومان</p>
 <button class="action-button" onclick="openImpossibleOrder()">انتخاب رنگ و سایز</button>
+</div>
+</article>
+
+<!-- محصول جدید WHITE ART -->
+<article class="product-card">
+<img src="images/white-art.jpg" alt="دورس WHITE ART سفید">
+<div class="product-info">
+<h3>دورس WHITE ART</h3>
+<p>۶,۸۰۰,۰۰۰ تومان</p>
+<button class="action-button" onclick="openWhiteArtOrder()">انتخاب سایز</button>
 </div>
 </article>
 
@@ -352,13 +362,12 @@ body>header a:last-child{font-size:11px!important}
 <button class="order-submit" onclick="addKnightToCart()">افزودن به سبد خرید</button>
 </div></section>
 
-<!-- پنجره جدید دورس IMPOSSIBLE -->
+<!-- پنجره دورس IMPOSSIBLE -->
 <section id="impossible-order"><div class="order-inner">
 <button class="back-button" onclick="closeOrder('impossible-order')">بازگشت</button>
 <h2>دورس IMPOSSIBLE</h2>
 <img id="impossible-image" src="images/impossible-black.jpg" alt="دورس IMPOSSIBLE مشکی">
 <p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>
-
 <h3>انتخاب رنگ</h3>
 <div class="color-options">
 <button data-color="black" onclick="selectImpossibleColor('black')">مشکی</button>
@@ -366,7 +375,6 @@ body>header a:last-child{font-size:11px!important}
 <button data-color="chocolate" onclick="selectImpossibleColor('chocolate')">شکلاتی</button>
 </div>
 <p id="impossible-color-label">رنگ انتخابی: مشکی</p>
-
 <h3>انتخاب سایز</h3>
 <div class="size-options">
 <button onclick="selectImpossibleSize('M')">M</button>
@@ -375,10 +383,30 @@ body>header a:last-child{font-size:11px!important}
 <button onclick="selectImpossibleSize('XXL')">XXL</button>
 </div>
 <p id="impossible-size-label">سایز انتخابی: انتخاب نشده</p>
-
 <h3>تعداد</h3>
 <input id="impossible-quantity" type="number" min="1" max="20" value="1">
 <button class="order-submit" onclick="addImpossibleToCart()">افزودن به سبد خرید</button>
+</div></section>
+
+<!-- پنجره دورس WHITE ART -->
+<section id="whiteart-order"><div class="order-inner">
+<button class="back-button" onclick="closeOrder('whiteart-order')">بازگشت</button>
+<h2>دورس WHITE ART</h2>
+<img src="images/white-art.jpg" alt="دورس WHITE ART سفید">
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>
+<h3>رنگ</h3>
+<p>سفید</p>
+<h3>انتخاب سایز</h3>
+<div class="size-options">
+<button onclick="selectWhiteArtSize('M')">M</button>
+<button onclick="selectWhiteArtSize('L')">L</button>
+<button onclick="selectWhiteArtSize('XL')">XL</button>
+<button onclick="selectWhiteArtSize('XXL')">XXL</button>
+</div>
+<p id="whiteart-size-label">سایز انتخابی: انتخاب نشده</p>
+<h3>تعداد</h3>
+<input id="whiteart-quantity" type="number" min="1" max="20" value="1">
+<button class="order-submit" onclick="addWhiteArtToCart()">افزودن به سبد خرید</button>
 </div></section>
 
 <button class="cart-floating" onclick="openCart()">سبد خرید <span id="cart-count">۰</span></button>
@@ -396,7 +424,7 @@ body>header a:last-child{font-size:11px!important}
 <script src="cart.js"></script>
 <script>
 const WHATSAPP_NUMBER="989120193510";
-const prices={sneaker:3000000,shirt:2000000,sweater:3000000,hoodie:6800000,catch:6800000,flyhigh:6800000,knight:6800000,impossible:6800000};
+const prices={sneaker:3000000,shirt:2000000,sweater:3000000,hoodie:6800000,catch:6800000,flyhigh:6800000,knight:6800000,impossible:6800000,whiteart:6800000};
 
 const sneakers={
 "jordan-black":{name:"جردن وان مشکی، کرم و قرمز",image:"images/jordan-1-black-cream-red.png"},
@@ -434,14 +462,13 @@ white:{name:"سفید",image:"images/knight-sweatshirt-white.jpg"},
 black:{name:"مشکی",image:"images/knight-sweatshirt-black.jpg"}
 };
 
-/* رنگ‌های دورس IMPOSSIBLE */
 const impossibleColors={
 black:{name:"مشکی",image:"images/impossible-black.jpg"},
 gray:{name:"طوسی",image:"images/impossible-gray.jpg"},
 chocolate:{name:"شکلاتی",image:"images/impossible-chocolate.jpg"}
 };
 
-let cart=[],selectedSneaker="",sneakerSize="",shirtColor="",shirtSize="",shirtSlide=0,sweaterColor="charcoal",sweaterSlide=0,hoodieSize="",catchColor="gray",catchSize="",flyHighSize="",flyHighView="front",knightColor="white",knightSize="",impossibleColor="black",impossibleSize="";
+let cart=[],selectedSneaker="",sneakerSize="",shirtColor="",shirtSize="",shirtSlide=0,sweaterColor="charcoal",sweaterSlide=0,hoodieSize="",catchColor="gray",catchSize="",flyHighSize="",flyHighView="front",knightColor="white",knightSize="",impossibleColor="black",impossibleSize="",whiteArtSize="";
 
 function loadSharedCart(){
 try{cart=window.RosepinaCart.get();if(!Array.isArray(cart))cart=[]}
@@ -760,6 +787,45 @@ quantity:qty,
 price:prices.impossible
 });
 closeOrder("impossible-order");
+openCart();
+}
+
+/* دورس WHITE ART */
+function openWhiteArtOrder(){
+whiteArtSize="";
+document.getElementById("whiteart-quantity").value=1;
+document.getElementById("whiteart-size-label").textContent="سایز انتخابی: انتخاب نشده";
+document.querySelectorAll("#whiteart-order .size-options button").forEach(b=>b.classList.remove("active"));
+document.getElementById("whiteart-order").style.display="block";
+document.body.style.overflow="hidden";
+}
+
+function selectWhiteArtSize(size){
+whiteArtSize=size;
+document.getElementById("whiteart-size-label").textContent="سایز انتخابی: "+size;
+document.querySelectorAll("#whiteart-order .size-options button").forEach(b=>{
+b.classList.toggle("active",b.textContent.trim()===size);
+});
+}
+
+function addWhiteArtToCart(){
+if(!whiteArtSize)return alert("لطفاً سایز دورس را انتخاب کنید.");
+const qty=validQuantity("whiteart-quantity");
+if(!qty)return;
+
+addItem({
+product:"white-art",
+id:"white-art",
+name:"دورس WHITE ART",
+image:"images/white-art.jpg",
+size:whiteArtSize,
+color:"white",
+colorName:"سفید",
+quantity:qty,
+price:prices.whiteart
+});
+
+closeOrder("whiteart-order");
 openCart();
 }
 
