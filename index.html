@@ -386,23 +386,27 @@ button{font-family:inherit}
   top:50%;
   right:9%;
   transform:translateY(-50%);
+  text-shadow:0 2px 12px rgba(0,0,0,.25);
 }
 
 .collection-overlay span{
-  font:11px "DM Sans",sans-serif;
-  letter-spacing:2px;
+  font:500 10px "DM Sans",sans-serif;
+  letter-spacing:2.5px;
+  opacity:.9;
 }
 
 .collection-overlay h3{
-  font-size:30px;
-  margin:12px 0 18px;
+  font-size:22px;
+  font-weight:500;
+  margin:10px 0 16px;
+  line-height:1.8;
 }
 
 .collection-overlay b{
-  font-size:12px;
+  font-size:11px;
   border-bottom:1px solid var(--gold);
-  padding-bottom:7px;
-  font-weight:500;
+  padding-bottom:6px;
+  font-weight:400;
 }
 
 /* PRODUCTS */
@@ -963,6 +967,23 @@ button{font-family:inherit}
 
   .collection-card{
     height:300px;
+  }
+
+  .collection-overlay{
+    right:7%;
+  }
+
+  .collection-overlay span{
+    font-size:9px;
+  }
+
+  .collection-overlay h3{
+    font-size:19px;
+    margin:8px 0 13px;
+  }
+
+  .collection-overlay b{
+    font-size:10px;
   }
 
   .product-grid{
