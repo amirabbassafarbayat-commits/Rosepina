@@ -57,7 +57,7 @@ body>.hero img{display:block!important;width:100%!important;height:auto!importan
 .sneaker-info button,.action-button{background:#292929;color:white;border:0;padding:12px 18px;width:100%;font-size:13px}
 .empty-message{text-align:center;padding:55px 15px;background:#fff;color:#777;font-size:13px;border-radius:8px}
 
-#sneaker-order,#shirt-order,#sweater-order,#hoodie-order,#catch-order,#flyhigh-order,#knight-order,#impossible-order,#whiteart-order{
+#sneaker-order,#shirt-order,#sweater-order,#hoodie-order,#catch-order,#flyhigh-order,#knight-order,#impossible-order,#whiteart-order,#afterdark-order,#longsleeve-order{
 display:none;position:fixed;inset:0;z-index:10001;background:#f5f0e9;
 overflow-y:auto;padding:25px 18px
 }
@@ -77,6 +77,11 @@ overflow-y:auto;padding:25px 18px
 .gallery button{position:absolute;top:50%;transform:translateY(-50%);border:0;border-radius:50%;background:#fff;width:38px;height:38px;font-size:20px}
 .gallery .prev{right:8px}.gallery .next{left:8px}
 .gallery-counter{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:#333;color:#fff;padding:4px 12px;border-radius:20px;font-size:11px}
+
+.product-view-image{width:100%;height:350px;object-fit:contain;background:#eee;margin:12px 0}
+.view-buttons{display:flex;gap:10px}
+.view-buttons button{flex:1;padding:12px;background:#fff;border:1px solid #ddd}
+.view-buttons button.active{background:#292929;color:#fff}
 
 .cart-floating{position:fixed;left:15px;bottom:15px;z-index:9000;background:#292929;color:#fff;border:0;border-radius:30px;padding:13px 20px;box-shadow:0 4px 15px #0002}
 .cart-floating span{background:#fff;color:#292929;border-radius:50%;padding:3px 7px;margin-right:5px}
@@ -182,42 +187,35 @@ body>header a:last-child{font-size:11px!important}
 <div class="category-top"><h2>دورس و هودی مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
 <div class="sneakers-grid">
 
-<article class="product-card">
-<img src="images/blue-grey-hoodie.jpg" alt="هودی آبی با کلاه طوسی">
-<div class="product-info"><h3>هودی آبی با کلاه طوسی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openHoodieOrder()">انتخاب سایز</button></div>
-</article>
+<article class="product-card"><img src="images/blue-grey-hoodie.jpg" alt="هودی آبی با کلاه طوسی"><div class="product-info"><h3>هودی آبی با کلاه طوسی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openHoodieOrder()">انتخاب سایز</button></div></article>
 
-<article class="product-card">
-<img src="images/catch-hoodie-gray.jpg" alt="هودی CATCH طوسی">
-<div class="product-info"><h3>هودی CATCH مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openCatchOrder()">انتخاب رنگ و سایز</button></div>
-</article>
+<article class="product-card"><img src="images/catch-hoodie-gray.jpg" alt="هودی CATCH طوسی"><div class="product-info"><h3>هودی CATCH مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openCatchOrder()">انتخاب رنگ و سایز</button></div></article>
 
-<article class="product-card">
-<img src="images/fly-high-front.jpg" alt="هودی FLY HIGH طوسی">
-<div class="product-info"><h3>هودی FLY HIGH مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openFlyHighOrder()">مشاهده و انتخاب سایز</button></div>
-</article>
+<article class="product-card"><img src="images/fly-high-front.jpg" alt="هودی FLY HIGH طوسی"><div class="product-info"><h3>هودی FLY HIGH مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openFlyHighOrder()">مشاهده و انتخاب سایز</button></div></article>
 
-<article class="product-card">
-<img src="images/knight-sweatshirt-white.jpg" alt="سویشرت شوالیه سفید">
-<div class="product-info"><h3>سویشرت شوالیه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openKnightOrder()">انتخاب رنگ و سایز</button></div>
-</article>
+<article class="product-card"><img src="images/knight-sweatshirt-white.jpg" alt="سویشرت شوالیه سفید"><div class="product-info"><h3>سویشرت شوالیه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openKnightOrder()">انتخاب رنگ و سایز</button></div></article>
 
+<article class="product-card"><img src="images/impossible-black.jpg" alt="دورس IMPOSSIBLE مشکی"><div class="product-info"><h3>دورس IMPOSSIBLE</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openImpossibleOrder()">انتخاب رنگ و سایز</button></div></article>
+
+<article class="product-card"><img src="images/white-art.jpg" alt="دورس WHITE ART سفید"><div class="product-info"><h3>دورس WHITE ART</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openWhiteArtOrder()">انتخاب سایز</button></div></article>
+
+<!-- AFTER DARK -->
 <article class="product-card">
-<img src="images/impossible-black.jpg" alt="دورس IMPOSSIBLE مشکی">
+<img src="images/after-dark.jpg" alt="دورس AFTER DARK مشکی">
 <div class="product-info">
-<h3>دورس IMPOSSIBLE</h3>
+<h3>دورس AFTER DARK</h3>
 <p>۶,۸۰۰,۰۰۰ تومان</p>
-<button class="action-button" onclick="openImpossibleOrder()">انتخاب رنگ و سایز</button>
+<button class="action-button" onclick="openAfterDarkOrder()">مشاهده جلو و پشت و انتخاب سایز</button>
 </div>
 </article>
 
-<!-- محصول جدید WHITE ART -->
+<!-- LONG SLEEVE -->
 <article class="product-card">
-<img src="images/white-art.jpg" alt="دورس WHITE ART سفید">
+<img src="images/long-sleeve-black.jpg" alt="لانگ استیو مشکی">
 <div class="product-info">
-<h3>دورس WHITE ART</h3>
+<h3>LONG SLEEVE</h3>
 <p>۶,۸۰۰,۰۰۰ تومان</p>
-<button class="action-button" onclick="openWhiteArtOrder()">انتخاب سایز</button>
+<button class="action-button" onclick="openLongSleeveOrder()">انتخاب رنگ و سایز</button>
 </div>
 </article>
 
@@ -377,10 +375,7 @@ body>header a:last-child{font-size:11px!important}
 <p id="impossible-color-label">رنگ انتخابی: مشکی</p>
 <h3>انتخاب سایز</h3>
 <div class="size-options">
-<button onclick="selectImpossibleSize('M')">M</button>
-<button onclick="selectImpossibleSize('L')">L</button>
-<button onclick="selectImpossibleSize('XL')">XL</button>
-<button onclick="selectImpossibleSize('XXL')">XXL</button>
+<button onclick="selectImpossibleSize('M')">M</button><button onclick="selectImpossibleSize('L')">L</button><button onclick="selectImpossibleSize('XL')">XL</button><button onclick="selectImpossibleSize('XXL')">XXL</button>
 </div>
 <p id="impossible-size-label">سایز انتخابی: انتخاب نشده</p>
 <h3>تعداد</h3>
@@ -388,25 +383,73 @@ body>header a:last-child{font-size:11px!important}
 <button class="order-submit" onclick="addImpossibleToCart()">افزودن به سبد خرید</button>
 </div></section>
 
-<!-- پنجره دورس WHITE ART -->
+<!-- پنجره WHITE ART -->
 <section id="whiteart-order"><div class="order-inner">
 <button class="back-button" onclick="closeOrder('whiteart-order')">بازگشت</button>
 <h2>دورس WHITE ART</h2>
 <img src="images/white-art.jpg" alt="دورس WHITE ART سفید">
 <p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>
-<h3>رنگ</h3>
-<p>سفید</p>
+<h3>رنگ</h3><p>سفید</p>
 <h3>انتخاب سایز</h3>
 <div class="size-options">
-<button onclick="selectWhiteArtSize('M')">M</button>
-<button onclick="selectWhiteArtSize('L')">L</button>
-<button onclick="selectWhiteArtSize('XL')">XL</button>
-<button onclick="selectWhiteArtSize('XXL')">XXL</button>
+<button onclick="selectWhiteArtSize('M')">M</button><button onclick="selectWhiteArtSize('L')">L</button><button onclick="selectWhiteArtSize('XL')">XL</button><button onclick="selectWhiteArtSize('XXL')">XXL</button>
 </div>
 <p id="whiteart-size-label">سایز انتخابی: انتخاب نشده</p>
 <h3>تعداد</h3>
 <input id="whiteart-quantity" type="number" min="1" max="20" value="1">
 <button class="order-submit" onclick="addWhiteArtToCart()">افزودن به سبد خرید</button>
+</div></section>
+
+<!-- پنجره AFTER DARK -->
+<section id="afterdark-order"><div class="order-inner">
+<button class="back-button" onclick="closeOrder('afterdark-order')">بازگشت</button>
+<h2>دورس AFTER DARK</h2>
+<img id="afterdark-image" class="product-view-image" src="images/after-dark.jpg" alt="دورس AFTER DARK مشکی">
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>
+<h3>نمای محصول</h3>
+<div class="view-buttons">
+<button id="afterdark-front-button" class="active" onclick="selectAfterDarkView('front')">نمای جلو</button>
+<button id="afterdark-back-button" onclick="selectAfterDarkView('back')">نمای پشت</button>
+</div>
+<p id="afterdark-view-label">نمای انتخابی: جلو</p>
+<p>رنگ: مشکی</p>
+<h3>انتخاب سایز</h3>
+<div class="size-options">
+<button onclick="selectAfterDarkSize('M')">M</button>
+<button onclick="selectAfterDarkSize('L')">L</button>
+<button onclick="selectAfterDarkSize('XL')">XL</button>
+<button onclick="selectAfterDarkSize('XXL')">XXL</button>
+</div>
+<p id="afterdark-size-label">سایز انتخابی: انتخاب نشده</p>
+<h3>تعداد</h3>
+<input id="afterdark-quantity" type="number" min="1" max="20" value="1">
+<button class="order-submit" onclick="addAfterDarkToCart()">افزودن به سبد خرید</button>
+</div></section>
+
+<!-- پنجره LONG SLEEVE -->
+<section id="longsleeve-order"><div class="order-inner">
+<button class="back-button" onclick="closeOrder('longsleeve-order')">بازگشت</button>
+<h2>LONG SLEEVE</h2>
+<img id="longsleeve-image" class="product-view-image" src="images/long-sleeve-black.jpg" alt="لانگ استیو">
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>
+<h3>انتخاب رنگ</h3>
+<div class="color-options">
+<button data-color="black" onclick="selectLongSleeveColor('black')">مشکی</button>
+<button data-color="white" onclick="selectLongSleeveColor('white')">سفید</button>
+<button data-color="sadri" onclick="selectLongSleeveColor('sadri')">صدری</button>
+</div>
+<p id="longsleeve-color-label">رنگ انتخابی: مشکی</p>
+<h3>انتخاب سایز</h3>
+<div class="size-options">
+<button onclick="selectLongSleeveSize('M')">M</button>
+<button onclick="selectLongSleeveSize('L')">L</button>
+<button onclick="selectLongSleeveSize('XL')">XL</button>
+<button onclick="selectLongSleeveSize('XXL')">XXL</button>
+</div>
+<p id="longsleeve-size-label">سایز انتخابی: انتخاب نشده</p>
+<h3>تعداد</h3>
+<input id="longsleeve-quantity" type="number" min="1" max="20" value="1">
+<button class="order-submit" onclick="addLongSleeveToCart()">افزودن به سبد خرید</button>
 </div></section>
 
 <button class="cart-floating" onclick="openCart()">سبد خرید <span id="cart-count">۰</span></button>
@@ -424,7 +467,7 @@ body>header a:last-child{font-size:11px!important}
 <script src="cart.js"></script>
 <script>
 const WHATSAPP_NUMBER="989120193510";
-const prices={sneaker:3000000,shirt:2000000,sweater:3000000,hoodie:6800000,catch:6800000,flyhigh:6800000,knight:6800000,impossible:6800000,whiteart:6800000};
+const prices={sneaker:3000000,shirt:2000000,sweater:3000000,hoodie:6800000,catch:6800000,flyhigh:6800000,knight:6800000,impossible:6800000,whiteart:6800000,afterdark:6800000,longsleeve:6800000};
 
 const sneakers={
 "jordan-black":{name:"جردن وان مشکی، کرم و قرمز",image:"images/jordan-1-black-cream-red.png"},
@@ -468,7 +511,13 @@ gray:{name:"طوسی",image:"images/impossible-gray.jpg"},
 chocolate:{name:"شکلاتی",image:"images/impossible-chocolate.jpg"}
 };
 
-let cart=[],selectedSneaker="",sneakerSize="",shirtColor="",shirtSize="",shirtSlide=0,sweaterColor="charcoal",sweaterSlide=0,hoodieSize="",catchColor="gray",catchSize="",flyHighSize="",flyHighView="front",knightColor="white",knightSize="",impossibleColor="black",impossibleSize="",whiteArtSize="";
+const longSleeveColors={
+black:{name:"مشکی",image:"images/long-sleeve-black.jpg"},
+white:{name:"سفید",image:"images/long-sleeve-white.jpg"},
+sadri:{name:"صدری",image:"images/long-sleeve-sadri.jpg"}
+};
+
+let cart=[],selectedSneaker="",sneakerSize="",shirtColor="",shirtSize="",shirtSlide=0,sweaterColor="charcoal",sweaterSlide=0,hoodieSize="",catchColor="gray",catchSize="",flyHighSize="",flyHighView="front",knightColor="white",knightSize="",impossibleColor="black",impossibleSize="",whiteArtSize="",afterDarkSize="",afterDarkView="front",longSleeveColor="black",longSleeveSize="";
 
 function loadSharedCart(){
 try{cart=window.RosepinaCart.get();if(!Array.isArray(cart))cart=[]}
@@ -531,13 +580,11 @@ document.getElementById("sneaker-quantity").value=1;
 document.querySelectorAll("#sneaker-order .size-options button").forEach(b=>b.classList.remove("active"));
 document.getElementById("sneaker-order").style.display="block";document.body.style.overflow="hidden";
 }
-
 function selectSneakerSize(size){
 sneakerSize=size;
 document.getElementById("sneaker-size-label").textContent="سایز انتخابی: "+size;
 document.querySelectorAll("#sneaker-order .size-options button").forEach(b=>b.classList.toggle("active",Number(b.textContent.trim())===size));
 }
-
 function addSneakerToCart(){
 if(!sneakerSize)return alert("لطفاً سایز کتونی را انتخاب کنید.");
 const qty=validQuantity("sneaker-quantity");if(!qty)return;
@@ -548,7 +595,6 @@ closeOrder("sneaker-order");openCart();
 
 /* پیراهن */
 const shirtImages=["images/shirt-cotton-colors.png",...Object.values(shirtColors).map(x=>x.image)];
-
 function openShirtOrder(){
 shirtColor="";shirtSize="";shirtSlide=0;
 document.getElementById("shirt-quantity").value=1;
@@ -557,28 +603,23 @@ document.getElementById("shirt-size-label").textContent="سایز انتخابی
 document.querySelectorAll("#shirt-order button").forEach(b=>b.classList.remove("active"));
 document.getElementById("shirt-order").style.display="block";document.body.style.overflow="hidden";updateShirtSlide();
 }
-
 function updateShirtSlide(){
 document.getElementById("shirt-image").src=shirtImages[shirtSlide];
 document.getElementById("shirt-counter").textContent=(shirtSlide+1).toLocaleString("fa-IR")+" از "+shirtImages.length.toLocaleString("fa-IR");
 }
-
 function changeShirtSlide(n){
 shirtSlide=(shirtSlide+n+shirtImages.length)%shirtImages.length;updateShirtSlide();
 const key=Object.keys(shirtColors)[shirtSlide-1];if(key)selectShirtColor(key);
 }
-
 function selectShirtColor(color){
 shirtColor=color;shirtSlide=Object.keys(shirtColors).indexOf(color)+1;updateShirtSlide();
 document.getElementById("shirt-color-label").textContent="رنگ انتخابی: "+shirtColors[color].name;
 document.querySelectorAll("#shirt-order .color-options button").forEach(b=>b.classList.toggle("active",b.dataset.color===color));
 }
-
 function selectShirtSize(size){
 shirtSize=size;document.getElementById("shirt-size-label").textContent="سایز انتخابی: "+size;
 document.querySelectorAll("#shirt-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
 }
-
 function addShirtToCart(){
 if(!shirtColor)return alert("لطفاً رنگ پیراهن را انتخاب کنید.");
 if(!shirtSize)return alert("لطفاً سایز پیراهن را انتخاب کنید.");
@@ -589,13 +630,11 @@ closeOrder("shirt-order");openCart();
 
 /* بافت */
 const sweaterKeys=Object.keys(sweaterColors);
-
 function openSweaterOrder(){
 sweaterSlide=sweaterKeys.indexOf(sweaterColor);if(sweaterSlide<0)sweaterSlide=0;
 document.getElementById("sweater-quantity").value=1;
 document.getElementById("sweater-order").style.display="block";document.body.style.overflow="hidden";updateSweaterSlide();
 }
-
 function updateSweaterSlide(){
 const key=sweaterKeys[sweaterSlide];sweaterColor=key;
 document.getElementById("sweater-image").src=sweaterColors[key].image;
@@ -603,10 +642,8 @@ document.getElementById("sweater-counter").textContent=(sweaterSlide+1).toLocale
 document.getElementById("sweater-color-label").textContent="رنگ انتخابی: "+sweaterColors[key].name;
 document.querySelectorAll("#sweater-order .color-options button").forEach(b=>b.classList.toggle("active",b.dataset.color===key));
 }
-
 function changeSweaterSlide(n){sweaterSlide=(sweaterSlide+n+sweaterKeys.length)%sweaterKeys.length;updateSweaterSlide()}
 function selectSweaterColor(color){sweaterSlide=sweaterKeys.indexOf(color);if(sweaterSlide>=0)updateSweaterSlide()}
-
 function addSweaterToCart(){
 const qty=validQuantity("sweater-quantity");if(!qty)return;
 addItem({product:"sweater",id:"sweater",name:"بافت یقه‌اسکی",image:sweaterColors[sweaterColor].image,size:"Free Size",color:sweaterColor,colorName:sweaterColors[sweaterColor].name,quantity:qty,price:prices.sweater});
@@ -621,12 +658,10 @@ document.getElementById("hoodie-quantity").value=1;
 document.querySelectorAll("#hoodie-order .size-options button").forEach(b=>b.classList.remove("active"));
 document.getElementById("hoodie-order").style.display="block";document.body.style.overflow="hidden";
 }
-
 function selectHoodieSize(size){
 hoodieSize=size;document.getElementById("hoodie-size-label").textContent="سایز انتخابی: "+size;
 document.querySelectorAll("#hoodie-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
 }
-
 function addHoodieToCart(){
 if(!hoodieSize)return alert("لطفاً سایز هودی را انتخاب کنید.");
 const qty=validQuantity("hoodie-quantity");if(!qty)return;
@@ -644,7 +679,6 @@ document.body.style.overflow="hidden";
 selectCatchColor("gray");
 document.querySelectorAll("#catch-order .size-options button").forEach(b=>b.classList.remove("active"));
 }
-
 function selectCatchColor(color){
 if(!catchColors[color])return;
 catchColor=color;
@@ -653,13 +687,11 @@ document.getElementById("catch-image").alt="هودی CATCH رنگ "+catchColors[
 document.getElementById("catch-color-label").textContent="رنگ انتخابی: "+catchColors[color].name;
 document.querySelectorAll("#catch-order .color-options button").forEach(b=>b.classList.toggle("active",b.dataset.color===color));
 }
-
 function selectCatchSize(size){
 catchSize=size;
 document.getElementById("catch-size-label").textContent="سایز انتخابی: "+size;
 document.querySelectorAll("#catch-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
 }
-
 function addCatchToCart(){
 if(!catchColor)return alert("لطفاً رنگ هودی را انتخاب کنید.");
 if(!catchSize)return alert("لطفاً سایز هودی را انتخاب کنید.");
@@ -679,7 +711,6 @@ document.getElementById("flyhigh-order").style.display="block";
 document.body.style.overflow="hidden";
 selectFlyHighView("front");
 }
-
 function selectFlyHighView(view){
 if(view!=="front"&&view!=="back")return;
 flyHighView=view;
@@ -688,13 +719,11 @@ document.getElementById("flyhigh-image").src=image;
 document.getElementById("flyhigh-view-label").textContent=view==="front"?"نمای انتخابی: جلو":"نمای انتخابی: پشت";
 document.querySelectorAll("#flyhigh-order .color-options button").forEach((b,i)=>b.classList.toggle("active",(i===0&&view==="front")||(i===1&&view==="back")));
 }
-
 function selectFlyHighSize(size){
 flyHighSize=size;
 document.getElementById("flyhigh-size-label").textContent="سایز انتخابی: "+size;
 document.querySelectorAll("#flyhigh-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
 }
-
 function addFlyHighToCart(){
 if(!flyHighSize)return alert("لطفاً سایز هودی را انتخاب کنید.");
 const qty=validQuantity("flyhigh-quantity");if(!qty)return;
@@ -713,7 +742,6 @@ document.body.style.overflow="hidden";
 selectKnightColor("white");
 document.querySelectorAll("#knight-order .size-options button").forEach(b=>b.classList.remove("active"));
 }
-
 function selectKnightColor(color){
 if(!knightColors[color])return;
 knightColor=color;
@@ -722,13 +750,11 @@ document.getElementById("knight-image").alt="سویشرت شوالیه "+knightC
 document.getElementById("knight-color-label").textContent="رنگ انتخابی: "+knightColors[color].name;
 document.querySelectorAll("#knight-order .color-options button").forEach(b=>b.classList.toggle("active",b.dataset.color===color));
 }
-
 function selectKnightSize(size){
 knightSize=size;
 document.getElementById("knight-size-label").textContent="سایز انتخابی: "+size;
 document.querySelectorAll("#knight-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
 }
-
 function addKnightToCart(){
 if(!knightColor)return alert("لطفاً رنگ سویشرت را انتخاب کنید.");
 if(!knightSize)return alert("لطفاً سایز سویشرت را انتخاب کنید.");
@@ -740,8 +766,7 @@ closeOrder("knight-order");openCart();
 
 /* دورس IMPOSSIBLE */
 function openImpossibleOrder(){
-impossibleColor="black";
-impossibleSize="";
+impossibleColor="black";impossibleSize="";
 document.getElementById("impossible-quantity").value=1;
 document.getElementById("impossible-size-label").textContent="سایز انتخابی: انتخاب نشده";
 document.getElementById("impossible-order").style.display="block";
@@ -749,45 +774,26 @@ document.body.style.overflow="hidden";
 selectImpossibleColor("black");
 document.querySelectorAll("#impossible-order .size-options button").forEach(b=>b.classList.remove("active"));
 }
-
 function selectImpossibleColor(color){
 if(!impossibleColors[color])return;
 impossibleColor=color;
 document.getElementById("impossible-image").src=impossibleColors[color].image;
 document.getElementById("impossible-image").alt="دورس IMPOSSIBLE "+impossibleColors[color].name;
 document.getElementById("impossible-color-label").textContent="رنگ انتخابی: "+impossibleColors[color].name;
-document.querySelectorAll("#impossible-order .color-options button").forEach(b=>{
-b.classList.toggle("active",b.dataset.color===color);
-});
+document.querySelectorAll("#impossible-order .color-options button").forEach(b=>b.classList.toggle("active",b.dataset.color===color));
 }
-
 function selectImpossibleSize(size){
 impossibleSize=size;
 document.getElementById("impossible-size-label").textContent="سایز انتخابی: "+size;
-document.querySelectorAll("#impossible-order .size-options button").forEach(b=>{
-b.classList.toggle("active",b.textContent.trim()===size);
-});
+document.querySelectorAll("#impossible-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
 }
-
 function addImpossibleToCart(){
 if(!impossibleColor)return alert("لطفاً رنگ دورس را انتخاب کنید.");
 if(!impossibleSize)return alert("لطفاً سایز دورس را انتخاب کنید.");
-const qty=validQuantity("impossible-quantity");
-if(!qty)return;
+const qty=validQuantity("impossible-quantity");if(!qty)return;
 const selected=impossibleColors[impossibleColor];
-addItem({
-product:"impossible-sweatshirt",
-id:"impossible-sweatshirt",
-name:"دورس IMPOSSIBLE",
-image:selected.image,
-size:impossibleSize,
-color:impossibleColor,
-colorName:selected.name,
-quantity:qty,
-price:prices.impossible
-});
-closeOrder("impossible-order");
-openCart();
+addItem({product:"impossible-sweatshirt",id:"impossible-sweatshirt",name:"دورس IMPOSSIBLE",image:selected.image,size:impossibleSize,color:impossibleColor,colorName:selected.name,quantity:qty,price:prices.impossible});
+closeOrder("impossible-order");openCart();
 }
 
 /* دورس WHITE ART */
@@ -799,41 +805,85 @@ document.querySelectorAll("#whiteart-order .size-options button").forEach(b=>b.c
 document.getElementById("whiteart-order").style.display="block";
 document.body.style.overflow="hidden";
 }
-
 function selectWhiteArtSize(size){
 whiteArtSize=size;
 document.getElementById("whiteart-size-label").textContent="سایز انتخابی: "+size;
-document.querySelectorAll("#whiteart-order .size-options button").forEach(b=>{
-b.classList.toggle("active",b.textContent.trim()===size);
-});
+document.querySelectorAll("#whiteart-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
 }
-
 function addWhiteArtToCart(){
 if(!whiteArtSize)return alert("لطفاً سایز دورس را انتخاب کنید.");
-const qty=validQuantity("whiteart-quantity");
-if(!qty)return;
+const qty=validQuantity("whiteart-quantity");if(!qty)return;
+addItem({product:"white-art",id:"white-art",name:"دورس WHITE ART",image:"images/white-art.jpg",size:whiteArtSize,color:"white",colorName:"سفید",quantity:qty,price:prices.whiteart});
+closeOrder("whiteart-order");openCart();
+}
 
-addItem({
-product:"white-art",
-id:"white-art",
-name:"دورس WHITE ART",
-image:"images/white-art.jpg",
-size:whiteArtSize,
-color:"white",
-colorName:"سفید",
-quantity:qty,
-price:prices.whiteart
-});
+/* AFTER DARK */
+function openAfterDarkOrder(){
+afterDarkSize="";
+document.getElementById("afterdark-quantity").value=1;
+document.getElementById("afterdark-size-label").textContent="سایز انتخابی: انتخاب نشده";
+document.querySelectorAll("#afterdark-order .size-options button").forEach(b=>b.classList.remove("active"));
+document.getElementById("afterdark-order").style.display="block";
+document.body.style.overflow="hidden";
+selectAfterDarkView("front");
+}
+function selectAfterDarkView(view){
+afterDarkView=view;
+const image=view==="front"?"images/after-dark.jpg":"images/after-dark-back.jpg";
+document.getElementById("afterdark-image").src=image;
+document.getElementById("afterdark-view-label").textContent=view==="front"?"نمای انتخابی: جلو":"نمای انتخابی: پشت";
+document.getElementById("afterdark-front-button").classList.toggle("active",view==="front");
+document.getElementById("afterdark-back-button").classList.toggle("active",view==="back");
+}
+function selectAfterDarkSize(size){
+afterDarkSize=size;
+document.getElementById("afterdark-size-label").textContent="سایز انتخابی: "+size;
+document.querySelectorAll("#afterdark-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
+}
+function addAfterDarkToCart(){
+if(!afterDarkSize)return alert("لطفاً سایز دورس را انتخاب کنید.");
+const qty=validQuantity("afterdark-quantity");if(!qty)return;
+const image=afterDarkView==="front"?"images/after-dark.jpg":"images/after-dark-back.jpg";
+addItem({product:"after-dark",id:"after-dark",name:"دورس AFTER DARK",image:image,size:afterDarkSize,color:"black",colorName:"مشکی",quantity:qty,price:prices.afterdark});
+closeOrder("afterdark-order");openCart();
+}
 
-closeOrder("whiteart-order");
-openCart();
+/* LONG SLEEVE */
+function openLongSleeveOrder(){
+longSleeveColor="black";longSleeveSize="";
+document.getElementById("longsleeve-quantity").value=1;
+document.getElementById("longsleeve-size-label").textContent="سایز انتخابی: انتخاب نشده";
+document.getElementById("longsleeve-order").style.display="block";
+document.body.style.overflow="hidden";
+selectLongSleeveColor("black");
+document.querySelectorAll("#longsleeve-order .size-options button").forEach(b=>b.classList.remove("active"));
+}
+function selectLongSleeveColor(color){
+if(!longSleeveColors[color])return;
+longSleeveColor=color;
+document.getElementById("longsleeve-image").src=longSleeveColors[color].image;
+document.getElementById("longsleeve-image").alt="لانگ استیو "+longSleeveColors[color].name;
+document.getElementById("longsleeve-color-label").textContent="رنگ انتخابی: "+longSleeveColors[color].name;
+document.querySelectorAll("#longsleeve-order .color-options button").forEach(b=>b.classList.toggle("active",b.dataset.color===color));
+}
+function selectLongSleeveSize(size){
+longSleeveSize=size;
+document.getElementById("longsleeve-size-label").textContent="سایز انتخابی: "+size;
+document.querySelectorAll("#longsleeve-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
+}
+function addLongSleeveToCart(){
+if(!longSleeveColor)return alert("لطفاً رنگ لانگ استیو را انتخاب کنید.");
+if(!longSleeveSize)return alert("لطفاً سایز لانگ استیو را انتخاب کنید.");
+const qty=validQuantity("longsleeve-quantity");if(!qty)return;
+const selected=longSleeveColors[longSleeveColor];
+addItem({product:"long-sleeve",id:"long-sleeve",name:"LONG SLEEVE",image:selected.image,size:longSleeveSize,color:longSleeveColor,colorName:selected.name,quantity:qty,price:prices.longsleeve});
+closeOrder("longsleeve-order");openCart();
 }
 
 /* سبد خرید مشترک */
 function safe(s){
 return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
-
 function renderCart(){
 loadSharedCart();
 document.getElementById("cart-count").textContent=cart.reduce((s,x)=>s+(Number(x.quantity)||0),0).toLocaleString("fa-IR");
@@ -858,7 +908,6 @@ ${x.image?`<img src="${safe(x.image)}" alt="" style="width:75px;height:75px;obje
 </div>`).join("");
 document.getElementById("cart-total").textContent=money(cart.reduce((s,x)=>s+(Number(x.price)||0)*(Number(x.quantity)||0),0));
 }
-
 function changeQty(i,n){
 loadSharedCart();if(!cart[i])return;
 cart[i].quantity=(Number(cart[i].quantity)||0)+n;
@@ -866,14 +915,11 @@ if(cart[i].quantity<1)cart.splice(i,1);
 if(cart[i]&&cart[i].quantity>20)cart[i].quantity=20;
 saveCart();
 }
-
 function removeItem(i){loadSharedCart();cart.splice(i,1);saveCart()}
-
 function clearCart(){
 loadSharedCart();if(!cart.length)return;
 if(confirm("سبد خرید خالی شود؟")){cart=[];saveCart()}
 }
-
 function openCart(){renderCart();document.getElementById("men-cart").classList.add("open");document.body.style.overflow="hidden"}
 function closeCart(){document.getElementById("men-cart").classList.remove("open");document.body.style.overflow=""}
 function cartBackdrop(e){if(e.target.id==="men-cart")closeCart()}
