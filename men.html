@@ -57,7 +57,7 @@ body>.hero img{display:block!important;width:100%!important;height:auto!importan
 .sneaker-info button,.action-button{background:#292929;color:white;border:0;padding:12px 18px;width:100%;font-size:13px}
 .empty-message{text-align:center;padding:55px 15px;background:#fff;color:#777;font-size:13px;border-radius:8px}
 
-#sneaker-order,#shirt-order,#sweater-order,#hoodie-order,#catch-order{
+#sneaker-order,#shirt-order,#sweater-order,#hoodie-order,#catch-order,#flyhigh-order{
  display:none;position:fixed;inset:0;z-index:10001;background:#f5f0e9;
  overflow-y:auto;padding:25px 18px
 }
@@ -184,13 +184,22 @@ body>.hero img{display:block!important;width:100%!important;height:auto!importan
 <div class="sneakers-grid">
 <article class="product-card"><img src="images/blue-grey-hoodie.jpg" alt="هودی آبی با کلاه طوسی"><div class="product-info"><h3>هودی آبی با کلاه طوسی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openHoodieOrder()">انتخاب سایز</button></div></article>
 
-<!-- محصول جدید CATCH -->
 <article class="product-card">
-<img src="images/catch-hoodie-gray.jpg" alt="هودی CATCH طوسی">
+<img src="images/catch-hoodie-gray.png" alt="هودی CATCH طوسی">
 <div class="product-info">
 <h3>هودی CATCH مردانه</h3>
 <p>۶,۸۰۰,۰۰۰ تومان</p>
 <button class="action-button" onclick="openCatchOrder()">انتخاب رنگ و سایز</button>
+</div>
+</article>
+
+<!-- FLY HIGH -->
+<article class="product-card">
+<img src="images/fly-high-front.jpg" alt="هودی FLY HIGH طوسی">
+<div class="product-info">
+<h3>هودی FLY HIGH مردانه</h3>
+<p>۶,۸۰۰,۰۰۰ تومان</p>
+<button class="action-button" onclick="openFlyHighOrder()">مشاهده و انتخاب سایز</button>
 </div>
 </article>
 </div>
@@ -267,20 +276,18 @@ body>.hero img{display:block!important;width:100%!important;height:auto!importan
 <button class="order-submit" onclick="addHoodieToCart()">افزودن به سبد خرید</button>
 </div></section>
 
-<!-- پنجره انتخاب رنگ و سایز CATCH -->
+<!-- پنجره CATCH -->
 <section id="catch-order"><div class="order-inner">
 <button class="back-button" onclick="closeOrder('catch-order')">بازگشت</button>
 <h2>هودی CATCH مردانه</h2>
-<img id="catch-image" src="images/catch-hoodie-gray.jpg" alt="هودی CATCH">
+<img id="catch-image" src="images/catch-hoodie-gray.png" alt="هودی CATCH">
 <p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>
-
 <h3>انتخاب رنگ</h3>
 <div class="color-options">
 <button data-color="gray" onclick="selectCatchColor('gray')">طوسی</button>
 <button data-color="navy" onclick="selectCatchColor('navy')">سرمه‌ای</button>
 </div>
 <p id="catch-color-label">رنگ انتخابی: طوسی</p>
-
 <h3>انتخاب سایز</h3>
 <div class="size-options">
 <button onclick="selectCatchSize('M')">M</button>
@@ -289,10 +296,35 @@ body>.hero img{display:block!important;width:100%!important;height:auto!importan
 <button onclick="selectCatchSize('XXL')">XXL</button>
 </div>
 <p id="catch-size-label">سایز انتخابی: انتخاب نشده</p>
-
 <h3>تعداد</h3>
 <input id="catch-quantity" type="number" min="1" max="20" value="1">
 <button class="order-submit" onclick="addCatchToCart()">افزودن به سبد خرید</button>
+</div></section>
+
+<!-- پنجره FLY HIGH -->
+<section id="flyhigh-order"><div class="order-inner">
+<button class="back-button" onclick="closeOrder('flyhigh-order')">بازگشت</button>
+<h2>هودی FLY HIGH مردانه</h2>
+<img id="flyhigh-image" src="images/fly-high-front.jpg" alt="هودی FLY HIGH طوسی">
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>
+<h3>نمای محصول</h3>
+<div class="color-options">
+<button class="active" onclick="selectFlyHighView('front')">نمای جلو</button>
+<button onclick="selectFlyHighView('back')">نمای پشت</button>
+</div>
+<p id="flyhigh-view-label">نمای انتخابی: جلو</p>
+<p>رنگ: طوسی</p>
+<h3>انتخاب سایز</h3>
+<div class="size-options">
+<button onclick="selectFlyHighSize('M')">M</button>
+<button onclick="selectFlyHighSize('L')">L</button>
+<button onclick="selectFlyHighSize('XL')">XL</button>
+<button onclick="selectFlyHighSize('XXL')">XXL</button>
+</div>
+<p id="flyhigh-size-label">سایز انتخابی: انتخاب نشده</p>
+<h3>تعداد</h3>
+<input id="flyhigh-quantity" type="number" min="1" max="20" value="1">
+<button class="order-submit" onclick="addFlyHighToCart()">افزودن به سبد خرید</button>
 </div></section>
 
 <button class="cart-floating" onclick="openCart()">سبد خرید <span id="cart-count">۰</span></button>
@@ -310,7 +342,7 @@ body>.hero img{display:block!important;width:100%!important;height:auto!importan
 <script src="cart.js"></script>
 <script>
 const WHATSAPP_NUMBER="989120193510";
-const prices={sneaker:3000000,shirt:2000000,sweater:3000000,hoodie:6800000,catch:6800000};
+const prices={sneaker:3000000,shirt:2000000,sweater:3000000,hoodie:6800000,catch:6800000,flyhigh:6800000};
 
 const sneakers={
  "jordan-black":{name:"جردن وان مشکی، کرم و قرمز",image:"images/jordan-1-black-cream-red.png"},
@@ -336,14 +368,12 @@ const sweaterColors={
  black:{name:"مشکی",image:"images/sweater-black.jpg"},
  olive:{name:"زیتونی",image:"images/sweater-olive.jpg"}
 };
-
-/* رنگ‌های هودی CATCH */
 const catchColors={
- gray:{name:"طوسی",image:"images/catch-hoodie-gray.jpg"},
+ gray:{name:"طوسی",image:"images/catch-hoodie-gray.png"},
  navy:{name:"سرمه‌ای",image:"images/catch-hoodie-navy.jpg"}
 };
 
-let cart=[],selectedSneaker="",sneakerSize="",shirtColor="",shirtSize="",shirtSlide=0,sweaterColor="charcoal",sweaterSlide=0,hoodieSize="",catchColor="gray",catchSize="";
+let cart=[],selectedSneaker="",sneakerSize="",shirtColor="",shirtSize="",shirtSlide=0,sweaterColor="charcoal",sweaterSlide=0,hoodieSize="",catchColor="gray",catchSize="",flyHighSize="",flyHighView="front";
 
 function loadSharedCart(){
  try{cart=window.RosepinaCart.get();if(!Array.isArray(cart))cart=[]}
@@ -488,10 +518,9 @@ function addHoodieToCart(){
  closeOrder("hoodie-order");openCart();
 }
 
-/* هودی CATCH: انتخاب رنگ و سایز */
+/* هودی CATCH */
 function openCatchOrder(){
- catchColor="gray";
- catchSize="";
+ catchColor="gray";catchSize="";
  document.getElementById("catch-quantity").value=1;
  document.getElementById("catch-size-label").textContent="سایز انتخابی: انتخاب نشده";
  document.getElementById("catch-order").style.display="block";
@@ -518,18 +547,49 @@ function addCatchToCart(){
  const qty=validQuantity("catch-quantity");if(!qty)return;
  const selected=catchColors[catchColor];
  addItem({
-  product:"catch-hoodie",
-  id:"catch-hoodie",
-  name:"هودی CATCH مردانه",
-  image:selected.image,
-  size:catchSize,
-  color:catchColor,
-  colorName:selected.name,
-  quantity:qty,
-  price:prices.catch
+  product:"catch-hoodie",id:"catch-hoodie",name:"هودی CATCH مردانه",
+  image:selected.image,size:catchSize,color:catchColor,
+  colorName:selected.name,quantity:qty,price:prices.catch
  });
- closeOrder("catch-order");
- openCart();
+ closeOrder("catch-order");openCart();
+}
+
+/* هودی FLY HIGH */
+function openFlyHighOrder(){
+ flyHighSize="";
+ document.getElementById("flyhigh-quantity").value=1;
+ document.getElementById("flyhigh-size-label").textContent="سایز انتخابی: انتخاب نشده";
+ document.querySelectorAll("#flyhigh-order .size-options button").forEach(b=>b.classList.remove("active"));
+ document.getElementById("flyhigh-order").style.display="block";
+ document.body.style.overflow="hidden";
+ selectFlyHighView("front");
+}
+function selectFlyHighView(view){
+ if(view!=="front"&&view!=="back")return;
+ flyHighView=view;
+ const image=view==="front"?"images/fly-high-front.jpg":"images/fly-high-back.jpg";
+ document.getElementById("flyhigh-image").src=image;
+ document.getElementById("flyhigh-view-label").textContent=view==="front"?"نمای انتخابی: جلو":"نمای انتخابی: پشت";
+ document.querySelectorAll("#flyhigh-order .color-options button").forEach((b,i)=>{
+  b.classList.toggle("active",(i===0&&view==="front")||(i===1&&view==="back"));
+ });
+}
+function selectFlyHighSize(size){
+ flyHighSize=size;
+ document.getElementById("flyhigh-size-label").textContent="سایز انتخابی: "+size;
+ document.querySelectorAll("#flyhigh-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
+}
+function addFlyHighToCart(){
+ if(!flyHighSize)return alert("لطفاً سایز هودی را انتخاب کنید.");
+ const qty=validQuantity("flyhigh-quantity");if(!qty)return;
+ const image=flyHighView==="front"?"images/fly-high-front.jpg":"images/fly-high-back.jpg";
+ addItem({
+  product:"fly-high-hoodie",id:"fly-high-hoodie",
+  name:"هودی FLY HIGH مردانه",image:image,
+  size:flyHighSize,color:"gray",colorName:"طوسی",
+  quantity:qty,price:prices.flyhigh
+ });
+ closeOrder("flyhigh-order");openCart();
 }
 
 /* سبد خرید مشترک */
