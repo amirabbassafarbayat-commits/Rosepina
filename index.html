@@ -1,174 +1,1056 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta name="google-site-verification" content="XWEAEhMjyiHr8aEJ6vam_-JSCtDRPnE28LKO0r8zXEU">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>ROSEPINA | فروشگاه مد و لباس</title>
 <meta name="description" content="فروشگاه آنلاین ROSEPINA؛ انتخابی خاص برای استایل زنانه و مردانه.">
 <meta name="theme-color" content="#11110f">
+
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=47">
+
+<link rel="stylesheet" href="style.css?v=48">
 
 <style>
-:root{--black:#11110f;--cream:#f5f0e9;--gold:#bd9865;--text:#24221f}
+:root{
+  --black:#11110f;
+  --cream:#f5f0e9;
+  --white:#fff;
+  --gold:#bd9865;
+  --gold-light:#ddc39d;
+  --text:#24221f;
+  --muted:#81796f;
+  --border:#e6ddd1;
+}
+
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--text);font-family:"Vazirmatn",sans-serif}
+
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:90px;
+}
+
+body{
+  margin:0;
+  background:var(--cream);
+  color:var(--text);
+  font-family:"Vazirmatn",sans-serif;
+}
+
+body,button,input,select{
+  font-family:"Vazirmatn",sans-serif;
+}
+
 a{color:inherit}
-.announcement{background:var(--black);color:#e6c99d;text-align:center;padding:7px 12px;font-size:11px}
-.announcement p{margin:0;letter-spacing:3px;font-family:"DM Sans",sans-serif}
-.announcement span{font-size:10px}
-.rp-header{height:76px;padding:0 4%;background:#11110f;color:white;display:flex;align-items:center;justify-content:space-between;gap:20px;position:sticky;top:0;z-index:100;border-bottom:1px solid rgba(189,152,101,.3)}
-.rp-logo{width:175px;height:60px;display:flex;align-items:center;flex-shrink:0}
-.rp-logo img{width:100%;height:100%;object-fit:contain}
-.rp-navigation{display:flex;gap:30px;align-items:center}
-.rp-navigation a{color:#eee;text-decoration:none;font-size:13px;transition:.2s}
-.rp-navigation a:hover{color:var(--gold)}
-.rp-header-icons{display:flex;align-items:center;gap:20px}
-.rp-header-icons a,.cart-header-button,.phone-header-button{color:white;text-decoration:none;font-size:23px;background:none;border:0;cursor:pointer;position:relative;font-family:inherit;padding:0}
-.rp-header-icons a:hover,.phone-header-button:hover{color:var(--gold)}
-#cart-count{position:absolute;top:-8px;right:-10px;background:var(--gold);color:#111;width:19px;height:19px;border-radius:50%;font-size:10px;display:grid;place-items:center}
 
-.hero-image-section{position:relative;width:100%;height:590px;overflow:hidden;background:var(--cream);padding:0 28px}
-.hero-slide{position:absolute;inset:0 28px;width:auto;height:100%;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .8s ease;background:var(--cream)}
-.hero-slide.active{opacity:1;visibility:visible}
-.hero-image{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain!important;object-position:center}
-.hero-luxury-content,.hero-image-section::after{display:none!important}
-.hero-slider-controls{position:absolute;z-index:4;bottom:20px;left:7%;display:flex;gap:10px;align-items:center;direction:ltr}
-.hero-slider-arrow{width:34px;height:34px;border:1px solid #92734b;border-radius:50%;color:#171715;background:rgba(245,240,233,.8);cursor:pointer}
-.hero-slider-dot{width:8px;height:8px;border:0;border-radius:50%;background:#aaa;cursor:pointer}
-.hero-slider-dot.active{background:var(--gold)}
+button{font-family:inherit}
 
-.section{padding:65px 5%}
-.intro{display:flex;justify-content:space-between;align-items:center;gap:35px;background:#eee7dd}
-.intro-number{font:13px "DM Sans",sans-serif;letter-spacing:3px;color:#9b805b}
-.intro-content{max-width:620px}
-.intro-content h2{font-size:35px;line-height:1.5;margin:0 0 12px}
-.intro-content h2 span,.section-title h2 span{color:#ad8755}
-.intro-content p{line-height:2.2;font-size:14px;color:#625d56}
-.text-link{display:inline-block;margin-top:10px;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:5px}
-.section-title{display:flex;justify-content:space-between;align-items:end;margin-bottom:25px}
-.eyebrow{color:#9c805c;letter-spacing:2px;font-size:11px}
-.section-title h2{margin:5px 0 0;font-size:27px}
-.section-counter{font-size:11px;color:#888}
+.announcement{
+  background:var(--black);
+  color:var(--gold-light);
+  text-align:center;
+  padding:8px 12px;
+  font-size:11px;
+}
 
-.collection-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.collection-card{height:340px;position:relative;display:block;overflow:hidden;color:white;text-decoration:none;background:#302a25}
-.collection-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.collection-card:hover img{transform:scale(1.05)}
-.collection-card::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),transparent)}
-.collection-overlay{position:absolute;z-index:2;top:50%;right:8%;transform:translateY(-50%)}
-.collection-overlay span{font:11px "DM Sans",sans-serif;letter-spacing:2px}
-.collection-overlay h3{font-size:28px}
-.collection-overlay b{font-size:12px;border-bottom:1px solid var(--gold);padding-bottom:6px}
+.announcement p{
+  margin:0;
+  letter-spacing:3px;
+  font-family:"DM Sans",sans-serif;
+}
 
-.products{background:#f8f5f0}
-.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.product-card{background:#fff;border:1px solid #e8dfd4;display:flex;flex-direction:column;min-width:0}
-.product-image{height:260px;position:relative;display:block;overflow:hidden;background:#e8e0d8}
-.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.product-card:hover .product-image img{transform:scale(1.04)}
-.product-tag{position:absolute;top:12px;left:12px;background:#111;color:white;border-radius:20px;padding:5px 12px;font:10px "DM Sans",sans-serif}
-.product-info{padding:17px 13px 8px;display:flex;justify-content:space-between;align-items:center;gap:8px}
-.product-category{font:10px "DM Sans",sans-serif;color:#99846d}
-.product-info h3{font-size:15px;margin:5px 0}
-.product-price{font-size:12px;font-weight:700;white-space:nowrap}
-.product-size{padding:5px 13px 14px}
-.product-size label{display:block;font-size:12px;margin-bottom:6px}
-.product-size select{width:100%;padding:9px;border:1px solid #ddd2c5;background:white;font-family:inherit}
-.product-order-button{margin:auto 12px 12px;padding:12px;background:#171715;border:1px solid #171715;color:white;font-family:inherit;cursor:pointer;transition:.2s}
-.product-order-button:hover{background:var(--gold);border-color:var(--gold);color:#111}
-.products-bottom{display:flex;justify-content:space-between;margin-top:35px;font:12px "DM Sans",sans-serif}
-.products-bottom a{color:#92734b}
+.announcement span{
+  font-size:10px;
+  color:#d5c7b5;
+}
 
-.editorial-slider{position:relative;width:100%;height:450px;overflow:hidden;background:var(--cream);color:white;padding:0 28px}
-.editorial-slide{position:absolute;inset:0 28px;width:auto;height:100%;opacity:0;visibility:hidden;transition:opacity .7s ease;background:var(--cream)}
-.editorial-slide.active{opacity:1;visibility:visible}
-.editorial-slide>img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain!important;object-position:center;opacity:1;background:var(--cream)}
-.editorial-content{display:none!important}
-.editorial-controls{position:absolute;z-index:5;bottom:20px;left:7%;display:flex;align-items:center;gap:14px;direction:ltr;color:#171715;font:12px "DM Sans",sans-serif}
-.editorial-controls button{width:34px;height:34px;border:1px solid #92734b;border-radius:50%;background:rgba(245,240,233,.8);color:#171715;cursor:pointer;font-size:20px}
-.editorial-controls button:hover{background:#bd9865;color:#111}
+/* HEADER */
 
-.about{display:flex;justify-content:space-between;gap:40px;align-items:center}
-.about h2{font-size:35px}
-.about h2 span{color:#ad8755}
-.about-right{max-width:520px;line-height:2.2;color:#625d56}
+.rp-header{
+  min-height:78px;
+  padding:0 5%;
+  background:rgba(17,17,15,.98);
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  position:sticky;
+  top:0;
+  z-index:100;
+  border-bottom:1px solid rgba(189,152,101,.3);
+  box-shadow:0 5px 25px rgba(0,0,0,.08);
+}
 
-.rp-footer{background:#11110f;color:#eee6dc;padding:45px 5% 20px}
-.rp-footer-main{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:35px;padding-bottom:35px}
-.rp-footer-logo{display:block;width:200px;height:75px}
-.rp-footer-logo img{width:100%;height:100%;object-fit:contain}
-.rp-footer h3{color:var(--gold);font-size:15px}
-.rp-footer a{display:block;color:#ddd;text-decoration:none;font-size:13px;margin:10px 0}
-.rp-footer a:hover{color:var(--gold)}
-.rp-footer-bottom{border-top:1px solid #51483d;padding-top:18px;display:flex;justify-content:space-between;font:11px "DM Sans",sans-serif}
+.rp-logo{
+  width:175px;
+  height:62px;
+  display:flex;
+  align-items:center;
+  flex-shrink:0;
+}
+
+.rp-logo img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+.rp-navigation{
+  display:flex;
+  gap:32px;
+  align-items:center;
+}
+
+.rp-navigation a{
+  color:#eee;
+  text-decoration:none;
+  font-size:13px;
+  transition:.25s;
+  position:relative;
+}
+
+.rp-navigation a:after{
+  content:"";
+  position:absolute;
+  right:0;
+  bottom:-8px;
+  width:0;
+  height:1px;
+  background:var(--gold);
+  transition:.25s;
+}
+
+.rp-navigation a:hover{
+  color:var(--gold-light);
+}
+
+.rp-navigation a:hover:after{
+  width:100%;
+}
+
+.rp-header-icons{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.rp-header-icons a,
+.cart-header-button,
+.phone-header-button{
+  color:white;
+  text-decoration:none;
+  font-size:22px;
+  background:none;
+  border:0;
+  cursor:pointer;
+  position:relative;
+  font-family:inherit;
+  padding:0;
+}
+
+.rp-header-icons a:hover,
+.phone-header-button:hover,
+.cart-header-button:hover{
+  color:var(--gold);
+}
+
+#cart-count{
+  position:absolute;
+  top:-8px;
+  right:-10px;
+  background:var(--gold);
+  color:#111;
+  width:19px;
+  height:19px;
+  border-radius:50%;
+  font-size:10px;
+  display:grid;
+  place-items:center;
+}
+
+/* HERO */
+
+.hero-image-section{
+  position:relative;
+  width:100%;
+  height:600px;
+  overflow:hidden;
+  background:#e9e1d6;
+  padding:0 28px;
+}
+
+.hero-slide{
+  position:absolute;
+  inset:0 28px;
+  width:auto;
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .8s ease;
+  background:#e9e1d6;
+}
+
+.hero-slide.active{
+  opacity:1;
+  visibility:visible;
+}
+
+.hero-image{
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+}
+
+.hero-slider-controls{
+  position:absolute;
+  z-index:4;
+  bottom:20px;
+  left:7%;
+  display:flex;
+  gap:10px;
+  align-items:center;
+  direction:ltr;
+}
+
+.hero-slider-arrow{
+  width:36px;
+  height:36px;
+  border:1px solid #92734b;
+  border-radius:50%;
+  color:#171715;
+  background:rgba(245,240,233,.9);
+  cursor:pointer;
+  font-size:19px;
+  transition:.2s;
+}
+
+.hero-slider-arrow:hover{
+  background:var(--gold);
+}
+
+.hero-slider-dot{
+  width:8px;
+  height:8px;
+  border:0;
+  border-radius:50%;
+  background:#aaa;
+  cursor:pointer;
+  padding:0;
+}
+
+.hero-slider-dot.active{
+  background:var(--gold);
+  transform:scale(1.3);
+}
+
+/* GENERAL SECTIONS */
+
+.section{
+  padding:75px 6%;
+}
+
+.intro{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:35px;
+  background:#eee7dd;
+}
+
+.intro-number{
+  font:13px "DM Sans",sans-serif;
+  letter-spacing:3px;
+  color:#9b805b;
+}
+
+.intro-content{
+  max-width:650px;
+}
+
+.intro-content h2{
+  font-size:38px;
+  line-height:1.6;
+  margin:0 0 15px;
+  font-weight:700;
+}
+
+.intro-content h2 span,
+.section-title h2 span,
+.about h2 span{
+  color:#ad8755;
+}
+
+.intro-content p{
+  line-height:2.3;
+  font-size:14px;
+  color:#625d56;
+}
+
+.text-link{
+  display:inline-block;
+  margin-top:12px;
+  text-decoration:none;
+  border-bottom:1px solid var(--gold);
+  padding-bottom:6px;
+  font-size:13px;
+  transition:.2s;
+}
+
+.text-link:hover{
+  color:#a17b4b;
+}
+
+.section-title{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  margin-bottom:30px;
+  gap:15px;
+}
+
+.eyebrow{
+  color:#9c805c;
+  letter-spacing:2px;
+  font-size:11px;
+  font-family:"DM Sans",sans-serif;
+}
+
+.section-title h2{
+  margin:7px 0 0;
+  font-size:29px;
+}
+
+.section-counter{
+  font-size:11px;
+  color:#888;
+  direction:ltr;
+}
+
+/* COLLECTIONS */
+
+.collections{
+  background:var(--cream);
+}
+
+.collection-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:22px;
+}
+
+.collection-card{
+  height:370px;
+  position:relative;
+  display:block;
+  overflow:hidden;
+  color:white;
+  text-decoration:none;
+  background:#302a25;
+}
+
+.collection-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .7s;
+}
+
+.collection-card:hover img{
+  transform:scale(1.06);
+}
+
+.collection-card:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,rgba(0,0,0,.6),rgba(0,0,0,.04));
+}
+
+.collection-overlay{
+  position:absolute;
+  z-index:2;
+  top:50%;
+  right:9%;
+  transform:translateY(-50%);
+}
+
+.collection-overlay span{
+  font:11px "DM Sans",sans-serif;
+  letter-spacing:2px;
+}
+
+.collection-overlay h3{
+  font-size:30px;
+  margin:12px 0 18px;
+}
+
+.collection-overlay b{
+  font-size:12px;
+  border-bottom:1px solid var(--gold);
+  padding-bottom:7px;
+  font-weight:500;
+}
+
+/* PRODUCTS */
+
+.products{
+  background:#f9f6f1;
+}
+
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:20px;
+}
+
+.product-card{
+  background:#fff;
+  border:1px solid #e8dfd4;
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  transition:transform .3s,box-shadow .3s;
+}
+
+.product-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 15px 35px rgba(45,35,25,.09);
+}
+
+.product-image{
+  height:275px;
+  position:relative;
+  display:block;
+  overflow:hidden;
+  background:#e8e0d8;
+}
+
+.product-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .5s;
+}
+
+.product-card:hover .product-image img{
+  transform:scale(1.05);
+}
+
+.product-tag{
+  position:absolute;
+  top:13px;
+  left:13px;
+  background:#111;
+  color:white;
+  border-radius:20px;
+  padding:5px 13px;
+  font:10px "DM Sans",sans-serif;
+}
+
+.product-info{
+  padding:17px 14px 8px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+}
+
+.product-category{
+  font:10px "DM Sans",sans-serif;
+  color:#99846d;
+}
+
+.product-info h3{
+  font-size:14px;
+  margin:7px 0;
+}
+
+.product-price{
+  font-size:12px;
+  font-weight:700;
+  white-space:nowrap;
+}
+
+.product-size{
+  padding:7px 14px 14px;
+}
+
+.product-size label{
+  display:block;
+  font-size:12px;
+  margin-bottom:7px;
+}
+
+.product-size select{
+  width:100%;
+  padding:10px;
+  border:1px solid #ddd2c5;
+  background:white;
+  font-family:inherit;
+  outline:none;
+}
+
+.product-size select:focus{
+  border-color:var(--gold);
+}
+
+.product-order-button{
+  margin:auto 12px 12px;
+  padding:13px;
+  background:#171715;
+  border:1px solid #171715;
+  color:white;
+  font-family:inherit;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.product-order-button:hover{
+  background:var(--gold);
+  border-color:var(--gold);
+  color:#111;
+}
+
+.products-bottom{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:35px;
+  font:12px "DM Sans",sans-serif;
+  gap:15px;
+}
+
+.products-bottom a{
+  color:#92734b;
+  text-decoration:none;
+  border-bottom:1px solid var(--gold);
+  padding-bottom:5px;
+}
+
+/* EDITORIAL */
+
+.editorial-slider{
+  position:relative;
+  width:100%;
+  height:470px;
+  overflow:hidden;
+  background:var(--cream);
+  color:white;
+  padding:0 28px;
+}
+
+.editorial-slide{
+  position:absolute;
+  inset:0 28px;
+  width:auto;
+  height:100%;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .7s ease;
+  background:var(--cream);
+}
+
+.editorial-slide.active{
+  opacity:1;
+  visibility:visible;
+}
+
+.editorial-slide>img{
+  display:block;
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+  background:var(--cream);
+}
+
+.editorial-controls{
+  position:absolute;
+  z-index:5;
+  bottom:20px;
+  left:7%;
+  display:flex;
+  align-items:center;
+  gap:14px;
+  direction:ltr;
+  color:#171715;
+  font:12px "DM Sans",sans-serif;
+}
+
+.editorial-controls button{
+  width:36px;
+  height:36px;
+  border:1px solid #92734b;
+  border-radius:50%;
+  background:rgba(245,240,233,.9);
+  color:#171715;
+  cursor:pointer;
+  font-size:20px;
+  transition:.2s;
+}
+
+.editorial-controls button:hover{
+  background:#bd9865;
+}
+
+/* ABOUT */
+
+.about{
+  display:flex;
+  justify-content:space-between;
+  gap:40px;
+  align-items:center;
+  background:#eee7dd;
+}
+
+.about h2{
+  font-size:38px;
+  line-height:1.7;
+  margin:12px 0;
+}
+
+.about-right{
+  max-width:550px;
+  line-height:2.4;
+  color:#625d56;
+  font-size:14px;
+}
+
+/* FOOTER */
+
+.rp-footer{
+  background:#11110f;
+  color:#eee6dc;
+  padding:50px 6% 22px;
+}
+
+.rp-footer-main{
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr;
+  gap:40px;
+  padding-bottom:40px;
+}
+
+.rp-footer-logo{
+  display:block;
+  width:200px;
+  height:75px;
+}
+
+.rp-footer-logo img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+.rp-footer p{
+  color:#aaa198;
+  font-size:13px;
+}
+
+.rp-footer h3{
+  color:var(--gold);
+  font-size:15px;
+}
+
+.rp-footer a{
+  display:block;
+  color:#ddd;
+  text-decoration:none;
+  font-size:13px;
+  margin:12px 0;
+  transition:.2s;
+}
+
+.rp-footer a:hover{
+  color:var(--gold);
+}
+
+.rp-footer-bottom{
+  border-top:1px solid #51483d;
+  padding-top:20px;
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  font:11px "DM Sans",sans-serif;
+}
+
+.rp-footer-bottom a{
+  margin:0;
+}
 
 /* CART */
-.cart-overlay{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.6);opacity:0;visibility:hidden;transition:.25s}
-.cart-overlay.open{opacity:1;visibility:visible}
-.cart-panel{position:absolute;top:0;left:0;width:min(440px,100%);height:100%;overflow-y:auto;padding:24px;background:#f7f2eb;transform:translateX(-100%);transition:.3s}
-.cart-overlay.open .cart-panel{transform:translateX(0)}
-.cart-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #d4c1a8;padding-bottom:15px}
-.cart-heading h2{font-size:19px}
-.cart-heading button{font-size:28px;border:0;background:none;cursor:pointer}
-.cart-item{display:flex;gap:12px;padding:16px 0;border-bottom:1px solid #ddd3c6;align-items:center}
-.cart-item img{width:78px;height:85px;object-fit:cover}
-.cart-item-info{flex:1;font-size:13px}
-.cart-item-info small{display:block;color:#817b73;margin-top:4px}
-.cart-quantity{display:flex;align-items:center;gap:9px;margin-top:9px}
-.cart-quantity button,.cart-remove{border:1px solid #bd9865;background:transparent;padding:3px 9px;cursor:pointer;font-family:inherit}
-.cart-total{display:flex;justify-content:space-between;margin:25px 0;font-weight:700}
-.cart-checkout{width:100%;padding:14px;background:#171715;border:0;color:white;font-family:inherit;cursor:pointer}
-.cart-empty{text-align:center;padding:45px 10px;color:#817b73}
+
+.cart-overlay{
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  background:rgba(0,0,0,.65);
+  opacity:0;
+  visibility:hidden;
+  transition:.25s;
+}
+
+.cart-overlay.open{
+  opacity:1;
+  visibility:visible;
+}
+
+.cart-panel{
+  position:absolute;
+  top:0;
+  left:0;
+  width:min(440px,100%);
+  height:100%;
+  overflow-y:auto;
+  padding:24px;
+  background:#f7f2eb;
+  transform:translateX(-100%);
+  transition:.3s;
+}
+
+.cart-overlay.open .cart-panel{
+  transform:translateX(0);
+}
+
+.cart-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #d4c1a8;
+  padding-bottom:15px;
+}
+
+.cart-heading h2{
+  font-size:19px;
+}
+
+.cart-heading button{
+  font-size:28px;
+  border:0;
+  background:none;
+  cursor:pointer;
+}
+
+.cart-item{
+  display:flex;
+  gap:12px;
+  padding:16px 0;
+  border-bottom:1px solid #ddd3c6;
+  align-items:center;
+}
+
+.cart-item img{
+  width:78px;
+  height:85px;
+  object-fit:cover;
+  background:#e8e0d8;
+}
+
+.cart-item-info{
+  flex:1;
+  font-size:13px;
+}
+
+.cart-item-info small{
+  display:block;
+  color:#817b73;
+  margin-top:4px;
+}
+
+.cart-quantity{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  margin-top:9px;
+  flex-wrap:wrap;
+}
+
+.cart-quantity button,
+.cart-remove{
+  border:1px solid #bd9865;
+  background:transparent;
+  padding:3px 9px;
+  cursor:pointer;
+  font-family:inherit;
+}
+
+.cart-total{
+  display:flex;
+  justify-content:space-between;
+  margin:25px 0;
+  font-weight:700;
+}
+
+.cart-checkout{
+  width:100%;
+  padding:14px;
+  background:#171715;
+  border:0;
+  color:white;
+  font-family:inherit;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.cart-checkout:hover{
+  background:var(--gold);
+  color:#111;
+}
+
+.cart-empty{
+  text-align:center;
+  padding:45px 10px;
+  color:#817b73;
+}
 
 /* PHONE POPUP */
-.phone-popup{position:fixed;inset:0;z-index:10001;background:rgba(0,0,0,.65);display:none;align-items:center;justify-content:center;padding:20px}
-.phone-popup.open{display:flex}
-.phone-popup-content{position:relative;width:min(340px,100%);background:#f7f2eb;color:#171715;padding:38px 22px 25px;text-align:center;border:1px solid #bd9865;box-shadow:0 15px 50px rgba(0,0,0,.25)}
-.phone-popup-content>span{color:#92734b;font-size:13px}
-.phone-popup-content h2{font-family:"DM Sans",sans-serif;font-size:27px;margin:20px 0;direction:ltr;letter-spacing:1px}
-.phone-popup-close{position:absolute;top:8px;left:12px;border:0;background:none;font-size:28px;cursor:pointer;color:#171715}
-.phone-copy-button{width:100%;padding:12px;background:#171715;color:white;border:0;font-family:inherit;cursor:pointer;transition:.2s}
-.phone-copy-button:hover{background:#bd9865;color:#111}
+
+.phone-popup{
+  position:fixed;
+  inset:0;
+  z-index:10001;
+  background:rgba(0,0,0,.65);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+.phone-popup.open{
+  display:flex;
+}
+
+.phone-popup-content{
+  position:relative;
+  width:min(340px,100%);
+  background:#f7f2eb;
+  color:#171715;
+  padding:38px 22px 25px;
+  text-align:center;
+  border:1px solid #bd9865;
+  box-shadow:0 15px 50px rgba(0,0,0,.25);
+}
+
+.phone-popup-content>span{
+  color:#92734b;
+  font-size:13px;
+}
+
+.phone-popup-content h2{
+  font-family:"DM Sans",sans-serif;
+  font-size:27px;
+  margin:20px 0;
+  direction:ltr;
+  letter-spacing:1px;
+}
+
+.phone-popup-close{
+  position:absolute;
+  top:8px;
+  left:12px;
+  border:0;
+  background:none;
+  font-size:28px;
+  cursor:pointer;
+  color:#171715;
+}
+
+.phone-copy-button{
+  width:100%;
+  padding:12px;
+  background:#171715;
+  color:white;
+  border:0;
+  font-family:inherit;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.phone-copy-button:hover{
+  background:#bd9865;
+  color:#111;
+}
 
 /* MOBILE */
-@media(max-width:900px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){
-.rp-header{height:65px;padding:0 14px}
-.rp-logo{width:120px;height:48px}
-.rp-navigation{gap:12px}
-.rp-navigation a{font-size:11px}
-.rp-header-icons{gap:11px}
-.rp-header-icons a,.cart-header-button,.phone-header-button{font-size:19px}
-.hero-image-section{height:440px;padding:0 12px}
-.hero-slide{inset:0 12px}
-.section{padding:42px 4%}
-.intro,.about{display:block}
-.intro-number{margin-bottom:20px}
-.collection-grid{grid-template-columns:1fr}
-.collection-card{height:290px}
-.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.product-image{height:180px}
-.product-info{display:block;padding:10px 9px 5px}
-.product-info h3{font-size:13px}
-.product-price{font-size:11px}
-.product-size{padding:5px 9px 10px}
-.product-order-button{margin:auto 7px 7px;padding:9px 5px;font-size:11px}
-.editorial-slider{height:auto;aspect-ratio:4/3;min-height:240px;padding:0 12px}
-.editorial-slide{inset:0 12px}
-.rp-footer-main{grid-template-columns:1fr 1fr}
-.rp-footer-brand{grid-column:1/-1}
+
+@media(max-width:900px){
+  .product-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  .product-image{
+    height:230px;
+  }
 }
+
+@media(max-width:700px){
+  .rp-header{
+    min-height:65px;
+    padding:0 14px;
+    gap:8px;
+  }
+
+  .rp-logo{
+    width:112px;
+    height:48px;
+  }
+
+  .rp-navigation{
+    gap:12px;
+  }
+
+  .rp-navigation a{
+    font-size:11px;
+  }
+
+  .rp-header-icons{
+    gap:11px;
+  }
+
+  .rp-header-icons a,
+  .cart-header-button,
+  .phone-header-button{
+    font-size:18px;
+  }
+
+  .hero-image-section{
+    height:440px;
+    padding:0 12px;
+  }
+
+  .hero-slide{
+    inset:0 12px;
+  }
+
+  .section{
+    padding:45px 4%;
+  }
+
+  .intro,
+  .about{
+    display:block;
+  }
+
+  .intro-number{
+    margin-bottom:20px;
+  }
+
+  .intro-content h2,
+  .about h2{
+    font-size:30px;
+  }
+
+  .collection-grid{
+    grid-template-columns:1fr;
+  }
+
+  .collection-card{
+    height:300px;
+  }
+
+  .product-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+  }
+
+  .product-image{
+    height:185px;
+  }
+
+  .product-info{
+    display:block;
+    padding:10px 9px 5px;
+  }
+
+  .product-info h3{
+    font-size:13px;
+  }
+
+  .product-price{
+    display:block;
+    font-size:11px;
+    margin-top:5px;
+  }
+
+  .product-size{
+    padding:5px 9px 10px;
+  }
+
+  .product-order-button{
+    margin:auto 7px 7px;
+    padding:10px 5px;
+    font-size:11px;
+  }
+
+  .editorial-slider{
+    height:auto;
+    aspect-ratio:4/3;
+    min-height:240px;
+    padding:0 12px;
+  }
+
+  .editorial-slide{
+    inset:0 12px;
+  }
+
+  .rp-footer-main{
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+  }
+
+  .rp-footer-brand{
+    grid-column:1/-1;
+  }
+
+  .rp-footer-bottom{
+    font-size:9px;
+  }
+}
+
 @media(max-width:390px){
-.rp-navigation{gap:8px}
-.rp-navigation a{font-size:10px}
-.rp-logo{width:100px}
-.rp-header-icons{gap:7px}
+  .rp-navigation{
+    gap:8px;
+  }
+
+  .rp-navigation a{
+    font-size:10px;
+  }
+
+  .rp-logo{
+    width:95px;
+  }
+
+  .rp-header-icons{
+    gap:7px;
+  }
+
+  .product-image{
+    height:160px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{
+    scroll-behavior:auto!important;
+    transition:none!important;
+  }
 }
 </style>
 </head>
@@ -176,270 +1058,327 @@ a{color:inherit}
 <body>
 
 <div class="announcement">
-<p>NEW SEASON · NEW ATTITUDE</p>
-<span>کالکشن جدید ROSEPINA از راه رسید</span>
+  <p>NEW SEASON · NEW ATTITUDE</p>
+  <span>کالکشن جدید ROSEPINA از راه رسید</span>
 </div>
 
 <header class="rp-header">
-<a href="#home" class="rp-logo" aria-label="ROSEPINA">
-<img src="logo.svg" alt="ROSEPINA">
-</a>
-<nav class="rp-navigation">
-<a href="#home">صفحه اصلی</a>
-<a href="women.html">زنانه</a>
-<a href="men.html">مردانه</a>
-</nav>
-<div class="rp-header-icons">
-<a href="#products" aria-label="محصولات">⌕</a>
-<button class="cart-header-button" onclick="openCart()" aria-label="سبد خرید">
-🛒 <span id="cart-count">۰</span>
-</button>
-<button type="button" class="phone-header-button" onclick="showPhoneNumber()" aria-label="نمایش شماره تلفن">☏</button>
-</div>
+  <a href="#home" class="rp-logo" aria-label="ROSEPINA">
+    <img src="logo.svg" alt="ROSEPINA">
+  </a>
+
+  <nav class="rp-navigation">
+    <a href="#home">صفحه اصلی</a>
+    <a href="women.html">زنانه</a>
+    <a href="men.html">مردانه</a>
+  </nav>
+
+  <div class="rp-header-icons">
+    <a href="#products" aria-label="محصولات">⌕</a>
+
+    <button class="cart-header-button" onclick="openCart()" aria-label="سبد خرید">
+      🛒 <span id="cart-count">۰</span>
+    </button>
+
+    <button type="button" class="phone-header-button" onclick="showPhoneNumber()" aria-label="نمایش شماره تلفن">☏</button>
+  </div>
 </header>
 
 <main>
 
 <section class="hero-image-section" id="home">
-<div class="hero-slide active">
-<img src="hero.png" alt="کمپین ROSEPINA" class="hero-image">
-</div>
-<div class="hero-slide">
-<img src="images/women-collection-new.png" alt="کالکشن زنانه" class="hero-image" loading="lazy">
-</div>
-<div class="hero-slide">
-<img src="images/file_00000000ff7c81f4a18dac2c6d16c151.png" alt="کالکشن مردانه" class="hero-image" loading="lazy">
-</div>
-<div class="hero-slider-controls">
-<button class="hero-slider-arrow" id="hero-prev" aria-label="قبلی">‹</button>
-<button class="hero-slider-dot active" data-slide="0" aria-label="اسلاید اول"></button>
-<button class="hero-slider-dot" data-slide="1" aria-label="اسلاید دوم"></button>
-<button class="hero-slider-dot" data-slide="2" aria-label="اسلاید سوم"></button>
-<button class="hero-slider-arrow" id="hero-next" aria-label="بعدی">›</button>
-</div>
+  <div class="hero-slide active">
+    <img src="hero.png" alt="کمپین ROSEPINA" class="hero-image">
+  </div>
+
+  <div class="hero-slide">
+    <img src="images/women-collection-new.png" alt="کالکشن زنانه" class="hero-image" loading="lazy">
+  </div>
+
+  <div class="hero-slide">
+    <img src="images/file_00000000ff7c81f4a18dac2c6d16c151.png" alt="کالکشن مردانه" class="hero-image" loading="lazy">
+  </div>
+
+  <div class="hero-slider-controls">
+    <button class="hero-slider-arrow" id="hero-prev" aria-label="قبلی">‹</button>
+    <button class="hero-slider-dot active" data-slide="0" aria-label="اسلاید اول"></button>
+    <button class="hero-slider-dot" data-slide="1" aria-label="اسلاید دوم"></button>
+    <button class="hero-slider-dot" data-slide="2" aria-label="اسلاید سوم"></button>
+    <button class="hero-slider-arrow" id="hero-next" aria-label="بعدی">›</button>
+  </div>
 </section>
 
 <section class="intro section">
-<div class="intro-number">01 / ROSEPINA</div>
-<div class="intro-content">
-<h2>زیبایی در<br><span>انتخاب‌های تو.</span></h2>
-<p>در ROSEPINA باور داریم زیبایی در جزئیات و انتخاب‌های آگاهانه شکل می‌گیرد. مجموعه‌ای از ظرافت، کیفیت و طراحی را کنار هم قرار داده‌ایم تا هر انتخاب بازتابی از سلیقه و شخصیت تو باشد.</p>
-<a href="#about" class="text-link">داستان رزپینا ↗</a>
-</div>
+  <div class="intro-number">01 / ROSEPINA</div>
+
+  <div class="intro-content">
+    <h2>زیبایی در<br><span>انتخاب‌های تو.</span></h2>
+
+    <p>
+      در ROSEPINA باور داریم زیبایی در جزئیات و انتخاب‌های آگاهانه شکل می‌گیرد.
+      مجموعه‌ای از ظرافت، کیفیت و طراحی را کنار هم قرار داده‌ایم تا هر انتخاب
+      بازتابی از سلیقه و شخصیت تو باشد.
+    </p>
+
+    <a href="#about" class="text-link">داستان رزپینا ↗</a>
+  </div>
 </section>
 
 <section class="collections section" id="collections">
-<div class="section-title">
-<div>
-<span class="eyebrow">دنیای ROSEPINA</span>
-<h2>انتخابی برای <span>سلیقه تو</span></h2>
-</div>
-<span class="section-counter">۰۲ — کالکشن‌ها</span>
-</div>
+  <div class="section-title">
+    <div>
+      <span class="eyebrow">دنیای ROSEPINA</span>
+      <h2>انتخابی برای <span>سلیقه تو</span></h2>
+    </div>
+    <span class="section-counter">۰۲ — کالکشن‌ها</span>
+  </div>
 
-<div class="collection-grid">
-<a href="women.html" class="collection-card">
-<img src="images/women-collection-new.png" alt="کالکشن زنانه" loading="lazy">
-<div class="collection-overlay">
-<span>WOMEN COLLECTION</span>
-<h3>لباس زنانه</h3>
-<b>مشاهده مجموعه ↗</b>
-</div>
-</a>
-<a href="men.html" class="collection-card">
-<img src="images/file_00000000ff7c81f4a18dac2c6d16c151.png" alt="کالکشن مردانه" loading="lazy">
-<div class="collection-overlay">
-<span>MEN COLLECTION</span>
-<h3>لباس مردانه</h3>
-<b>مشاهده مجموعه ↗</b>
-</div>
-</a>
-</div>
+  <div class="collection-grid">
+
+    <a href="women.html" class="collection-card">
+      <img src="images/women-collection-new.png" alt="کالکشن زنانه" loading="lazy">
+      <div class="collection-overlay">
+        <span>WOMEN COLLECTION</span>
+        <h3>لباس زنانه</h3>
+        <b>مشاهده مجموعه ↗</b>
+      </div>
+    </a>
+
+    <a href="men.html" class="collection-card">
+      <img src="images/file_00000000ff7c81f4a18dac2c6d16c151.png" alt="کالکشن مردانه" loading="lazy">
+      <div class="collection-overlay">
+        <span>MEN COLLECTION</span>
+        <h3>لباس مردانه</h3>
+        <b>مشاهده مجموعه ↗</b>
+      </div>
+    </a>
+
+  </div>
 </section>
 
 <section class="products section" id="products">
-<div class="section-title">
-<div>
-<span class="eyebrow">CURATED FOR YOU</span>
-<h2>منتخب <span>ما</span></h2>
-</div>
-<span class="section-counter">03 — PRODUCTS</span>
-</div>
+  <div class="section-title">
+    <div>
+      <span class="eyebrow">CURATED FOR YOU</span>
+      <h2>منتخب <span>ما</span></h2>
+    </div>
+    <span class="section-counter">03 — PRODUCTS</span>
+  </div>
 
-<div class="product-grid">
+  <div class="product-grid">
 
-<article class="product-card">
-<a href="men.html" class="product-image">
-<img src="images/cream-sneaker.png" alt="جردن وان کرم سفید" loading="lazy">
-<span class="product-tag">MEN</span>
-</a>
-<div class="product-info">
-<div>
-<span class="product-category">MEN / SHOES</span>
-<h3>جردن وان کرم سفید</h3>
-</div>
-<span class="product-price">۳,۰۰۰,۰۰۰ تومان</span>
-</div>
-<div class="product-size">
-<label for="size-cream">انتخاب سایز:</label>
-<select id="size-cream">
-<option value="40">۴۰</option>
-<option value="41">۴۱</option>
-<option value="42" selected>۴۲</option>
-<option value="43">۴۳</option>
-<option value="44">۴۴</option>
-</select>
-</div>
-<button class="product-order-button" onclick="addToCart('cream')">افزودن به سبد خرید</button>
-</article>
+    <article class="product-card">
+      <a href="men.html" class="product-image">
+        <img src="images/cream-sneaker.png" alt="جردن وان کرم سفید" loading="lazy">
+        <span class="product-tag">MEN</span>
+      </a>
 
-<article class="product-card">
-<a href="men.html" class="product-image">
-<img src="images/black-sneaker.png" alt="جردن وان مشکی" loading="lazy">
-<span class="product-tag">MEN</span>
-</a>
-<div class="product-info">
-<div>
-<span class="product-category">MEN / SHOES</span>
-<h3>جردن وان مشکی</h3>
-</div>
-<span class="product-price">۳,۰۰۰,۰۰۰ تومان</span>
-</div>
-<div class="product-size">
-<label for="size-black">انتخاب سایز:</label>
-<select id="size-black">
-<option value="40">۴۰</option>
-<option value="41">۴۱</option>
-<option value="42" selected>۴۲</option>
-<option value="43">۴۳</option>
-<option value="44">۴۴</option>
-</select>
-</div>
-<button class="product-order-button" onclick="addToCart('black')">افزودن به سبد خرید</button>
-</article>
+      <div class="product-info">
+        <div>
+          <span class="product-category">MEN / SHOES</span>
+          <h3>جردن وان کرم سفید</h3>
+        </div>
+        <span class="product-price">۳,۰۰۰,۰۰۰ تومان</span>
+      </div>
 
-<article class="product-card">
-<a href="women.html" class="product-image">
-<img src="images/women-set.jpg" alt="ست هرمس" loading="lazy">
-<span class="product-tag">WOMEN</span>
-</a>
-<div class="product-info">
-<div>
-<span class="product-category">WOMEN / CLOTHING</span>
-<h3>ست هرمس</h3>
-</div>
-<span class="product-price">۱۲,۸۰۰,۰۰۰ تومان</span>
-</div>
-<button class="product-order-button" onclick="addToCart('set')">افزودن به سبد خرید</button>
-</article>
+      <div class="product-size">
+        <label for="size-cream">انتخاب سایز:</label>
+        <select id="size-cream">
+          <option value="40">۴۰</option>
+          <option value="41">۴۱</option>
+          <option value="42" selected>۴۲</option>
+          <option value="43">۴۳</option>
+          <option value="44">۴۴</option>
+        </select>
+      </div>
 
-<article class="product-card">
-<a href="women.html" class="product-image">
-<img src="images/women-bag.jpg" alt="کیف پرادا" loading="lazy">
-<span class="product-tag">WOMEN</span>
-</a>
-<div class="product-info">
-<div>
-<span class="product-category">WOMEN / BAG</span>
-<h3>کیف پرادا</h3>
-</div>
-<span class="product-price">۵,۸۰۰,۰۰۰ تومان</span>
-</div>
-<button class="product-order-button" onclick="addToCart('bag')">افزودن به سبد خرید</button>
-</article>
+      <button class="product-order-button" onclick="addToCart('cream')">افزودن به سبد خرید</button>
+    </article>
 
-</div>
+    <article class="product-card">
+      <a href="men.html" class="product-image">
+        <img src="images/black-sneaker.png" alt="جردن وان مشکی" loading="lazy">
+        <span class="product-tag">MEN</span>
+      </a>
 
-<div class="products-bottom">
-<span>LESS BUT BETTER.</span>
-<a href="https://wa.me/989120193510" target="_blank" rel="noopener">برای سفارش با ما تماس بگیر ↗</a>
-</div>
+      <div class="product-info">
+        <div>
+          <span class="product-category">MEN / SHOES</span>
+          <h3>جردن وان مشکی</h3>
+        </div>
+        <span class="product-price">۳,۰۰۰,۰۰۰ تومان</span>
+      </div>
+
+      <div class="product-size">
+        <label for="size-black">انتخاب سایز:</label>
+        <select id="size-black">
+          <option value="40">۴۰</option>
+          <option value="41">۴۱</option>
+          <option value="42" selected>۴۲</option>
+          <option value="43">۴۳</option>
+          <option value="44">۴۴</option>
+        </select>
+      </div>
+
+      <button class="product-order-button" onclick="addToCart('black')">افزودن به سبد خرید</button>
+    </article>
+
+    <article class="product-card">
+      <a href="women.html" class="product-image">
+        <img src="images/women-set.jpg" alt="ست هرمس" loading="lazy">
+        <span class="product-tag">WOMEN</span>
+      </a>
+
+      <div class="product-info">
+        <div>
+          <span class="product-category">WOMEN / CLOTHING</span>
+          <h3>ست هرمس</h3>
+        </div>
+        <span class="product-price">۱۲,۸۰۰,۰۰۰ تومان</span>
+      </div>
+
+      <button class="product-order-button" onclick="addToCart('set')">افزودن به سبد خرید</button>
+    </article>
+
+    <article class="product-card">
+      <a href="women.html" class="product-image">
+        <img src="images/women-bag.jpg" alt="کیف پرادا" loading="lazy">
+        <span class="product-tag">WOMEN</span>
+      </a>
+
+      <div class="product-info">
+        <div>
+          <span class="product-category">WOMEN / BAG</span>
+          <h3>کیف پرادا</h3>
+        </div>
+        <span class="product-price">۵,۸۰۰,۰۰۰ تومان</span>
+      </div>
+
+      <button class="product-order-button" onclick="addToCart('bag')">افزودن به سبد خرید</button>
+    </article>
+
+  </div>
+
+  <div class="products-bottom">
+    <span>LESS BUT BETTER.</span>
+    <a href="https://wa.me/989120193510" target="_blank" rel="noopener">برای سفارش با ما تماس بگیر ↗</a>
+  </div>
 </section>
 
 <section class="editorial-slider" id="editorial-slider">
-<div class="editorial-slide active">
-<img src="images/editorial-brand.png" alt="استایل ROSEPINA" loading="lazy">
-</div>
-<div class="editorial-slide">
-<img src="images/editorial-women.png" alt="کالکشن زنانه" loading="lazy">
-</div>
-<div class="editorial-slide">
-<img src="images/editorial-men.png" alt="کالکشن مردانه" loading="lazy">
-</div>
-<div class="editorial-controls">
-<button type="button" id="editorial-prev" aria-label="اسلاید قبلی">‹</button>
-<span id="editorial-counter">01 / 03</span>
-<button type="button" id="editorial-next" aria-label="اسلاید بعدی">›</button>
-</div>
+  <div class="editorial-slide active">
+    <img src="images/editorial-brand.png" alt="استایل ROSEPINA" loading="lazy">
+  </div>
+
+  <div class="editorial-slide">
+    <img src="images/editorial-women.png" alt="کالکشن زنانه" loading="lazy">
+  </div>
+
+  <div class="editorial-slide">
+    <img src="images/editorial-men.png" alt="کالکشن مردانه" loading="lazy">
+  </div>
+
+  <div class="editorial-controls">
+    <button type="button" id="editorial-prev" aria-label="اسلاید قبلی">‹</button>
+    <span id="editorial-counter">01 / 03</span>
+    <button type="button" id="editorial-next" aria-label="اسلاید بعدی">›</button>
+  </div>
 </section>
 
 <section class="about section" id="about">
-<div class="about-left">
-<span class="eyebrow">THE ROSEPINA STORY</span>
-<h2>ما برای<br><span>تفاوت</span> ساخته شدیم.</h2>
-</div>
-<div class="about-right">
-<p>ROSEPINA یک نگاه متفاوت به دنیای پوشاک است. ترکیبی از طراحی مدرن، سادگی و انتخاب‌های خاص برای افرادی که دوست دارند خودشان باشند.</p>
-<a href="#contact" class="text-link">با ما در ارتباط باش ↗</a>
-</div>
+  <div class="about-left">
+    <span class="eyebrow">THE ROSEPINA STORY</span>
+    <h2>ما برای<br><span>تفاوت</span> ساخته شدیم.</h2>
+  </div>
+
+  <div class="about-right">
+    <p>
+      ROSEPINA یک نگاه متفاوت به دنیای پوشاک است.
+      ترکیبی از طراحی مدرن، سادگی و انتخاب‌های خاص برای افرادی
+      که دوست دارند خودشان باشند.
+    </p>
+    <a href="#contact" class="text-link">با ما در ارتباط باش ↗</a>
+  </div>
 </section>
 
 </main>
 
+<!-- CART -->
+
 <div id="cart-overlay" class="cart-overlay" onclick="closeCart(event)">
-<section class="cart-panel" onclick="event.stopPropagation()">
-<div class="cart-heading">
-<h2>سبد خرید ROSEPINA</h2>
-<button type="button" onclick="closeCart()">×</button>
+  <section class="cart-panel" onclick="event.stopPropagation()">
+
+    <div class="cart-heading">
+      <h2>سبد خرید ROSEPINA</h2>
+      <button type="button" onclick="closeCart()">×</button>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-total">
+      <span>مبلغ کل:</span>
+      <strong id="cart-total">۰ تومان</strong>
+    </div>
+
+    <button class="cart-checkout" onclick="checkoutCart()">ثبت سفارش در واتساپ</button>
+
+  </section>
 </div>
-<div id="cart-items"></div>
-<div class="cart-total">
-<span>مبلغ کل:</span>
-<strong id="cart-total">۰ تومان</strong>
-</div>
-<button class="cart-checkout" onclick="checkoutCart()">ثبت سفارش در واتساپ</button>
-</section>
-</div>
+
+<!-- PHONE POPUP -->
 
 <div id="phone-popup" class="phone-popup" onclick="hidePhoneNumber(event)">
-<div class="phone-popup-content" onclick="event.stopPropagation()">
-<button type="button" class="phone-popup-close" onclick="hidePhoneNumber()">×</button>
-<span>ارتباط با ROSEPINA</span>
-<h2>09120193510</h2>
-<button type="button" class="phone-copy-button" onclick="copyPhoneNumber()">کپی شماره تلفن</button>
+  <div class="phone-popup-content" onclick="event.stopPropagation()">
+    <button type="button" class="phone-popup-close" onclick="hidePhoneNumber()">×</button>
+    <span>ارتباط با ROSEPINA</span>
+    <h2>09120193510</h2>
+    <button type="button" class="phone-copy-button" onclick="copyPhoneNumber()">کپی شماره تلفن</button>
+  </div>
 </div>
-</div>
+
+<!-- FOOTER -->
 
 <footer class="rp-footer" id="contact">
-<div class="rp-footer-main">
-<div class="rp-footer-brand">
-<a href="#home" class="rp-footer-logo">
-<img src="logo.svg" alt="ROSEPINA">
-</a>
-<p>زیبایی در جزئیات است؛ خاص انتخاب کن.</p>
-</div>
-<div class="rp-footer-links">
-<h3>دسترسی سریع</h3>
-<a href="#home">صفحه اصلی</a>
-<a href="#collections">کالکشن‌ها</a>
-<a href="#products">محصولات</a>
-<a href="#about">داستان رزپینا</a>
-</div>
-<div class="rp-footer-contact">
-<h3>ارتباط با ما</h3>
-<a href="https://instagram.com/Rose_pina_old" target="_blank" rel="noopener">اینستاگرام زنانه ↗</a>
-<a href="https://instagram.com/Rose_pina_men" target="_blank" rel="noopener">اینستاگرام مردانه ↗</a>
-<a href="https://wa.me/989120193510" target="_blank" rel="noopener">واتساپ و ثبت سفارش ↗</a>
-</div>
-</div>
-<div class="rp-footer-bottom">
-<span>© 2026 ROSEPINA. ALL RIGHTS RESERVED.</span>
-<a href="#home">بازگشت به بالا ↑</a>
-</div>
+  <div class="rp-footer-main">
+
+    <div class="rp-footer-brand">
+      <a href="#home" class="rp-footer-logo">
+        <img src="logo.svg" alt="ROSEPINA">
+      </a>
+      <p>زیبایی در جزئیات است؛ خاص انتخاب کن.</p>
+    </div>
+
+    <div class="rp-footer-links">
+      <h3>دسترسی سریع</h3>
+      <a href="#home">صفحه اصلی</a>
+      <a href="#collections">کالکشن‌ها</a>
+      <a href="#products">محصولات</a>
+      <a href="#about">داستان رزپینا</a>
+    </div>
+
+    <div class="rp-footer-contact">
+      <h3>ارتباط با ما</h3>
+      <a href="https://instagram.com/Rose_pina_old" target="_blank" rel="noopener">اینستاگرام زنانه ↗</a>
+      <a href="https://instagram.com/Rose_pina_men" target="_blank" rel="noopener">اینستاگرام مردانه ↗</a>
+      <a href="https://wa.me/989120193510" target="_blank" rel="noopener">واتساپ و ثبت سفارش ↗</a>
+    </div>
+
+  </div>
+
+  <div class="rp-footer-bottom">
+    <span>© 2026 ROSEPINA. ALL RIGHTS RESERVED.</span>
+    <a href="#home">بازگشت به بالا ↑</a>
+  </div>
 </footer>
 
+<!-- SHARED CART SCRIPT -->
+
+<script src="cart.js"></script>
+
 <script>
+
 /* HERO SLIDER */
+
 document.addEventListener("DOMContentLoaded", function () {
   const slides = [...document.querySelectorAll(".hero-slide")];
   const dots = [...document.querySelectorAll(".hero-slider-dot")];
@@ -453,12 +1392,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function showSlide(index) {
     current = (index + slides.length) % slides.length;
-    slides.forEach((slide, i) => slide.classList.toggle("active", i === current));
-    dots.forEach((dot, i) => dot.classList.toggle("active", i === current));
+
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("active", i === current);
+    });
+
+    dots.forEach((dot, i) => {
+      dot.classList.toggle("active", i === current);
+    });
   }
 
   function startTimer() {
     clearInterval(timer);
+
     if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       timer = setInterval(() => showSlide(current + 1), 5000);
     }
@@ -474,16 +1420,20 @@ document.addEventListener("DOMContentLoaded", function () {
     startTimer();
   });
 
-  dots.forEach((dot, i) => dot.addEventListener("click", () => {
-    showSlide(i);
-    startTimer();
-  }));
+  dots.forEach((dot, i) => {
+    dot.addEventListener("click", () => {
+      showSlide(i);
+      startTimer();
+    });
+  });
 
   showSlide(0);
   startTimer();
 });
 
+
 /* EDITORIAL SLIDER */
+
 document.addEventListener("DOMContentLoaded", function () {
   const slides = [...document.querySelectorAll(".editorial-slide")];
   const counter = document.getElementById("editorial-counter");
@@ -497,13 +1447,20 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function showEditorialSlide(index) {
     current = (index + slides.length) % slides.length;
-    slides.forEach((slide, i) => slide.classList.toggle("active", i === current));
-    counter.textContent = String(current + 1).padStart(2, "0") +
-      " / " + String(slides.length).padStart(2, "0");
+
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("active", i === current);
+    });
+
+    counter.textContent =
+      String(current + 1).padStart(2, "0") +
+      " / " +
+      String(slides.length).padStart(2, "0");
   }
 
   function startEditorialTimer() {
     clearInterval(timer);
+
     if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       timer = setInterval(() => showEditorialSlide(current + 1), 5000);
     }
@@ -523,7 +1480,8 @@ document.addEventListener("DOMContentLoaded", function () {
   startEditorialTimer();
 });
 
-/* PRODUCTS AND SHARED CART */
+
+/* PRODUCTS */
 
 const cartProducts = {
   cream: {
@@ -533,6 +1491,7 @@ const cartProducts = {
     sizeId: "size-cream",
     hasSize: true
   },
+
   black: {
     name: "جردن وان مشکی",
     price: 3000000,
@@ -540,22 +1499,26 @@ const cartProducts = {
     sizeId: "size-black",
     hasSize: true
   },
+
   set: {
     name: "ست هرمس",
     price: 12800000,
     image: "images/women-set.jpg",
     hasSize: false
   },
+
   bag: {
     name: "کیف پرادا",
     price: 5800000,
     image: "images/women-bag.jpg",
-    sizeId: "",
     hasSize: false
   }
 };
 
 const SHARED_CART_KEY = "rosepina_shared_cart_v1";
+
+
+/* GET CART */
 
 function getSharedCart() {
   if (window.RosepinaCart) {
@@ -564,10 +1527,13 @@ function getSharedCart() {
 
   try {
     return JSON.parse(localStorage.getItem(SHARED_CART_KEY) || "[]");
-  } catch (e) {
+  } catch (error) {
     return [];
   }
 }
+
+
+/* SAVE CART */
 
 let cart = getSharedCart();
 
@@ -577,11 +1543,16 @@ function saveCart() {
   } else {
     localStorage.setItem(SHARED_CART_KEY, JSON.stringify(cart));
   }
+
   renderCart();
 }
 
+
+/* ADD PRODUCT */
+
 function addToCart(id) {
   const product = cartProducts[id];
+
   if (!product) return;
 
   let size = "";
@@ -614,21 +1585,24 @@ function addToCart(id) {
     existing.quantity = (Number(existing.quantity) || 1) + 1;
   } else {
     cart.push({
-      id: id,
-      product: id,
-      name: product.name,
-      size: size,
-      color: "",
-      colorName: "",
-      quantity: 1,
-      price: product.price,
-      image: product.image
+      id:id,
+      product:id,
+      name:product.name,
+      size:size,
+      color:"",
+      colorName:"",
+      quantity:1,
+      price:product.price,
+      image:product.image
     });
   }
 
   saveCart();
   openCart();
 }
+
+
+/* RENDER CART */
 
 function renderCart() {
   const container = document.getElementById("cart-items");
@@ -637,7 +1611,9 @@ function renderCart() {
 
   if (!container || !countElement || !totalElement) return;
 
-  cart = getSharedCart().filter(item => item && Number(item.quantity) > 0);
+  cart = getSharedCart().filter(item =>
+    item && Number(item.quantity) > 0
+  );
 
   const count = cart.reduce((sum, item) =>
     sum + (Number(item.quantity) || 0), 0
@@ -646,18 +1622,19 @@ function renderCart() {
   countElement.textContent = count.toLocaleString("fa-IR");
 
   if (!cart.length) {
-    container.innerHTML = '<div class="cart-empty">سبد خرید شما خالی است.</div>';
+    container.innerHTML =
+      '<div class="cart-empty">سبد خرید شما خالی است.</div>';
   } else {
+
     container.innerHTML = cart.map((item, index) => {
       const name = item.name || item.product || item.id || "محصول";
       const price = Number(item.price) || 0;
       const quantity = Number(item.quantity) || 1;
 
-      /* اصلاح مسیر عکس */
       let image = item.image || "";
 
       if (image && !image.startsWith("http")) {
-        image = new URL(image, window.location.href).href;
+        image = new URL(image, document.baseURI).href;
       }
 
       const details = [
@@ -669,17 +1646,41 @@ function renderCart() {
 
       return `
         <div class="cart-item">
-          ${image ? `<img src="${image}" alt="${name}" onerror="this.style.display='none'">` : ""}
+
+          ${image ? `
+            <img
+              src="${image}"
+              alt="${name}"
+              onerror="this.style.display='none'"
+            >
+          ` : ""}
+
           <div class="cart-item-info">
+
             <strong>${name}</strong>
+
             <small>${details || " "}</small>
-            <small>${price.toLocaleString("fa-IR")} تومان</small>
+
+            <small>
+              ${price.toLocaleString("fa-IR")} تومان
+            </small>
+
             <div class="cart-quantity">
+
               <button type="button" onclick="changeQuantity(${index},1)">+</button>
+
               <span>${quantity.toLocaleString("fa-IR")}</span>
+
               <button type="button" onclick="changeQuantity(${index},-1)">−</button>
-              <button type="button" class="cart-remove" onclick="removeItem(${index})">حذف</button>
+
+              <button
+                type="button"
+                class="cart-remove"
+                onclick="removeItem(${index})"
+              >حذف</button>
+
             </div>
+
           </div>
         </div>
       `;
@@ -687,17 +1688,25 @@ function renderCart() {
   }
 
   const total = cart.reduce((sum, item) =>
-    sum + (Number(item.price) || 0) * (Number(item.quantity) || 1), 0
+    sum +
+    (Number(item.price) || 0) *
+    (Number(item.quantity) || 1), 0
   );
 
-  totalElement.textContent = total.toLocaleString("fa-IR") + " تومان";
+  totalElement.textContent =
+    total.toLocaleString("fa-IR") + " تومان";
 }
+
+
+/* CHANGE QUANTITY */
 
 function changeQuantity(index, amount) {
   cart = getSharedCart();
+
   if (!cart[index]) return;
 
-  cart[index].quantity = (Number(cart[index].quantity) || 1) + amount;
+  cart[index].quantity =
+    (Number(cart[index].quantity) || 1) + amount;
 
   if (cart[index].quantity <= 0) {
     cart.splice(index, 1);
@@ -706,31 +1715,49 @@ function changeQuantity(index, amount) {
   saveCart();
 }
 
+
+/* REMOVE PRODUCT */
+
 function removeItem(index) {
   cart = getSharedCart();
+
   if (!cart[index]) return;
 
   cart.splice(index, 1);
+
   saveCart();
 }
 
+
+/* OPEN CART */
+
 function openCart() {
   const overlay = document.getElementById("cart-overlay");
+
   if (!overlay) return;
+
+  renderCart();
 
   overlay.classList.add("open");
   document.body.style.overflow = "hidden";
 }
 
+
+/* CLOSE CART */
+
 function closeCart(event) {
   if (event && event.target.id !== "cart-overlay") return;
 
   const overlay = document.getElementById("cart-overlay");
+
   if (!overlay) return;
 
   overlay.classList.remove("open");
   document.body.style.overflow = "";
 }
+
+
+/* WHATSAPP CHECKOUT */
 
 function checkoutCart() {
   cart = getSharedCart();
@@ -740,7 +1767,8 @@ function checkoutCart() {
     return;
   }
 
-  let message = "سلام، می‌خواهم از ROSEPINA سفارش ثبت کنم 🌸\n\n";
+  let message =
+    "سلام، می‌خواهم از ROSEPINA سفارش ثبت کنم 🌸\n\n";
 
   cart.forEach((item, index) => {
     const name = item.name || item.product || item.id || "محصول";
@@ -754,19 +1782,27 @@ function checkoutCart() {
         ? "رنگ: " + (item.colorName || item.color) + "\n"
         : "") +
       "تعداد: " + quantity + "\n" +
-      "قیمت: " + (price * quantity).toLocaleString("fa-IR") +
+      "قیمت: " +
+      (price * quantity).toLocaleString("fa-IR") +
       " تومان\n\n";
   });
 
   const total = cart.reduce((sum, item) =>
-    sum + (Number(item.price) || 0) * (Number(item.quantity) || 1), 0
+    sum +
+    (Number(item.price) || 0) *
+    (Number(item.quantity) || 1), 0
   );
 
-  message += "مبلغ کل: " + total.toLocaleString("fa-IR") + " تومان";
+  message +=
+    "مبلغ کل: " + total.toLocaleString("fa-IR") + " تومان";
 
-  const url = "https://wa.me/989120193510?text=" + encodeURIComponent(message);
+  const url =
+    "https://wa.me/989120193510?text=" +
+    encodeURIComponent(message);
+
   window.open(url, "_blank");
 }
+
 
 /* CART SYNCHRONIZATION */
 
@@ -782,7 +1818,8 @@ window.addEventListener("storage", function(event) {
   }
 });
 
-/* PHONE NUMBER POPUP */
+
+/* PHONE POPUP */
 
 function showPhoneNumber() {
   document.getElementById("phone-popup").classList.add("open");
@@ -791,6 +1828,7 @@ function showPhoneNumber() {
 
 function hidePhoneNumber(event) {
   if (event && event.target.id !== "phone-popup") return;
+
   document.getElementById("phone-popup").classList.remove("open");
   document.body.style.overflow = "";
 }
@@ -807,9 +1845,12 @@ function copyPhoneNumber() {
   }
 }
 
+
 /* INITIALIZE */
 
-document.addEventListener("DOMContentLoaded", renderCart);
+document.addEventListener("DOMContentLoaded", function() {
+  renderCart();
+});
 
 document.addEventListener("keydown", function(event) {
   if (event.key === "Escape") {
@@ -817,6 +1858,7 @@ document.addEventListener("keydown", function(event) {
     hidePhoneNumber();
   }
 });
+
 </script>
 
 </body>
