@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -58,7 +59,7 @@ body>.hero img{display:block!important;width:100%!important;height:auto!importan
 .action-button:disabled{background:#aaa;color:#fff;cursor:not-allowed;opacity:1}
 .empty-message{text-align:center;padding:55px 15px;background:#fff;color:#777;font-size:13px;border-radius:8px}
 
-#sneaker-order,#shirt-order,#sweater-order,#hoodie-order,#catch-order,#flyhigh-order,#knight-order,#impossible-order,#whiteart-order,#afterdark-order,#longsleeve-order,#halfzip-order,#knitpolo-order,#polo-order{
+#sneaker-order,#shirt-order,#sweater-order,#hoodie-order,#catch-order,#flyhigh-order,#knight-order,#impossible-order,#whiteart-order,#afterdark-order,#longsleeve-order,#halfzip-order,#knitpolo-order,#polo-order,#buttoncollar-order{
 display:none;position:fixed;inset:0;z-index:10001;background:#f5f0e9;
 overflow-y:auto;padding:25px 18px
 }
@@ -210,13 +211,22 @@ body>header a:last-child{font-size:11px!important}
 </div>
 </article>
 
-<!-- محصول جدید پلیور POLO -->
 <article class="product-card">
 <img src="images/polo-cream.jpg" alt="پلیور POLO کرم">
 <div class="product-info">
 <h3>پلیور POLO</h3>
 <p>۶,۸۰۰,۰۰۰ تومان</p>
 <button class="action-button" onclick="openPoloOrder()">انتخاب رنگ و سایز</button>
+</div>
+</article>
+
+<!-- بافت یقه‌دکمه‌خور جدید -->
+<article class="product-card">
+<img src="images/button-collar-black.jpg" alt="بافت یقه‌دکمه‌خور مشکی">
+<div class="product-info">
+<h3>بافت یقه‌دکمه‌خور</h3>
+<p>۶,۸۰۰,۰۰۰ تومان</p>
+<button class="action-button" onclick="openButtonCollarOrder()">انتخاب رنگ و سایز</button>
 </div>
 </article>
 
@@ -358,7 +368,7 @@ body>header a:last-child{font-size:11px!important}
 <button class="order-submit" onclick="addKnitPoloToCart()">افزودن به سبد خرید</button>
 </div></section>
 
-<!-- پنجره محصول جدید پلیور POLO سه‌رنگ -->
+<!-- پنجره محصول پلیور POLO سه‌رنگ -->
 <section id="polo-order"><div class="order-inner">
 <button class="back-button" onclick="closeOrder('polo-order')">بازگشت</button>
 <h2>پلیور POLO</h2>
@@ -382,6 +392,31 @@ body>header a:last-child{font-size:11px!important}
 <h3>تعداد</h3>
 <input id="polo-quantity" type="number" min="1" max="20" value="1">
 <button class="order-submit" onclick="addPoloToCart()">افزودن به سبد خرید</button>
+</div></section>
+
+<!-- پنجره بافت یقه‌دکمه‌خور جدید -->
+<section id="buttoncollar-order"><div class="order-inner">
+<button class="back-button" onclick="closeOrder('buttoncollar-order')">بازگشت</button>
+<h2>بافت یقه‌دکمه‌خور</h2>
+<img id="buttoncollar-image" src="images/button-collar-black.jpg" alt="بافت یقه‌دکمه‌خور مشکی">
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>
+<h3>انتخاب رنگ</h3>
+<div class="color-options">
+<button data-color="black" onclick="selectButtonCollarColor('black')">مشکی</button>
+<button data-color="gray" onclick="selectButtonCollarColor('gray')">طوسی</button>
+</div>
+<p id="buttoncollar-color-label">رنگ انتخابی: مشکی</p>
+<h3>انتخاب سایز</h3>
+<div class="size-options">
+<button onclick="selectButtonCollarSize('M')">M</button>
+<button onclick="selectButtonCollarSize('L')">L</button>
+<button onclick="selectButtonCollarSize('XL')">XL</button>
+<button onclick="selectButtonCollarSize('XXL')">XXL</button>
+</div>
+<p id="buttoncollar-size-label">سایز انتخابی: انتخاب نشده</p>
+<h3>تعداد</h3>
+<input id="buttoncollar-quantity" type="number" min="1" max="20" value="1">
+<button class="order-submit" onclick="addButtonCollarToCart()">افزودن به سبد خرید</button>
 </div></section>
 
 <!-- پنجره هودی آبی -->
@@ -571,7 +606,7 @@ body>header a:last-child{font-size:11px!important}
 <script src="cart.js"></script>
 <script>
 const WHATSAPP_NUMBER="989120193510";
-const prices={sneaker:3000000,shirt:2000000,sweater:3000000,halfzip:6800000,knitpolo:6800000,polo:6800000,hoodie:6800000,catch:6800000,flyhigh:6800000,knight:6800000,impossible:6800000,whiteart:6800000,afterdark:6800000,longsleeve:6800000};
+const prices={sneaker:3000000,shirt:2000000,sweater:3000000,halfzip:6800000,knitpolo:6800000,polo:6800000,buttoncollar:6800000,hoodie:6800000,catch:6800000,flyhigh:6800000,knight:6800000,impossible:6800000,whiteart:6800000,afterdark:6800000,longsleeve:6800000};
 
 const sneakers={
 "jordan-black":{name:"جردن وان مشکی، کرم و قرمز",image:"images/jordan-1-black-cream-red.png"},
@@ -621,14 +656,20 @@ white:{name:"سفید",image:"images/long-sleeve-white.jpg"},
 sadri:{name:"صدری",image:"images/long-sleeve-sadri.jpg"}
 };
 
-/* رنگ‌های پلیور POLO جدید */
+/* رنگ‌های پلیور POLO */
 const poloColors={
 cream:{name:"کرم",image:"images/polo-cream.jpg"},
 gray:{name:"طوسی",image:"images/polo-gray.jpg"},
 black:{name:"مشکی",image:"images/polo-black.jpg"}
 };
 
-let cart=[],selectedSneaker="",sneakerSize="",shirtColor="",shirtSize="",shirtSlide=0,sweaterColor="charcoal",sweaterSlide=0,halfZipSize="",knitPoloSize="",hoodieSize="",catchColor="gray",catchSize="",flyHighSize="",flyHighView="front",knightColor="white",knightSize="",impossibleColor="black",impossibleSize="",whiteArtSize="",afterDarkSize="",afterDarkView="front",longSleeveColor="black",longSleeveSize="",poloColor="cream",poloSize="";
+/* رنگ‌های بافت یقه‌دکمه‌خور */
+const buttonCollarColors={
+black:{name:"مشکی",image:"images/button-collar-black.jpg"},
+gray:{name:"طوسی",image:"images/button-collar-gray.jpg"}
+};
+
+let cart=[],selectedSneaker="",sneakerSize="",shirtColor="",shirtSize="",shirtSlide=0,sweaterColor="charcoal",sweaterSlide=0,halfZipSize="",knitPoloSize="",hoodieSize="",catchColor="gray",catchSize="",flyHighSize="",flyHighView="front",knightColor="white",knightSize="",impossibleColor="black",impossibleSize="",whiteArtSize="",afterDarkSize="",afterDarkView="front",longSleeveColor="black",longSleeveSize="",poloColor="cream",poloSize="",buttonCollarColor="black",buttonCollarSize="";
 
 function loadSharedCart(){
 try{cart=window.RosepinaCart.get();if(!Array.isArray(cart))cart=[]}
@@ -803,7 +844,7 @@ addItem({product:"knit-polo-gray",id:"knit-polo-gray",name:"پلیور یقه‌
 closeOrder("knitpolo-order");openCart();
 }
 
-/* پلیور POLO سه‌رنگ جدید */
+/* پلیور POLO سه‌رنگ */
 function openPoloOrder(){
 poloColor="cream";poloSize="";
 document.getElementById("polo-quantity").value=1;
@@ -834,6 +875,51 @@ const qty=validQuantity("polo-quantity");if(!qty)return;
 const selected=poloColors[poloColor];
 addItem({product:"polo-sweater",id:"polo-sweater",name:"پلیور POLO",image:selected.image,size:poloSize,color:poloColor,colorName:selected.name,quantity:qty,price:prices.polo});
 closeOrder("polo-order");openCart();
+}
+
+/* بافت یقه‌دکمه‌خور */
+function openButtonCollarOrder(){
+buttonCollarColor="black";
+buttonCollarSize="";
+document.getElementById("buttoncollar-quantity").value=1;
+document.getElementById("buttoncollar-size-label").textContent="سایز انتخابی: انتخاب نشده";
+document.querySelectorAll("#buttoncollar-order .size-options button").forEach(b=>b.classList.remove("active"));
+document.getElementById("buttoncollar-order").style.display="block";
+document.body.style.overflow="hidden";
+selectButtonCollarColor("black");
+}
+function selectButtonCollarColor(color){
+if(!buttonCollarColors[color])return;
+buttonCollarColor=color;
+const selected=buttonCollarColors[color];
+document.getElementById("buttoncollar-image").src=selected.image;
+document.getElementById("buttoncollar-image").alt="بافت یقه‌دکمه‌خور "+selected.name;
+document.getElementById("buttoncollar-color-label").textContent="رنگ انتخابی: "+selected.name;
+document.querySelectorAll("#buttoncollar-order .color-options button").forEach(b=>b.classList.toggle("active",b.dataset.color===color));
+}
+function selectButtonCollarSize(size){
+buttonCollarSize=size;
+document.getElementById("buttoncollar-size-label").textContent="سایز انتخابی: "+size;
+document.querySelectorAll("#buttoncollar-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
+}
+function addButtonCollarToCart(){
+if(!buttonCollarColor)return alert("لطفاً رنگ بافت را انتخاب کنید.");
+if(!buttonCollarSize)return alert("لطفاً سایز بافت را انتخاب کنید.");
+const qty=validQuantity("buttoncollar-quantity");if(!qty)return;
+const selected=buttonCollarColors[buttonCollarColor];
+addItem({
+product:"button-collar-knit",
+id:"button-collar-knit",
+name:"بافت یقه‌دکمه‌خور",
+image:selected.image,
+size:buttonCollarSize,
+color:buttonCollarColor,
+colorName:selected.name,
+quantity:qty,
+price:prices.buttoncollar
+});
+closeOrder("buttoncollar-order");
+openCart();
 }
 
 /* هودی آبی */
