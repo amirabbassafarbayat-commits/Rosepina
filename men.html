@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -57,7 +58,7 @@ body>.hero img{display:block!important;width:100%!important;height:auto!importan
 .action-button:disabled{background:#aaa;color:#fff;cursor:not-allowed;opacity:1}
 .empty-message{text-align:center;padding:55px 15px;background:#fff;color:#777;font-size:13px;border-radius:8px}
 
-#sneaker-order,#shirt-order,#sweater-order,#hoodie-order,#catch-order,#flyhigh-order,#knight-order,#impossible-order,#whiteart-order,#afterdark-order,#longsleeve-order,#halfzip-order{
+#sneaker-order,#shirt-order,#sweater-order,#hoodie-order,#catch-order,#flyhigh-order,#knight-order,#impossible-order,#whiteart-order,#afterdark-order,#longsleeve-order,#halfzip-order,#knitpolo-order{
 display:none;position:fixed;inset:0;z-index:10001;background:#f5f0e9;
 overflow-y:auto;padding:25px 18px
 }
@@ -200,6 +201,16 @@ body>header a:last-child{font-size:11px!important}
 </div>
 </article>
 
+<!-- محصول جدید پلیور یقه‌دار -->
+<article class="product-card">
+<img src="images/knit-polo-gray.jpg" alt="پلیور یقه‌دار طوسی">
+<div class="product-info">
+<h3>پلیور یقه‌دار</h3>
+<p>۶,۸۰۰,۰۰۰ تومان</p>
+<button class="action-button" onclick="openKnitPoloOrder()">انتخاب سایز</button>
+</div>
+</article>
+
 </div>
 </section>
 
@@ -280,7 +291,7 @@ body>header a:last-child{font-size:11px!important}
 <button class="order-submit" onclick="addShirtToCart()">افزودن به سبد خرید</button>
 </div></section>
 
-<!-- پنجره بافت یقه‌اسکی (برای حفظ کد قبلی؛ محصول فعلاً از کارت قابل سفارش نیست) -->
+<!-- پنجره بافت یقه‌اسکی -->
 <section id="sweater-order"><div class="order-inner">
 <button class="back-button" onclick="closeOrder('sweater-order')">بازگشت</button>
 <h2>بافت یقه‌اسکی</h2>
@@ -316,6 +327,26 @@ body>header a:last-child{font-size:11px!important}
 <h3>تعداد</h3>
 <input id="halfzip-quantity" type="number" min="1" max="20" value="1">
 <button class="order-submit" onclick="addHalfZipToCart()">افزودن به سبد خرید</button>
+</div></section>
+
+<!-- پنجره پلیور یقه‌دار -->
+<section id="knitpolo-order"><div class="order-inner">
+<button class="back-button" onclick="closeOrder('knitpolo-order')">بازگشت</button>
+<h2>پلیور یقه‌دار</h2>
+<img src="images/knit-polo-gray.jpg" alt="پلیور یقه‌دار طوسی">
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>
+<h3>رنگ</h3><p>طوسی</p>
+<h3>انتخاب سایز</h3>
+<div class="size-options">
+<button onclick="selectKnitPoloSize('M')">M</button>
+<button onclick="selectKnitPoloSize('L')">L</button>
+<button onclick="selectKnitPoloSize('XL')">XL</button>
+<button onclick="selectKnitPoloSize('XXL')">XXL</button>
+</div>
+<p id="knitpolo-size-label">سایز انتخابی: انتخاب نشده</p>
+<h3>تعداد</h3>
+<input id="knitpolo-quantity" type="number" min="1" max="20" value="1">
+<button class="order-submit" onclick="addKnitPoloToCart()">افزودن به سبد خرید</button>
 </div></section>
 
 <!-- پنجره هودی آبی -->
@@ -505,7 +536,7 @@ body>header a:last-child{font-size:11px!important}
 <script src="cart.js"></script>
 <script>
 const WHATSAPP_NUMBER="989120193510";
-const prices={sneaker:3000000,shirt:2000000,sweater:3000000,halfzip:6800000,hoodie:6800000,catch:6800000,flyhigh:6800000,knight:6800000,impossible:6800000,whiteart:6800000,afterdark:6800000,longsleeve:6800000};
+const prices={sneaker:3000000,shirt:2000000,sweater:3000000,halfzip:6800000,knitpolo:6800000,hoodie:6800000,catch:6800000,flyhigh:6800000,knight:6800000,impossible:6800000,whiteart:6800000,afterdark:6800000,longsleeve:6800000};
 
 const sneakers={
 "jordan-black":{name:"جردن وان مشکی، کرم و قرمز",image:"images/jordan-1-black-cream-red.png"},
@@ -555,7 +586,7 @@ white:{name:"سفید",image:"images/long-sleeve-white.jpg"},
 sadri:{name:"صدری",image:"images/long-sleeve-sadri.jpg"}
 };
 
-let cart=[],selectedSneaker="",sneakerSize="",shirtColor="",shirtSize="",shirtSlide=0,sweaterColor="charcoal",sweaterSlide=0,halfZipSize="",hoodieSize="",catchColor="gray",catchSize="",flyHighSize="",flyHighView="front",knightColor="white",knightSize="",impossibleColor="black",impossibleSize="",whiteArtSize="",afterDarkSize="",afterDarkView="front",longSleeveColor="black",longSleeveSize="";
+let cart=[],selectedSneaker="",sneakerSize="",shirtColor="",shirtSize="",shirtSlide=0,sweaterColor="charcoal",sweaterSlide=0,halfZipSize="",knitPoloSize="",hoodieSize="",catchColor="gray",catchSize="",flyHighSize="",flyHighView="front",knightColor="white",knightSize="",impossibleColor="black",impossibleSize="",whiteArtSize="",afterDarkSize="",afterDarkView="front",longSleeveColor="black",longSleeveSize="";
 
 function loadSharedCart(){
 try{cart=window.RosepinaCart.get();if(!Array.isArray(cart))cart=[]}
@@ -666,7 +697,7 @@ addItem({product:"shirt",id:"shirt",name:"پیراهن نخی مردانه",imag
 closeOrder("shirt-order");openCart();
 }
 
-/* بافت یقه‌اسکی - کد قبلی حفظ شده است */
+/* بافت یقه‌اسکی */
 const sweaterKeys=Object.keys(sweaterColors);
 function openSweaterOrder(){
 sweaterSlide=sweaterKeys.indexOf(sweaterColor);if(sweaterSlide<0)sweaterSlide=0;
@@ -707,6 +738,27 @@ if(!halfZipSize)return alert("لطفاً سایز نیم‌زیپ را انتخ�
 const qty=validQuantity("halfzip-quantity");if(!qty)return;
 addItem({product:"half-zip-gray",id:"half-zip-gray",name:"نیم‌زیپ طوسی",image:"images/half-zip-gray.jpg",size:halfZipSize,color:"gray",colorName:"طوسی",quantity:qty,price:prices.halfzip});
 closeOrder("halfzip-order");openCart();
+}
+
+/* پلیور یقه‌دار طوسی */
+function openKnitPoloOrder(){
+knitPoloSize="";
+document.getElementById("knitpolo-quantity").value=1;
+document.getElementById("knitpolo-size-label").textContent="سایز انتخابی: انتخاب نشده";
+document.querySelectorAll("#knitpolo-order .size-options button").forEach(b=>b.classList.remove("active"));
+document.getElementById("knitpolo-order").style.display="block";
+document.body.style.overflow="hidden";
+}
+function selectKnitPoloSize(size){
+knitPoloSize=size;
+document.getElementById("knitpolo-size-label").textContent="سایز انتخابی: "+size;
+document.querySelectorAll("#knitpolo-order .size-options button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
+}
+function addKnitPoloToCart(){
+if(!knitPoloSize)return alert("لطفاً سایز پلیور یقه‌دار را انتخاب کنید.");
+const qty=validQuantity("knitpolo-quantity");if(!qty)return;
+addItem({product:"knit-polo-gray",id:"knit-polo-gray",name:"پلیور یقه‌دار",image:"images/knit-polo-gray.jpg",size:knitPoloSize,color:"gray",colorName:"طوسی",quantity:qty,price:prices.knitpolo});
+closeOrder("knitpolo-order");openCart();
 }
 
 /* هودی آبی */
