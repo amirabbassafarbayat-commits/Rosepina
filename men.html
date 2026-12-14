@@ -1,22 +1,26 @@
-<!DOCTYPE html>  <html lang="fa" dir="rtl">    <head>      <meta charset="UTF-8">      
-<meta name="viewport" content="width=device-width, initial-scale=1.0">      
-<title>فروشگاه مردانه | ROSEPINA</title>      
-<link rel="stylesheet" href="style.css?v=10">      
-<link rel="preconnect" href="https://fonts.googleapis.com">      
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">  <style>      
-*{box-sizing:border-box}      
-html,body{margin:0;padding:0;font-family:"Vazirmatn",sans-serif;color:#292929;background:#f5f0e9}      
-button,input{font-family:inherit}      
-button{cursor:pointer}    body>header{  
-width:100%;min-height:90px;display:flex!important;  
-justify-content:space-between!important;align-items:center!important;  
-gap:15px;padding:8px 5%!important;background:#f5f0e9!important;  
-border-bottom:1px solid #e8e1d8;position:relative  
-}  
-body>header a{display:inline-flex!important;align-items:center;color:#333!important;text-decoration:none!important;font-size:14px!important}  
-body>header a:first-child{flex-shrink:0}  
-body>header a:first-child img{display:block!important;width:85px!important;height:85px!important;object-fit:contain!important}  
-body>header a:last-child{white-space:nowrap}  body>.hero{height:auto!important;min-height:0!important;margin:0!important;padding:0!important;position:relative!important;overflow:hidden!important;background:none!important;display:block!important}
+
+<!DOCTYPE html>  <html lang="fa" dir="rtl">    <head>    
+<meta charset="UTF-8">    
+<meta name="viewport" content="width=device-width, initial-scale=1.0">    
+<title>فروشگاه مردانه | ROSEPINA</title>    
+<link rel="stylesheet" href="style.css?v=10">    
+<link rel="preconnect" href="https://fonts.googleapis.com">    
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">  <style>    
+*{box-sizing:border-box}    
+html,body{margin:0;padding:0;font-family:"Vazirmatn",sans-serif;color:#292929;background:#f5f0e9}    
+button,input{font-family:inherit}    
+button{cursor:pointer}    body>header{
+width:100%;min-height:90px;display:flex!important;
+justify-content:space-between!important;align-items:center!important;
+gap:15px;padding:8px 5%!important;background:#f5f0e9!important;
+border-bottom:1px solid #e8e1d8;position:relative
+}
+body>header a{display:inline-flex!important;align-items:center;color:#333!important;text-decoration:none!important;font-size:14px!important}
+body>header a:first-child{flex-shrink:0}
+body>header a:first-child img{display:block!important;width:85px!important;height:85px!important;object-fit:contain!important}
+body>header a:last-child{white-space:nowrap}
+
+body>.hero{height:auto!important;min-height:0!important;margin:0!important;padding:0!important;position:relative!important;overflow:hidden!important;background:none!important;display:block!important}
 body>.hero::before,body>.hero::after{display:none!important}
 body>.hero img{display:block!important;width:100%!important;height:auto!important;max-width:100%!important;object-fit:cover!important}
 
@@ -119,408 +123,410 @@ body>header a:last-child{font-size:11px!important}
 }
 </style>  </head>  <body>
 
-<header>      
-<a href="index.html"><img src="logo.svg" alt="ROSEPINA"></a>      
-<a href="index.html">بازگشت به صفحه اصلی ↗</a>      
-</header>  <section class="hero"><img src="images/men-banner.png" alt="کالکشن مردانه"></section>      
-<section class="intro"><strong>ROSEPINA / MEN</strong><p>استایل متفاوت، انتخاب متفاوت</p></section>  <section class="categories" id="men-categories">      
-<div class="heading"><h2>دسته‌بندی محصولات</h2></div>      
-<div class="category-grid">      
-<button class="category-card" onclick="showCategory('sneakers')"><img src="images/jordan-1-black-cream-red.png" alt="کتونی"><span>کتونی</span></button>      
-<button class="category-card" onclick="showCategory('shirts')"><img src="images/shirts-pink.png" alt="پیراهن"><span>پیراهن</span></button>      
-<button class="category-card" onclick="showCategory('pants')"><img src="images/pants-category.png" alt="شلوار"><span>شلوار</span></button>      
-<button class="category-card" onclick="showCategory('sunglasses')"><img src="images/sunglasses-black.png" alt="عینک"><span>عینک آفتابی</span></button>      
-<button class="category-card" onclick="showCategory('sets')"><img src="images/sets-hermes.png" alt="ست"><span>ست لباس</span></button>      
-<button class="category-card" onclick="showCategory('shorts')"><img src="images/shorts-category.png" alt="شلوارک"><span>شلوارک</span></button>      
-<button class="category-card" onclick="showCategory('tshirts')"><img src="images/Tshirt.png" alt="تیشرت"><span>رکابی و تیشرت</span></button>      
-<button class="category-card" onclick="showCategory('knitwear')"><img src="images/Baft.png" alt="بافت"><span>بافت و پلیور</span></button>      
-<button class="category-card" onclick="showCategory('hoodies')"><img src="images/file_00000000ddc8820aaa3baedd32f34d47.png" alt="دورس و هودی"><span>دورس و هودی</span></button>      
-<button class="category-card" onclick="showCategory('outerwear')"><img src="images/men-outerwear.png" alt="پافر و کاپشن"><span>پافر و کاپشن</span></button>      
-</div>      
-</section>  <section class="category-products" id="category-sneakers">      
-<div class="category-top"><h2>کتونی مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>      
-<div class="sneakers-grid">      
-<article class="sneaker-card"><img src="images/jordan-1-black-cream-red.png" alt="جردن وان"><div class="sneaker-info"><h3>جردن وان مشکی، کرم و قرمز</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('jordan-black')">انتخاب سایز</button></div></article>      
-<article class="sneaker-card"><img src="images/louis-vuitton-black-cream.png" alt="لویی ویتون"><div class="sneaker-info"><h3>لویی ویتون مشکی و کرم</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('lv-black')">انتخاب سایز</button></div></article>      
-<article class="sneaker-card"><img src="images/louis-vuitton-cream.png" alt="لویی ویتون کرم"><div class="sneaker-info"><h3>لویی ویتون کرم</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('lv-cream')">انتخاب سایز</button></div></article>      
-<article class="sneaker-card"><img src="images/black-sneaker.png" alt="جوردن وان"><div class="sneaker-info"><h3>جوردن وان</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('jordan-one-black')">انتخاب سایز</button></div></article>      
-<article class="sneaker-card"><img src="images/cream-sneaker.png" alt="کتونی کرم"><div class="sneaker-info"><h3>کتونی اسپرت کرم کلاسیک</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('cream-classic')">انتخاب سایز</button></div></article>      
-<article class="sneaker-card"><img src="images/brown-sneaker.png" alt="کتونی قهوه‌ای"><div class="sneaker-info"><h3>کتونی اسپرت قهوه‌ای ROSE</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('brown-rose')">انتخاب سایز</button></div></article>      
-<article class="sneaker-card"><img src="images/jordan-blue-white.png" alt="جردن آبی"><div class="sneaker-info"><h3>جردن وان آبی و سفید</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('jordan-blue-white')">انتخاب سایز</button></div></article>      
-</div>      
-</section>  <section class="category-products" id="category-shirts">      
-<div class="category-top"><h2>پیراهن مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>      
-<div class="sneakers-grid"><article class="product-card"><img src="images/shirt-cotton-colors.png" alt="پیراهن نخی"><div class="product-info"><h3>پیراهن نخی مردانه</h3><p>۲,۰۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openShirtOrder()">انتخاب رنگ و سایز</button></div></article></div>      
-</section>  <section class="category-products" id="category-pants"><div class="category-top"><h2>شلوار</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>      
-<section class="category-products" id="category-sunglasses"><div class="category-top"><h2>عینک آفتابی</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>      
-<section class="category-products" id="category-sets"><div class="category-top"><h2>ست لباس</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>      
-<section class="category-products" id="category-shorts"><div class="category-top"><h2>شلوارک</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>      
-<section class="category-products" id="category-tshirts"><div class="category-top"><h2>رکابی و تیشرت</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>  <section class="category-products" id="category-knitwear">      
-<div class="category-top"><h2>بافت و پلیور</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>      
-<div class="sneakers-grid">  <article class="product-card">      
-<img src="images/sweater-charcoal.jpg" alt="بافت یقه اسکی قدیمی">      
-<div class="product-info">      
-<h3>بافت یقه‌اسکی</h3>      
-<p>۳,۰۰۰,۰۰۰ تومان</p>      
-<button class="action-button" disabled>اتمام موجودی</button>      
-</div>      
-</article>  <article class="product-card">      
-<img src="images/half-zip-gray.jpg" alt="نیم‌زیپ طوسی">      
-<div class="product-info">      
-<h3>نیم‌زیپ طوسی</h3>      
-<p>۶,۸۰۰,۰۰۰ تومان</p>      
-<button class="action-button" onclick="openHalfZipOrder()">انتخاب سایز</button>      
-</div>      
-</article>  <article class="product-card">      
-<img src="images/knit-polo-gray.jpg" alt="پلیور یقه‌دار طوسی">      
-<div class="product-info">      
-<h3>پلیور یقه‌دار</h3>      
-<p>۶,۸۰۰,۰۰۰ تومان</p>      
-<button class="action-button" onclick="openKnitPoloOrder()">انتخاب سایز</button>      
-</div>      
-</article>  <article class="product-card">      
-<img src="images/polo-cream.jpg" alt="پلیور POLO کرم">      
-<div class="product-info">      
-<h3>پلیور POLO</h3>      
-<p>۶,۸۰۰,۰۰۰ تومان</p>      
-<button class="action-button" onclick="openPoloOrder()">انتخاب رنگ و سایز</button>      
-</div>      
-</article>  <article class="product-card">      
-<img src="images/button-collar-black.jpg" alt="بافت یقه‌دکمه‌خور مشکی">      
-<div class="product-info">      
-<h3>بافت یقه‌دکمه‌خور</h3>      
-<p>۶,۸۰۰,۰۰۰ تومان</p>      
-<button class="action-button" onclick="openButtonCollarOrder()">انتخاب رنگ و سایز</button>      
-</div>      
-</article>  <article class="product-card">      
-<img src="images/three-cm-navy.jpg" alt="بافت یقه سه‌سانت سرمه‌ای">      
-<div class="product-info">      
-<h3>بافت یقه سه‌سانت</h3>      
-<p>۳,۸۰۰,۰۰۰ تومان</p>      
-<button class="action-button" onclick="openThreeCmOrder()">انتخاب رنگ و سایز</button>      
-</div>      
-</article>  <!-- محصول جدید: بافت یقه اسکی -->  <article class="product-card">      
-<img src="images/turtleneck-navy.jpg" alt="بافت یقه اسکی سرمه‌ای">      
-<div class="product-info">      
-<h3>بافت یقه اسکی</h3>      
-<p>۳,۸۰۰,۰۰۰ تومان</p>      
-<button class="action-button" onclick="openTurtleneckOrder()">انتخاب رنگ و سایز</button>      
-</div>      
-</article>  </div>      
-</section>  <section class="category-products" id="category-hoodies">      
-<div class="category-top"><h2>دورس و هودی مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>      
-<div class="sneakers-grid">      
-<article class="product-card"><img src="images/blue-grey-hoodie.jpg" alt="هودی آبی با کلاه طوسی"><div class="product-info"><h3>هودی آبی با کلاه طوسی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openHoodieOrder()">انتخاب سایز</button></div></article>      
-<article class="product-card"><img src="images/catch-hoodie-gray.jpg" alt="هودی CATCH طوسی"><div class="product-info"><h3>هودی CATCH مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openCatchOrder()">انتخاب رنگ و سایز</button></div></article>      
-<article class="product-card"><img src="images/fly-high-front.jpg" alt="هودی FLY HIGH طوسی"><div class="product-info"><h3>هودی FLY HIGH مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openFlyHighOrder()">مشاهده و انتخاب سایز</button></div></article>      
-<article class="product-card"><img src="images/knight-sweatshirt-white.jpg" alt="سویشرت شوالیه سفید"><div class="product-info"><h3>سویشرت شوالیه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openKnightOrder()">انتخاب رنگ و سایز</button></div></article>      
-<article class="product-card"><img src="images/impossible-black.jpg" alt="دورس IMPOSSIBLE مشکی"><div class="product-info"><h3>دورس IMPOSSIBLE</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openImpossibleOrder()">انتخاب رنگ و سایز</button></div></article>      
-<article class="product-card"><img src="images/white-art.jpg" alt="دورس WHITE ART سفید"><div class="product-info"><h3>دورس WHITE ART</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openWhiteArtOrder()">انتخاب سایز</button></div></article>      
-<article class="product-card"><img src="images/after-dark.jpg" alt="دورس AFTER DARK مشکی"><div class="product-info"><h3>دورس AFTER DARK</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openAfterDarkOrder()">انتخاب سایز</button></div></article>      
-<article class="product-card"><img src="images/long-sleeve-black.jpg" alt="لانگ استیو مشکی"><div class="product-info"><h3>LONG SLEEVE</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openLongSleeveOrder()">انتخاب رنگ و سایز</button></div></article>      
-</div>      
-</section>  <section class="category-products" id="category-outerwear">      
-<div class="category-top"><h2>پافر و کاپشن مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>      
-<div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div>      
-</section>  <!-- پنجره کتونی -->  <section id="sneaker-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('sneaker-order')">بازگشت</button>      
-<h2 id="sneaker-name">انتخاب کتونی</h2><img id="sneaker-image" src="" alt="کتونی انتخاب‌شده">      
-<p class="order-price">۳,۰۰۰,۰۰۰ تومان</p><h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectSneakerSize(40)">۴۰</button><button onclick="selectSneakerSize(41)">۴۱</button><button onclick="selectSneakerSize(42)">۴۲</button><button onclick="selectSneakerSize(43)">۴۳</button><button onclick="selectSneakerSize(44)">۴۴</button>      
-</div>      
-<p id="sneaker-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="sneaker-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addSneakerToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره پیراهن -->  <section id="shirt-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('shirt-order')">بازگشت</button>      
-<h2>پیراهن نخی مردانه</h2><p class="order-price">۲,۰۰۰,۰۰۰ تومان</p>      
-<div class="gallery">      
-<img id="shirt-image" src="images/shirt-cotton-colors.png" alt="پیراهن">      
-<button class="prev" onclick="changeShirtSlide(-1)">›</button><button class="next" onclick="changeShirtSlide(1)">‹</button>      
-<span class="gallery-counter" id="shirt-counter">۱ از ۷</span>      
-</div>      
-<h3>انتخاب رنگ</h3>      
-<div class="color-options">      
-<button data-color="brown" onclick="selectShirtColor('brown')">قهوه‌ای</button><button data-color="olive" onclick="selectShirtColor('olive')">زیتونی</button><button data-color="lightblue" onclick="selectShirtColor('lightblue')">آبی روشن</button><button data-color="navy" onclick="selectShirtColor('navy')">سرمه‌ای</button><button data-color="white" onclick="selectShirtColor('white')">سفید</button><button data-color="cream" onclick="selectShirtColor('cream')">کرم</button>      
-</div>      
-<p id="shirt-color-label">رنگ انتخابی: انتخاب نشده</p><h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectShirtSize('S')">S</button><button onclick="selectShirtSize('M')">M</button><button onclick="selectShirtSize('L')">L</button><button onclick="selectShirtSize('XL')">XL</button><button onclick="selectShirtSize('XXL')">XXL</button>      
-</div>      
-<p id="shirt-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="shirt-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addShirtToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره بافت یقه‌اسکی قدیمی -->  <section id="sweater-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('sweater-order')">بازگشت</button>      
-<h2>بافت یقه‌اسکی</h2>      
-<div class="gallery">      
-<img id="sweater-image" src="images/sweater-charcoal.jpg" alt="بافت">      
-<button class="prev" onclick="changeSweaterSlide(-1)">›</button><button class="next" onclick="changeSweaterSlide(1)">‹</button>      
-<span class="gallery-counter" id="sweater-counter">۱ از ۴</span>      
-</div>      
-<p id="sweater-color-label">رنگ انتخابی: زغالی</p><h3>انتخاب رنگ</h3>      
-<div class="color-options">      
-<button data-color="charcoal" onclick="selectSweaterColor('charcoal')">زغالی</button><button data-color="brown" onclick="selectSweaterColor('brown')">قهوه‌ای</button><button data-color="black" onclick="selectSweaterColor('black')">مشکی</button><button data-color="olive" onclick="selectSweaterColor('olive')">زیتونی</button>      
-</div>      
-<h3>سایز</h3><p>Free Size</p><h3>تعداد</h3>      
-<input id="sweater-quantity" type="number" min="1" max="20" value="1">      
-<p>۳,۰۰۰,۰۰۰ تومان</p><button class="order-submit" onclick="addSweaterToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره نیم‌زیپ طوسی -->  <section id="halfzip-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('halfzip-order')">بازگشت</button>      
-<h2>نیم‌زیپ طوسی</h2>      
-<img src="images/half-zip-gray.jpg" alt="نیم‌زیپ طوسی">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>      
-<h3>رنگ</h3><p>طوسی</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectHalfZipSize('M')">M</button><button onclick="selectHalfZipSize('L')">L</button><button onclick="selectHalfZipSize('XL')">XL</button><button onclick="selectHalfZipSize('XXL')">XXL</button>      
-</div>      
-<p id="halfzip-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="halfzip-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addHalfZipToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره پلیور یقه‌دار طوسی -->  <section id="knitpolo-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('knitpolo-order')">بازگشت</button>      
-<h2>پلیور یقه‌دار</h2>      
-<img src="images/knit-polo-gray.jpg" alt="پلیور یقه‌دار طوسی">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>      
-<h3>رنگ</h3><p>طوسی</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectKnitPoloSize('M')">M</button><button onclick="selectKnitPoloSize('L')">L</button><button onclick="selectKnitPoloSize('XL')">XL</button><button onclick="selectKnitPoloSize('XXL')">XXL</button>      
-</div>      
-<p id="knitpolo-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="knitpolo-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addKnitPoloToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره پلیور POLO -->  <section id="polo-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('polo-order')">بازگشت</button>      
-<h2>پلیور POLO</h2>      
-<img id="polo-image" src="images/polo-cream.jpg" alt="پلیور POLO کرم">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>      
-<h3>انتخاب رنگ</h3>      
-<div class="color-options">      
-<button data-color="cream" onclick="selectPoloColor('cream')">کرم</button>      
-<button data-color="gray" onclick="selectPoloColor('gray')">طوسی</button>      
-<button data-color="black" onclick="selectPoloColor('black')">مشکی</button>      
-</div>      
-<p id="polo-color-label">رنگ انتخابی: کرم</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectPoloSize('M')">M</button><button onclick="selectPoloSize('L')">L</button><button onclick="selectPoloSize('XL')">XL</button><button onclick="selectPoloSize('XXL')">XXL</button>      
-</div>      
-<p id="polo-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="polo-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addPoloToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره بافت یقه‌دکمه‌خور -->  <section id="buttoncollar-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('buttoncollar-order')">بازگشت</button>      
-<h2>بافت یقه‌دکمه‌خور</h2>      
-<img id="buttoncollar-image" src="images/button-collar-black.jpg" alt="بافت یقه‌دکمه‌خور مشکی">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>      
-<h3>انتخاب رنگ</h3>      
-<div class="color-options">      
-<button data-color="black" onclick="selectButtonCollarColor('black')">مشکی</button>      
-<button data-color="gray" onclick="selectButtonCollarColor('gray')">طوسی</button>      
-</div>      
-<p id="buttoncollar-color-label">رنگ انتخابی: مشکی</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectButtonCollarSize('M')">M</button><button onclick="selectButtonCollarSize('L')">L</button><button onclick="selectButtonCollarSize('XL')">XL</button><button onclick="selectButtonCollarSize('XXL')">XXL</button>      
-</div>      
-<p id="buttoncollar-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="buttoncollar-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addButtonCollarToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره بافت یقه سه‌سانت -->  <section id="threecm-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('threecm-order')">بازگشت</button>      
-<h2>بافت یقه سه‌سانت</h2>      
-<img id="threecm-image" src="images/three-cm-navy.jpg" alt="بافت یقه سه‌سانت سرمه‌ای">      
-<p class="order-price">۳,۸۰۰,۰۰۰ تومان</p>      
-<h3>انتخاب رنگ</h3>      
-<div class="color-options">      
-<button data-color="navy" onclick="selectThreeCmColor('navy')">سرمه‌ای</button>      
-<button data-color="black" onclick="selectThreeCmColor('black')">مشکی</button>      
-<button data-color="white" onclick="selectThreeCmColor('white')">سفید</button>      
-<button data-color="cream" onclick="selectThreeCmColor('cream')">کرم</button>      
-</div>      
-<p id="threecm-color-label">رنگ انتخابی: سرمه‌ای</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectThreeCmSize('M')">M</button>      
-<button onclick="selectThreeCmSize('L')">L</button>      
-<button onclick="selectThreeCmSize('XL')">XL</button>      
-<button onclick="selectThreeCmSize('XXL')">XXL</button>      
-</div>      
-<p id="threecm-size-label">سایز انتخابی: انتخاب نشده</p>      
-<h3>تعداد</h3>      
-<input id="threecm-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addThreeCmToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره محصول جدید: بافت یقه اسکی -->  <section id="turtleneck-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('turtleneck-order')">بازگشت</button>      
-<h2>بافت یقه اسکی</h2>      
-<img id="turtleneck-image" src="images/turtleneck-navy.jpg" alt="بافت یقه اسکی سرمه‌ای">      
-<p class="order-price">۳,۸۰۰,۰۰۰ تومان</p>      
-<h3>انتخاب رنگ</h3>      
-<div class="color-options">      
-<button data-color="white" onclick="selectTurtleneckColor('white')">سفید</button>      
-<button data-color="navy" onclick="selectTurtleneckColor('navy')">سرمه‌ای</button>      
-<button data-color="gray" onclick="selectTurtleneckColor('gray')">طوسی</button>      
-<button data-color="black" onclick="selectTurtleneckColor('black')">مشکی</button>      
-</div>      
-<p id="turtleneck-color-label">رنگ انتخابی: سرمه‌ای</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectTurtleneckSize('M')">M</button>      
-<button onclick="selectTurtleneckSize('L')">L</button>      
-<button onclick="selectTurtleneckSize('XL')">XL</button>      
-<button onclick="selectTurtleneckSize('XXL')">XXL</button>      
-</div>      
-<p id="turtleneck-size-label">سایز انتخابی: انتخاب نشده</p>      
-<h3>تعداد</h3>      
-<input id="turtleneck-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addTurtleneckToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره هودی آبی -->  <section id="hoodie-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('hoodie-order')">بازگشت</button>      
-<h2>هودی آبی با کلاه طوسی</h2><img src="images/blue-grey-hoodie.jpg" alt="هودی آبی با کلاه طوسی">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p><h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectHoodieSize('M')">M</button><button onclick="selectHoodieSize('L')">L</button><button onclick="selectHoodieSize('XL')">XL</button><button onclick="selectHoodieSize('XXL')">XXL</button>      
-</div>      
-<p id="hoodie-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="hoodie-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addHoodieToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره CATCH -->  <section id="catch-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('catch-order')">بازگشت</button>      
-<h2>هودی CATCH مردانه</h2>      
-<img id="catch-image" src="images/catch-hoodie-gray.jpg" alt="هودی CATCH">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>      
-<h3>انتخاب رنگ</h3>      
-<div class="color-options">      
-<button data-color="gray" onclick="selectCatchColor('gray')">طوسی</button>      
-<button data-color="navy" onclick="selectCatchColor('navy')">سرمه‌ای</button>      
-</div>      
-<p id="catch-color-label">رنگ انتخابی: طوسی</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectCatchSize('M')">M</button><button onclick="selectCatchSize('L')">L</button><button onclick="selectCatchSize('XL')">XL</button><button onclick="selectCatchSize('XXL')">XXL</button>      
-</div>      
-<p id="catch-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="catch-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addCatchToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره FLY HIGH -->  <section id="flyhigh-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('flyhigh-order')">بازگشت</button>      
-<h2>هودی FLY HIGH مردانه</h2>      
-<img id="flyhigh-image" src="images/fly-high-front.jpg" alt="هودی FLY HIGH طوسی">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>      
-<h3>نمای محصول</h3>      
-<div class="color-options">      
-<button class="active" onclick="selectFlyHighView('front')">نمای جلو</button>      
-<button onclick="selectFlyHighView('back')">نمای پشت</button>      
-</div>      
-<p id="flyhigh-view-label">نمای انتخابی: جلو</p><p>رنگ: طوسی</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectFlyHighSize('M')">M</button><button onclick="selectFlyHighSize('L')">L</button><button onclick="selectFlyHighSize('XL')">XL</button><button onclick="selectFlyHighSize('XXL')">XXL</button>      
-</div>      
-<p id="flyhigh-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="flyhigh-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addFlyHighToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره سویشرت شوالیه -->  <section id="knight-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('knight-order')">بازگشت</button>      
-<h2>سویشرت شوالیه</h2>      
-<img id="knight-image" src="images/knight-sweatshirt-white.jpg" alt="سویشرت شوالیه سفید">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>      
-<h3>انتخاب رنگ</h3>      
-<div class="color-options">      
-<button data-color="white" onclick="selectKnightColor('white')">سفید</button><button data-color="black" onclick="selectKnightColor('black')">مشکی</button>      
-</div>      
-<p id="knight-color-label">رنگ انتخابی: سفید</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectKnightSize('M')">M</button><button onclick="selectKnightSize('L')">L</button><button onclick="selectKnightSize('XL')">XL</button><button onclick="selectKnightSize('XXL')">XXL</button>      
-</div>      
-<p id="knight-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="knight-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addKnightToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره دورس IMPOSSIBLE -->  <section id="impossible-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('impossible-order')">بازگشت</button>      
-<h2>دورس IMPOSSIBLE</h2>      
-<img id="impossible-image" src="images/impossible-black.jpg" alt="دورس IMPOSSIBLE مشکی">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>      
-<h3>انتخاب رنگ</h3>      
-<div class="color-options">      
-<button data-color="black" onclick="selectImpossibleColor('black')">مشکی</button><button data-color="gray" onclick="selectImpossibleColor('gray')">طوسی</button><button data-color="chocolate" onclick="selectImpossibleColor('chocolate')">شکلاتی</button>      
-</div>      
-<p id="impossible-color-label">رنگ انتخابی: مشکی</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectImpossibleSize('M')">M</button><button onclick="selectImpossibleSize('L')">L</button><button onclick="selectImpossibleSize('XL')">XL</button><button onclick="selectImpossibleSize('XXL')">XXL</button>      
-</div>      
-<p id="impossible-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="impossible-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addImpossibleToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره WHITE ART -->  <section id="whiteart-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('whiteart-order')">بازگشت</button>      
-<h2>دورس WHITE ART</h2>      
-<img src="images/white-art.jpg" alt="دورس WHITE ART سفید">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p><h3>رنگ</h3><p>سفید</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectWhiteArtSize('M')">M</button><button onclick="selectWhiteArtSize('L')">L</button><button onclick="selectWhiteArtSize('XL')">XL</button><button onclick="selectWhiteArtSize('XXL')">XXL</button>      
-</div>      
-<p id="whiteart-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="whiteart-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addWhiteArtToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره AFTER DARK -->  <section id="afterdark-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('afterdark-order')">بازگشت</button>      
-<h2>دورس AFTER DARK</h2>      
-<img id="afterdark-image" class="product-view-image" src="images/after-dark.jpg" alt="دورس AFTER DARK مشکی">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>      
-<h3>نمای محصول</h3>      
-<div class="view-buttons">      
-<button id="afterdark-front-button" class="active" onclick="selectAfterDarkView('front')">نمای جلو</button><button id="afterdark-back-button" onclick="selectAfterDarkView('back')">نمای پشت</button>      
-</div>      
-<p id="afterdark-view-label">نمای انتخابی: جلو</p><p>رنگ: مشکی</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectAfterDarkSize('M')">M</button><button onclick="selectAfterDarkSize('L')">L</button><button onclick="selectAfterDarkSize('XL')">XL</button><button onclick="selectAfterDarkSize('XXL')">XXL</button>      
-</div>      
-<p id="afterdark-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="afterdark-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addAfterDarkToCart()">افزودن به سبد خرید</button>      
-</div></section>  <!-- پنجره LONG SLEEVE -->  <section id="longsleeve-order"><div class="order-inner">      
-<button class="back-button" onclick="closeOrder('longsleeve-order')">بازگشت</button>      
-<h2>LONG SLEEVE</h2>      
-<img id="longsleeve-image" class="product-view-image" src="images/long-sleeve-black.jpg" alt="لانگ استیو">      
-<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>      
-<h3>انتخاب رنگ</h3>      
-<div class="color-options">      
-<button data-color="black" onclick="selectLongSleeveColor('black')">مشکی</button><button data-color="white" onclick="selectLongSleeveColor('white')">سفید</button><button data-color="sadri" onclick="selectLongSleeveColor('sadri')">صدری</button>      
-</div>      
-<p id="longsleeve-color-label">رنگ انتخابی: مشکی</p>      
-<h3>انتخاب سایز</h3>      
-<div class="size-options">      
-<button onclick="selectLongSleeveSize('M')">M</button><button onclick="selectLongSleeveSize('L')">L</button><button onclick="selectLongSleeveSize('XL')">XL</button><button onclick="selectLongSleeveSize('XXL')">XXL</button>      
-</div>      
-<p id="longsleeve-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>      
-<input id="longsleeve-quantity" type="number" min="1" max="20" value="1">      
-<button class="order-submit" onclick="addLongSleeveToCart()">افزودن به سبد خرید</button>      
-</div></section>  <button class="cart-floating" onclick="openCart()">سبد خرید <span id="cart-count">۰</span></button>  <section id="men-cart" onclick="cartBackdrop(event)">      
-<div class="cart-panel">      
-<div class="cart-header"><h2>سبد خرید ROSEPINA</h2><button class="cart-close" onclick="closeCart()">بستن ×</button></div>      
-<div id="cart-items"></div>      
-<div class="cart-total"><span>مبلغ کل</span><span id="cart-total">۰ تومان</span></div>      
-<button class="checkout" onclick="checkoutCart()">ثبت سفارش در واتساپ</button>      
-<button class="clear-cart" onclick="clearCart()">خالی کردن سبد خرید</button>      
-</div></section>  <div id="rose-toast" class="rose-toast" role="status">محصول با موفقیت به سبد خرید اضافه شد.</div>  <script src="cart.js"></script>  <script>      
-const WHATSAPP_NUMBER="989120193510";      
-const prices={sneaker:3000000,shirt:2000000,sweater:3000000,halfzip:6800000,knitpolo:6800000,polo:6800000,buttoncollar:6800000,threecm:3800000,turtleneck:3800000,hoodie:6800000,catch:6800000,flyhigh:6800000,knight:6800000,impossible:6800000,whiteart:6800000,afterdark:6800000,longsleeve:6800000};    const sneakers={  
-"jordan-black":{name:"جردن وان مشکی، کرم و قرمز",image:"images/jordan-1-black-cream-red.png"},  
-"lv-black":{name:"لویی ویتون مشکی و کرم",image:"images/louis-vuitton-black-cream.png"},  
-"lv-cream":{name:"لویی ویتون کرم",image:"images/louis-vuitton-cream.png"},  
-"jordan-one-black":{name:"جوردن وان",image:"images/black-sneaker.png"},  
-"cream-classic":{name:"کتونی اسپرت کرم کلاسیک",image:"images/cream-sneaker.png"},  
-"brown-rose":{name:"کتونی اسپرت قهوه‌ای ROSE",image:"images/brown-sneaker.png"},  
-"jordan-blue-white":{name:"جردن وان آبی و سفید",image:"images/jordan-blue-white.png"}  
-};  const shirtColors={
+<header>    
+<a href="index.html"><img src="logo.svg" alt="ROSEPINA"></a>    
+<a href="index.html">بازگشت به صفحه اصلی ↗</a>    
+</header>  <section class="hero"><img src="images/men-banner.png" alt="کالکشن مردانه"></section>    
+<section class="intro"><strong>ROSEPINA / MEN</strong><p>استایل متفاوت، انتخاب متفاوت</p></section>  <section class="categories" id="men-categories">    
+<div class="heading"><h2>دسته‌بندی محصولات</h2></div>    
+<div class="category-grid">    
+<button class="category-card" onclick="showCategory('sneakers')"><img src="images/jordan-1-black-cream-red.png" alt="کتونی"><span>کتونی</span></button>    
+<button class="category-card" onclick="showCategory('shirts')"><img src="images/shirts-pink.png" alt="پیراهن"><span>پیراهن</span></button>    
+<button class="category-card" onclick="showCategory('pants')"><img src="images/pants-category.png" alt="شلوار"><span>شلوار</span></button>    
+<button class="category-card" onclick="showCategory('sunglasses')"><img src="images/sunglasses-black.png" alt="عینک"><span>عینک آفتابی</span></button>    
+<button class="category-card" onclick="showCategory('sets')"><img src="images/sets-hermes.png" alt="ست"><span>ست لباس</span></button>    
+<button class="category-card" onclick="showCategory('shorts')"><img src="images/shorts-category.png" alt="شلوارک"><span>شلوارک</span></button>    
+<button class="category-card" onclick="showCategory('tshirts')"><img src="images/Tshirt.png" alt="تیشرت"><span>رکابی و تیشرت</span></button>    
+<button class="category-card" onclick="showCategory('knitwear')"><img src="images/Baft.png" alt="بافت"><span>بافت و پلیور</span></button>    
+<button class="category-card" onclick="showCategory('hoodies')"><img src="images/file_00000000ddc8820aaa3baedd32f34d47.png" alt="دورس و هودی"><span>دورس و هودی</span></button>    
+<button class="category-card" onclick="showCategory('outerwear')"><img src="images/men-outerwear.png" alt="پافر و کاپشن"><span>پافر و کاپشن</span></button>    
+</div>    
+</section>  <section class="category-products" id="category-sneakers">    
+<div class="category-top"><h2>کتونی مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>    
+<div class="sneakers-grid">    
+<article class="sneaker-card"><img src="images/jordan-1-black-cream-red.png" alt="جردن وان"><div class="sneaker-info"><h3>جردن وان مشکی، کرم و قرمز</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('jordan-black')">انتخاب سایز</button></div></article>    
+<article class="sneaker-card"><img src="images/louis-vuitton-black-cream.png" alt="لویی ویتون"><div class="sneaker-info"><h3>لویی ویتون مشکی و کرم</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('lv-black')">انتخاب سایز</button></div></article>    
+<article class="sneaker-card"><img src="images/louis-vuitton-cream.png" alt="لویی ویتون کرم"><div class="sneaker-info"><h3>لویی ویتون کرم</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('lv-cream')">انتخاب سایز</button></div></article>    
+<article class="sneaker-card"><img src="images/black-sneaker.png" alt="جوردن وان"><div class="sneaker-info"><h3>جوردن وان</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('jordan-one-black')">انتخاب سایز</button></div></article>    
+<article class="sneaker-card"><img src="images/cream-sneaker.png" alt="کتونی کرم"><div class="sneaker-info"><h3>کتونی اسپرت کرم کلاسیک</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('cream-classic')">انتخاب سایز</button></div></article>    
+<article class="sneaker-card"><img src="images/brown-sneaker.png" alt="کتونی قهوه‌ای"><div class="sneaker-info"><h3>کتونی اسپرت قهوه‌ای ROSE</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('brown-rose')">انتخاب سایز</button></div></article>    
+<article class="sneaker-card"><img src="images/jordan-blue-white.png" alt="جردن آبی"><div class="sneaker-info"><h3>جردن وان آبی و سفید</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button onclick="openSneakerOrder('jordan-blue-white')">انتخاب سایز</button></div></article>    
+</div>    
+</section>  <section class="category-products" id="category-shirts">    
+<div class="category-top"><h2>پیراهن مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>    
+<div class="sneakers-grid"><article class="product-card"><img src="images/shirt-cotton-colors.png" alt="پیراهن نخی"><div class="product-info"><h3>پیراهن نخی مردانه</h3><p>۲,۰۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openShirtOrder()">انتخاب رنگ و سایز</button></div></article></div>    
+</section>  <section class="category-products" id="category-pants"><div class="category-top"><h2>شلوار</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>    
+<section class="category-products" id="category-sunglasses"><div class="category-top"><h2>عینک آفتابی</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>    
+<section class="category-products" id="category-sets"><div class="category-top"><h2>ست لباس</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>    
+<section class="category-products" id="category-shorts"><div class="category-top"><h2>شلوارک</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>    
+<section class="category-products" id="category-tshirts"><div class="category-top"><h2>رکابی و تیشرت</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>  <section class="category-products" id="category-knitwear">    
+<div class="category-top"><h2>بافت و پلیور</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>    
+<div class="sneakers-grid">  <article class="product-card">    
+<img src="images/sweater-charcoal.jpg" alt="بافت یقه اسکی قدیمی">    
+<div class="product-info">    
+<h3>بافت یقه‌اسکی</h3>    
+<p>۳,۰۰۰,۰۰۰ تومان</p>    
+<button class="action-button" disabled>اتمام موجودی</button>    
+</div>    
+</article>  <article class="product-card">    
+<img src="images/half-zip-gray.jpg" alt="نیم‌زیپ طوسی">    
+<div class="product-info">    
+<h3>نیم‌زیپ طوسی</h3>    
+<p>۶,۸۰۰,۰۰۰ تومان</p>    
+<button class="action-button" onclick="openHalfZipOrder()">انتخاب سایز</button>    
+</div>    
+</article>  <article class="product-card">    
+<img src="images/knit-polo-gray.jpg" alt="پلیور یقه‌دار طوسی">    
+<div class="product-info">    
+<h3>پلیور یقه‌دار</h3>    
+<p>۶,۸۰۰,۰۰۰ تومان</p>    
+<button class="action-button" onclick="openKnitPoloOrder()">انتخاب سایز</button>    
+</div>    
+</article>  <article class="product-card">    
+<img src="images/polo-cream.jpg" alt="پلیور POLO کرم">    
+<div class="product-info">    
+<h3>پلیور POLO</h3>    
+<p>۶,۸۰۰,۰۰۰ تومان</p>    
+<button class="action-button" onclick="openPoloOrder()">انتخاب رنگ و سایز</button>    
+</div>    
+</article>  <article class="product-card">    
+<img src="images/button-collar-black.jpg" alt="بافت یقه‌دکمه‌خور مشکی">    
+<div class="product-info">    
+<h3>بافت یقه‌دکمه‌خور</h3>    
+<p>۶,۸۰۰,۰۰۰ تومان</p>    
+<button class="action-button" onclick="openButtonCollarOrder()">انتخاب رنگ و سایز</button>    
+</div>    
+</article>  <article class="product-card">    
+<img src="images/three-cm-navy.jpg" alt="بافت یقه سه‌سانت سرمه‌ای">    
+<div class="product-info">    
+<h3>بافت یقه سه‌سانت</h3>    
+<p>۳,۸۰۰,۰۰۰ تومان</p>    
+<button class="action-button" onclick="openThreeCmOrder()">انتخاب رنگ و سایز</button>    
+</div>    
+</article>  <!-- محصول جدید: بافت یقه اسکی -->  <article class="product-card">    
+<img src="images/turtleneck-navy.jpg" alt="بافت یقه اسکی سرمه‌ای">    
+<div class="product-info">    
+<h3>بافت یقه اسکی</h3>    
+<p>۳,۸۰۰,۰۰۰ تومان</p>    
+<button class="action-button" onclick="openTurtleneckOrder()">انتخاب رنگ و سایز</button>    
+</div>    
+</article>  </div>    
+</section>  <section class="category-products" id="category-hoodies">    
+<div class="category-top"><h2>دورس و هودی مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>    
+<div class="sneakers-grid">    
+<article class="product-card"><img src="images/blue-grey-hoodie.jpg" alt="هودی آبی با کلاه طوسی"><div class="product-info"><h3>هودی آبی با کلاه طوسی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openHoodieOrder()">انتخاب سایز</button></div></article>    
+<article class="product-card"><img src="images/catch-hoodie-gray.jpg" alt="هودی CATCH طوسی"><div class="product-info"><h3>هودی CATCH مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openCatchOrder()">انتخاب رنگ و سایز</button></div></article>    
+<article class="product-card"><img src="images/fly-high-front.jpg" alt="هودی FLY HIGH طوسی"><div class="product-info"><h3>هودی FLY HIGH مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openFlyHighOrder()">مشاهده و انتخاب سایز</button></div></article>    
+<article class="product-card"><img src="images/knight-sweatshirt-white.jpg" alt="سویشرت شوالیه سفید"><div class="product-info"><h3>سویشرت شوالیه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openKnightOrder()">انتخاب رنگ و سایز</button></div></article>    
+<article class="product-card"><img src="images/impossible-black.jpg" alt="دورس IMPOSSIBLE مشکی"><div class="product-info"><h3>دورس IMPOSSIBLE</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openImpossibleOrder()">انتخاب رنگ و سایز</button></div></article>    
+<article class="product-card"><img src="images/white-art.jpg" alt="دورس WHITE ART سفید"><div class="product-info"><h3>دورس WHITE ART</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openWhiteArtOrder()">انتخاب سایز</button></div></article>    
+<article class="product-card"><img src="images/after-dark.jpg" alt="دورس AFTER DARK مشکی"><div class="product-info"><h3>دورس AFTER DARK</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openAfterDarkOrder()">انتخاب سایز</button></div></article>    
+<article class="product-card"><img src="images/long-sleeve-black.jpg" alt="لانگ استیو مشکی"><div class="product-info"><h3>LONG SLEEVE</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openLongSleeveOrder()">انتخاب رنگ و سایز</button></div></article>    
+</div>    
+</section>  <section class="category-products" id="category-outerwear">    
+<div class="category-top"><h2>پافر و کاپشن مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>    
+<div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div>    
+</section>  <!-- پنجره کتونی -->  <section id="sneaker-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('sneaker-order')">بازگشت</button>    
+<h2 id="sneaker-name">انتخاب کتونی</h2><img id="sneaker-image" src="" alt="کتونی انتخاب‌شده">    
+<p class="order-price">۳,۰۰۰,۰۰۰ تومان</p><h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectSneakerSize(40)">۴۰</button><button onclick="selectSneakerSize(41)">۴۱</button><button onclick="selectSneakerSize(42)">۴۲</button><button onclick="selectSneakerSize(43)">۴۳</button><button onclick="selectSneakerSize(44)">۴۴</button>    
+</div>    
+<p id="sneaker-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="sneaker-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addSneakerToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره پیراهن -->  <section id="shirt-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('shirt-order')">بازگشت</button>    
+<h2>پیراهن نخی مردانه</h2><p class="order-price">۲,۰۰۰,۰۰۰ تومان</p>    
+<div class="gallery">    
+<img id="shirt-image" src="images/shirt-cotton-colors.png" alt="پیراهن">    
+<button class="prev" onclick="changeShirtSlide(-1)">›</button><button class="next" onclick="changeShirtSlide(1)">‹</button>    
+<span class="gallery-counter" id="shirt-counter">۱ از ۷</span>    
+</div>    
+<h3>انتخاب رنگ</h3>    
+<div class="color-options">    
+<button data-color="brown" onclick="selectShirtColor('brown')">قهوه‌ای</button><button data-color="olive" onclick="selectShirtColor('olive')">زیتونی</button><button data-color="lightblue" onclick="selectShirtColor('lightblue')">آبی روشن</button><button data-color="navy" onclick="selectShirtColor('navy')">سرمه‌ای</button><button data-color="white" onclick="selectShirtColor('white')">سفید</button><button data-color="cream" onclick="selectShirtColor('cream')">کرم</button>    
+</div>    
+<p id="shirt-color-label">رنگ انتخابی: انتخاب نشده</p><h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectShirtSize('S')">S</button><button onclick="selectShirtSize('M')">M</button><button onclick="selectShirtSize('L')">L</button><button onclick="selectShirtSize('XL')">XL</button><button onclick="selectShirtSize('XXL')">XXL</button>    
+</div>    
+<p id="shirt-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="shirt-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addShirtToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره بافت یقه‌اسکی قدیمی -->  <section id="sweater-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('sweater-order')">بازگشت</button>    
+<h2>بافت یقه‌اسکی</h2>    
+<div class="gallery">    
+<img id="sweater-image" src="images/sweater-charcoal.jpg" alt="بافت">    
+<button class="prev" onclick="changeSweaterSlide(-1)">›</button><button class="next" onclick="changeSweaterSlide(1)">‹</button>    
+<span class="gallery-counter" id="sweater-counter">۱ از ۴</span>    
+</div>    
+<p id="sweater-color-label">رنگ انتخابی: زغالی</p><h3>انتخاب رنگ</h3>    
+<div class="color-options">    
+<button data-color="charcoal" onclick="selectSweaterColor('charcoal')">زغالی</button><button data-color="brown" onclick="selectSweaterColor('brown')">قهوه‌ای</button><button data-color="black" onclick="selectSweaterColor('black')">مشکی</button><button data-color="olive" onclick="selectSweaterColor('olive')">زیتونی</button>    
+</div>    
+<h3>سایز</h3><p>Free Size</p><h3>تعداد</h3>    
+<input id="sweater-quantity" type="number" min="1" max="20" value="1">    
+<p>۳,۰۰۰,۰۰۰ تومان</p><button class="order-submit" onclick="addSweaterToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره نیم‌زیپ طوسی -->  <section id="halfzip-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('halfzip-order')">بازگشت</button>    
+<h2>نیم‌زیپ طوسی</h2>    
+<img src="images/half-zip-gray.jpg" alt="نیم‌زیپ طوسی">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>    
+<h3>رنگ</h3><p>طوسی</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectHalfZipSize('M')">M</button><button onclick="selectHalfZipSize('L')">L</button><button onclick="selectHalfZipSize('XL')">XL</button><button onclick="selectHalfZipSize('XXL')">XXL</button>    
+</div>    
+<p id="halfzip-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="halfzip-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addHalfZipToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره پلیور یقه‌دار طوسی -->  <section id="knitpolo-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('knitpolo-order')">بازگشت</button>    
+<h2>پلیور یقه‌دار</h2>    
+<img src="images/knit-polo-gray.jpg" alt="پلیور یقه‌دار طوسی">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>    
+<h3>رنگ</h3><p>طوسی</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectKnitPoloSize('M')">M</button><button onclick="selectKnitPoloSize('L')">L</button><button onclick="selectKnitPoloSize('XL')">XL</button><button onclick="selectKnitPoloSize('XXL')">XXL</button>    
+</div>    
+<p id="knitpolo-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="knitpolo-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addKnitPoloToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره پلیور POLO -->  <section id="polo-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('polo-order')">بازگشت</button>    
+<h2>پلیور POLO</h2>    
+<img id="polo-image" src="images/polo-cream.jpg" alt="پلیور POLO کرم">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>    
+<h3>انتخاب رنگ</h3>    
+<div class="color-options">    
+<button data-color="cream" onclick="selectPoloColor('cream')">کرم</button>    
+<button data-color="gray" onclick="selectPoloColor('gray')">طوسی</button>    
+<button data-color="black" onclick="selectPoloColor('black')">مشکی</button>    
+</div>    
+<p id="polo-color-label">رنگ انتخابی: کرم</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectPoloSize('M')">M</button><button onclick="selectPoloSize('L')">L</button><button onclick="selectPoloSize('XL')">XL</button><button onclick="selectPoloSize('XXL')">XXL</button>    
+</div>    
+<p id="polo-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="polo-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addPoloToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره بافت یقه‌دکمه‌خور -->  <section id="buttoncollar-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('buttoncollar-order')">بازگشت</button>    
+<h2>بافت یقه‌دکمه‌خور</h2>    
+<img id="buttoncollar-image" src="images/button-collar-black.jpg" alt="بافت یقه‌دکمه‌خور مشکی">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>    
+<h3>انتخاب رنگ</h3>    
+<div class="color-options">    
+<button data-color="black" onclick="selectButtonCollarColor('black')">مشکی</button>    
+<button data-color="gray" onclick="selectButtonCollarColor('gray')">طوسی</button>    
+</div>    
+<p id="buttoncollar-color-label">رنگ انتخابی: مشکی</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectButtonCollarSize('M')">M</button><button onclick="selectButtonCollarSize('L')">L</button><button onclick="selectButtonCollarSize('XL')">XL</button><button onclick="selectButtonCollarSize('XXL')">XXL</button>    
+</div>    
+<p id="buttoncollar-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="buttoncollar-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addButtonCollarToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره بافت یقه سه‌سانت -->  <section id="threecm-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('threecm-order')">بازگشت</button>    
+<h2>بافت یقه سه‌سانت</h2>    
+<img id="threecm-image" src="images/three-cm-navy.jpg" alt="بافت یقه سه‌سانت سرمه‌ای">    
+<p class="order-price">۳,۸۰۰,۰۰۰ تومان</p>    
+<h3>انتخاب رنگ</h3>    
+<div class="color-options">    
+<button data-color="navy" onclick="selectThreeCmColor('navy')">سرمه‌ای</button>    
+<button data-color="black" onclick="selectThreeCmColor('black')">مشکی</button>    
+<button data-color="white" onclick="selectThreeCmColor('white')">سفید</button>    
+<button data-color="cream" onclick="selectThreeCmColor('cream')">کرم</button>    
+</div>    
+<p id="threecm-color-label">رنگ انتخابی: سرمه‌ای</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectThreeCmSize('M')">M</button>    
+<button onclick="selectThreeCmSize('L')">L</button>    
+<button onclick="selectThreeCmSize('XL')">XL</button>    
+<button onclick="selectThreeCmSize('XXL')">XXL</button>    
+</div>    
+<p id="threecm-size-label">سایز انتخابی: انتخاب نشده</p>    
+<h3>تعداد</h3>    
+<input id="threecm-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addThreeCmToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره محصول جدید: بافت یقه اسکی -->  <section id="turtleneck-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('turtleneck-order')">بازگشت</button>    
+<h2>بافت یقه اسکی</h2>    
+<img id="turtleneck-image" src="images/turtleneck-navy.jpg" alt="بافت یقه اسکی سرمه‌ای">    
+<p class="order-price">۳,۸۰۰,۰۰۰ تومان</p>    
+<h3>انتخاب رنگ</h3>    
+<div class="color-options">    
+<button data-color="white" onclick="selectTurtleneckColor('white')">سفید</button>    
+<button data-color="navy" onclick="selectTurtleneckColor('navy')">سرمه‌ای</button>    
+<button data-color="gray" onclick="selectTurtleneckColor('gray')">طوسی</button>    
+<button data-color="black" onclick="selectTurtleneckColor('black')">مشکی</button>    
+</div>    
+<p id="turtleneck-color-label">رنگ انتخابی: سرمه‌ای</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectTurtleneckSize('M')">M</button>    
+<button onclick="selectTurtleneckSize('L')">L</button>    
+<button onclick="selectTurtleneckSize('XL')">XL</button>    
+<button onclick="selectTurtleneckSize('XXL')">XXL</button>    
+</div>    
+<p id="turtleneck-size-label">سایز انتخابی: انتخاب نشده</p>    
+<h3>تعداد</h3>    
+<input id="turtleneck-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addTurtleneckToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره هودی آبی -->  <section id="hoodie-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('hoodie-order')">بازگشت</button>    
+<h2>هودی آبی با کلاه طوسی</h2><img src="images/blue-grey-hoodie.jpg" alt="هودی آبی با کلاه طوسی">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p><h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectHoodieSize('M')">M</button><button onclick="selectHoodieSize('L')">L</button><button onclick="selectHoodieSize('XL')">XL</button><button onclick="selectHoodieSize('XXL')">XXL</button>    
+</div>    
+<p id="hoodie-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="hoodie-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addHoodieToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره CATCH -->  <section id="catch-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('catch-order')">بازگشت</button>    
+<h2>هودی CATCH مردانه</h2>    
+<img id="catch-image" src="images/catch-hoodie-gray.jpg" alt="هودی CATCH">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>    
+<h3>انتخاب رنگ</h3>    
+<div class="color-options">    
+<button data-color="gray" onclick="selectCatchColor('gray')">طوسی</button>    
+<button data-color="navy" onclick="selectCatchColor('navy')">سرمه‌ای</button>    
+</div>    
+<p id="catch-color-label">رنگ انتخابی: طوسی</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectCatchSize('M')">M</button><button onclick="selectCatchSize('L')">L</button><button onclick="selectCatchSize('XL')">XL</button><button onclick="selectCatchSize('XXL')">XXL</button>    
+</div>    
+<p id="catch-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="catch-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addCatchToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره FLY HIGH -->  <section id="flyhigh-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('flyhigh-order')">بازگشت</button>    
+<h2>هودی FLY HIGH مردانه</h2>    
+<img id="flyhigh-image" src="images/fly-high-front.jpg" alt="هودی FLY HIGH طوسی">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>    
+<h3>نمای محصول</h3>    
+<div class="color-options">    
+<button class="active" onclick="selectFlyHighView('front')">نمای جلو</button>    
+<button onclick="selectFlyHighView('back')">نمای پشت</button>    
+</div>    
+<p id="flyhigh-view-label">نمای انتخابی: جلو</p><p>رنگ: طوسی</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectFlyHighSize('M')">M</button><button onclick="selectFlyHighSize('L')">L</button><button onclick="selectFlyHighSize('XL')">XL</button><button onclick="selectFlyHighSize('XXL')">XXL</button>    
+</div>    
+<p id="flyhigh-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="flyhigh-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addFlyHighToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره سویشرت شوالیه -->  <section id="knight-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('knight-order')">بازگشت</button>    
+<h2>سویشرت شوالیه</h2>    
+<img id="knight-image" src="images/knight-sweatshirt-white.jpg" alt="سویشرت شوالیه سفید">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>    
+<h3>انتخاب رنگ</h3>    
+<div class="color-options">    
+<button data-color="white" onclick="selectKnightColor('white')">سفید</button><button data-color="black" onclick="selectKnightColor('black')">مشکی</button>    
+</div>    
+<p id="knight-color-label">رنگ انتخابی: سفید</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectKnightSize('M')">M</button><button onclick="selectKnightSize('L')">L</button><button onclick="selectKnightSize('XL')">XL</button><button onclick="selectKnightSize('XXL')">XXL</button>    
+</div>    
+<p id="knight-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="knight-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addKnightToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره دورس IMPOSSIBLE -->  <section id="impossible-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('impossible-order')">بازگشت</button>    
+<h2>دورس IMPOSSIBLE</h2>    
+<img id="impossible-image" src="images/impossible-black.jpg" alt="دورس IMPOSSIBLE مشکی">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>    
+<h3>انتخاب رنگ</h3>    
+<div class="color-options">    
+<button data-color="black" onclick="selectImpossibleColor('black')">مشکی</button><button data-color="gray" onclick="selectImpossibleColor('gray')">طوسی</button><button data-color="chocolate" onclick="selectImpossibleColor('chocolate')">شکلاتی</button>    
+</div>    
+<p id="impossible-color-label">رنگ انتخابی: مشکی</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectImpossibleSize('M')">M</button><button onclick="selectImpossibleSize('L')">L</button><button onclick="selectImpossibleSize('XL')">XL</button><button onclick="selectImpossibleSize('XXL')">XXL</button>    
+</div>    
+<p id="impossible-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="impossible-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addImpossibleToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره WHITE ART -->  <section id="whiteart-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('whiteart-order')">بازگشت</button>    
+<h2>دورس WHITE ART</h2>    
+<img src="images/white-art.jpg" alt="دورس WHITE ART سفید">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p><h3>رنگ</h3><p>سفید</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectWhiteArtSize('M')">M</button><button onclick="selectWhiteArtSize('L')">L</button><button onclick="selectWhiteArtSize('XL')">XL</button><button onclick="selectWhiteArtSize('XXL')">XXL</button>    
+</div>    
+<p id="whiteart-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="whiteart-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addWhiteArtToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره AFTER DARK -->  <section id="afterdark-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('afterdark-order')">بازگشت</button>    
+<h2>دورس AFTER DARK</h2>    
+<img id="afterdark-image" class="product-view-image" src="images/after-dark.jpg" alt="دورس AFTER DARK مشکی">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>    
+<h3>نمای محصول</h3>    
+<div class="view-buttons">    
+<button id="afterdark-front-button" class="active" onclick="selectAfterDarkView('front')">نمای جلو</button><button id="afterdark-back-button" onclick="selectAfterDarkView('back')">نمای پشت</button>    
+</div>    
+<p id="afterdark-view-label">نمای انتخابی: جلو</p><p>رنگ: مشکی</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectAfterDarkSize('M')">M</button><button onclick="selectAfterDarkSize('L')">L</button><button onclick="selectAfterDarkSize('XL')">XL</button><button onclick="selectAfterDarkSize('XXL')">XXL</button>    
+</div>    
+<p id="afterdark-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="afterdark-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addAfterDarkToCart()">افزودن به سبد خرید</button>    
+</div></section>  <!-- پنجره LONG SLEEVE -->  <section id="longsleeve-order"><div class="order-inner">    
+<button class="back-button" onclick="closeOrder('longsleeve-order')">بازگشت</button>    
+<h2>LONG SLEEVE</h2>    
+<img id="longsleeve-image" class="product-view-image" src="images/long-sleeve-black.jpg" alt="لانگ استیو">    
+<p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>    
+<h3>انتخاب رنگ</h3>    
+<div class="color-options">    
+<button data-color="black" onclick="selectLongSleeveColor('black')">مشکی</button><button data-color="white" onclick="selectLongSleeveColor('white')">سفید</button><button data-color="sadri" onclick="selectLongSleeveColor('sadri')">صدری</button>    
+</div>    
+<p id="longsleeve-color-label">رنگ انتخابی: مشکی</p>    
+<h3>انتخاب سایز</h3>    
+<div class="size-options">    
+<button onclick="selectLongSleeveSize('M')">M</button><button onclick="selectLongSleeveSize('L')">L</button><button onclick="selectLongSleeveSize('XL')">XL</button><button onclick="selectLongSleeveSize('XXL')">XXL</button>    
+</div>    
+<p id="longsleeve-size-label">سایز انتخابی: انتخاب نشده</p><h3>تعداد</h3>    
+<input id="longsleeve-quantity" type="number" min="1" max="20" value="1">    
+<button class="order-submit" onclick="addLongSleeveToCart()">افزودن به سبد خرید</button>    
+</div></section>  <button class="cart-floating" onclick="openCart()">سبد خرید <span id="cart-count">۰</span></button>  <section id="men-cart" onclick="cartBackdrop(event)">    
+<div class="cart-panel">    
+<div class="cart-header"><h2>سبد خرید ROSEPINA</h2><button class="cart-close" onclick="closeCart()">بستن ×</button></div>    
+<div id="cart-items"></div>    
+<div class="cart-total"><span>مبلغ کل</span><span id="cart-total">۰ تومان</span></div>    
+<button class="checkout" onclick="checkoutCart()">ثبت سفارش در واتساپ</button>    
+<button class="clear-cart" onclick="clearCart()">خالی کردن سبد خرید</button>    
+</div></section>  <div id="rose-toast" class="rose-toast" role="status">محصول با موفقیت به سبد خرید اضافه شد.</div>  <script src="cart.js"></script>  <script>    
+const WHATSAPP_NUMBER="989120193510";    
+const prices={sneaker:3000000,shirt:2000000,sweater:3000000,halfzip:6800000,knitpolo:6800000,polo:6800000,buttoncollar:6800000,threecm:3800000,turtleneck:3800000,hoodie:6800000,catch:6800000,flyhigh:6800000,knight:6800000,impossible:6800000,whiteart:6800000,afterdark:6800000,longsleeve:6800000};    const sneakers={
+"jordan-black":{name:"جردن وان مشکی، کرم و قرمز",image:"images/jordan-1-black-cream-red.png"},
+"lv-black":{name:"لویی ویتون مشکی و کرم",image:"images/louis-vuitton-black-cream.png"},
+"lv-cream":{name:"لویی ویتون کرم",image:"images/louis-vuitton-cream.png"},
+"jordan-one-black":{name:"جوردن وان",image:"images/black-sneaker.png"},
+"cream-classic":{name:"کتونی اسپرت کرم کلاسیک",image:"images/cream-sneaker.png"},
+"brown-rose":{name:"کتونی اسپرت قهوه‌ای ROSE",image:"images/brown-sneaker.png"},
+"jordan-blue-white":{name:"جردن وان آبی و سفید",image:"images/jordan-blue-white.png"}
+};
+
+const shirtColors={
 brown:{name:"قهوه‌ای",image:"images/shirt-cotton-brown.png"},
 olive:{name:"زیتونی",image:"images/shirt-cotton-olive.png"},
 lightblue:{name:"آبی روشن",image:"images/shirt-cotton-lightblue.png"},
@@ -1160,45 +1166,47 @@ return;
 }
 area.innerHTML=cart.map((x,i)=>`
 
-<div class="cart-item">      
-<div style="display:flex;gap:12px;align-items:flex-start">      
-${x.image?`<img src="${safe(x.image)}" alt="" style="width:75px;height:75px;object-fit:cover;border-radius:6px">`:""}      
-<div><h3>${safe(x.name||x.product||"محصول")}</h3>      
-<p>رنگ: ${safe(x.colorName||"—")} | سایز: ${safe(x.size||"—")}</p>      
-<p>${money(x.price)} × ${x.quantity}</p>      
-<div class="cart-item-actions">      
-<button onclick="changeQty(${i},1)">+</button><span>${x.quantity}</span>      
-<button onclick="changeQty(${i},-1)">−</button><button onclick="removeItem(${i})">حذف</button>      
-</div></div></div>      
-<div class="cart-item-price">${money(Number(x.price)*Number(x.quantity))}</div>      
-</div>`).join("");      
-document.getElementById("cart-total").textContent=money(cart.reduce((s,x)=>s+(Number(x.price)||0)*(Number(x.quantity)||0),0));      
-}      
-function changeQty(i,n){      
-loadSharedCart();if(!cart[i])return;      
-cart[i].quantity=(Number(cart[i].quantity)||0)+n;      
-if(cart[i].quantity<1)cart.splice(i,1);      
-if(cart[i]&&cart[i].quantity>20)cart[i].quantity=20;      
-saveCart();      
-}      
-function removeItem(i){loadSharedCart();cart.splice(i,1);saveCart()}      
-function clearCart(){      
-loadSharedCart();if(!cart.length)return;      
-if(confirm("سبد خرید خالی شود؟")){cart=[];saveCart()}      
-}      
-function openCart(){renderCart();document.getElementById("men-cart").classList.add("open");document.body.style.overflow="hidden"}      
-function closeCart(){document.getElementById("men-cart").classList.remove("open");document.body.style.overflow=""}      
-function cartBackdrop(e){if(e.target.id==="men-cart")closeCart()}    function checkoutCart(){  
-loadSharedCart();if(!cart.length)return alert("سبد خرید خالی است.");  
-const lines=cart.map((x,i)=>(i+1)+". "+(x.name||x.product||"محصول")+  
-"\nرنگ: "+(x.colorName||"—")+"\nسایز: "+(x.size||"—")+  
-"\nتعداد: "+x.quantity+"\nقیمت: "+money(x.pricex.quantity));  
-const total=cart.reduce((s,x)=>s+x.pricex.quantity,0);  
-const message="سلام، برای ثبت سفارش از ROSEPINA پیام می‌دهم.\n\n"+  
-lines.join("\n\n")+"\n\nمبلغ کل: "+money(total)+  
-"\nلطفاً موجودی و نحوه ارسال را تأیید کنید.";  
-window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");  
-}  window.addEventListener("rosepina-cart-updated",renderCart);
+<div class="cart-item">    
+<div style="display:flex;gap:12px;align-items:flex-start">    
+${x.image?`<img src="${safe(x.image)}" alt="" style="width:75px;height:75px;object-fit:cover;border-radius:6px">`:""}    
+<div><h3>${safe(x.name||x.product||"محصول")}</h3>    
+<p>رنگ: ${safe(x.colorName||"—")} | سایز: ${safe(x.size||"—")}</p>    
+<p>${money(x.price)} × ${x.quantity}</p>    
+<div class="cart-item-actions">    
+<button onclick="changeQty(${i},1)">+</button><span>${x.quantity}</span>    
+<button onclick="changeQty(${i},-1)">−</button><button onclick="removeItem(${i})">حذف</button>    
+</div></div></div>    
+<div class="cart-item-price">${money(Number(x.price)*Number(x.quantity))}</div>    
+</div>`).join("");    
+document.getElementById("cart-total").textContent=money(cart.reduce((s,x)=>s+(Number(x.price)||0)*(Number(x.quantity)||0),0));    
+}    
+function changeQty(i,n){    
+loadSharedCart();if(!cart[i])return;    
+cart[i].quantity=(Number(cart[i].quantity)||0)+n;    
+if(cart[i].quantity<1)cart.splice(i,1);    
+if(cart[i]&&cart[i].quantity>20)cart[i].quantity=20;    
+saveCart();    
+}    
+function removeItem(i){loadSharedCart();cart.splice(i,1);saveCart()}    
+function clearCart(){    
+loadSharedCart();if(!cart.length)return;    
+if(confirm("سبد خرید خالی شود؟")){cart=[];saveCart()}    
+}    
+function openCart(){renderCart();document.getElementById("men-cart").classList.add("open");document.body.style.overflow="hidden"}    
+function closeCart(){document.getElementById("men-cart").classList.remove("open");document.body.style.overflow=""}    
+function cartBackdrop(e){if(e.target.id==="men-cart")closeCart()}    function checkoutCart(){
+loadSharedCart();if(!cart.length)return alert("سبد خرید خالی است.");
+const lines=cart.map((x,i)=>(i+1)+". "+(x.name||x.product||"محصول")+
+"\nرنگ: "+(x.colorName||"—")+"\nسایز: "+(x.size||"—")+
+"\nتعداد: "+x.quantity+"\nقیمت: "+money(x.pricex.quantity));
+const total=cart.reduce((s,x)=>s+x.pricex.quantity,0);
+const message="سلام، برای ثبت سفارش از ROSEPINA پیام می‌دهم.\n\n"+
+lines.join("\n\n")+"\n\nمبلغ کل: "+money(total)+
+"\nلطفاً موجودی و نحوه ارسال را تأیید کنید.";
+window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
+}
+
+window.addEventListener("rosepina-cart-updated",renderCart);
 window.addEventListener("storage",function(e){if(e.key==="rosepina_shared_cart_v1")renderCart()});
 renderCart();
 </script>  </body>
