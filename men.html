@@ -135,6 +135,7 @@ body>header a:last-child{font-size:12px!important}
 </div>
 
 <div class="sneakers-grid">
+
 <article class="product-card">
 <img src="images/shirt-knit-collar-charcoal.jpg" alt="پیراهن بافت یقه‌دار">
 <div class="product-info">
@@ -152,6 +153,25 @@ openNewOrder('knitCollarShirt');
 ">انتخاب رنگ و سایز</button>
 </div>
 </article>
+
+<article class="product-card">
+<img src="images/shirt-jacket-brown.jpg" alt="کت پیراهنی مردانه">
+<div class="product-info">
+<h3>کت پیراهنی مردانه</h3>
+<p>۶,۸۰۰,۰۰۰ تومان</p>
+<button class="action-button" onclick="
+newProducts.shirtJacket={
+name:'کت پیراهنی مردانه',
+colors:{
+brown:{name:'قهوه‌ای',image:'images/shirt-jacket-brown.jpg'},
+white:{name:'سفید',image:'images/shirt-jacket-white.jpg'}
+}
+};
+openNewOrder('shirtJacket');
+">انتخاب رنگ و سایز</button>
+</div>
+</article>
+
 </div>
 </section>
 
