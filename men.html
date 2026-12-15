@@ -2,800 +2,141 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>فروشگاه مردانه | ROSEPINA</title>
 <link rel="stylesheet" href="style.css?v=10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-body>.hero{
-  margin:0!important;
-  padding:0!important;
-  overflow:hidden!important;
-  background:none!important;
-  background-image:none!important;
-  position:relative;
-}
-
-body>.hero::before,
-body>.hero::after{
-  content:none!important;
-  display:none!important;
-  background:none!important;
-}
-
-body>.hero img{
-  display:block!important;
-  width:100%!important;
-  height:auto!important;
-  margin:0!important;
-  padding:0!important;
-  object-fit:contain!important;
-}
-
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;font-family:"Vazirmatn",sans-serif;color:#292929;background:#f5f0e9}
 button,input{font-family:inherit}
 button{cursor:pointer}
-
-body>header{
-  width:100%;
-  min-height:90px;
-  display:flex!important;
-  justify-content:space-between!important;
-  align-items:center!important;
-  gap:15px;
-  padding:8px 5%!important;
-  background:#f5f0e9!important;
-  border-bottom:1px solid #e8e1d8;
-  position:relative;
-}
-
-body>header a{
-  display:inline-flex!important;
-  align-items:center;
-  color:#333!important;
-  text-decoration:none!important;
-  font-size:14px!important;
-}
-
-body>header a:first-child{flex-shrink:0}
-body>header a:first-child img{
-  display:block!important;
-  width:85px!important;
-  height:85px!important;
-  object-fit:contain!important;
-}
+body>.hero{margin:0!important;padding:0!important;overflow:hidden!important;background:none!important;position:relative}
+body>.hero:before,body>.hero:after{content:none!important;display:none!important}
+body>.hero img{display:block!important;width:100%!important;height:auto!important;object-fit:contain!important}
+body>header{width:100%;min-height:90px;display:flex!important;justify-content:space-between!important;align-items:center!important;padding:8px 5%!important;background:#f5f0e9!important;border-bottom:1px solid #e8e1d8}
+body>header a{display:inline-flex!important;align-items:center;color:#333!important;text-decoration:none!important;font-size:14px!important}
+body>header a:first-child img{width:85px!important;height:85px!important;object-fit:contain!important}
 body>header a:last-child{white-space:nowrap}
-
-body>.hero{margin:0;padding:0;overflow:hidden}
-body>.hero img{display:block;width:100%;height:auto}
-
 .intro{display:none!important}
-
-.categories,.category-products{
-  padding:25px 5% 55px;
-  background:#f5f0e9;
-}
-
-.heading{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  margin-bottom:22px;
-}
-
-.heading h2{font-size:23px;font-weight:600}
-
-.category-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:15px;
-}
-
-.category-card{
-  border:1px solid #eee;
-  background:#fff;
-  padding:0;
-  text-align:right;
-  overflow:hidden;
-  width:100%;
-  color:#292929;
-}
-
-.category-card img{
-  width:100%;
-  aspect-ratio:1/1;
-  object-fit:cover;
-  display:block;
-}
-
-.category-card span{
-  display:block;
-  padding:13px;
-  font-size:13px;
-}
-
-.category-products{display:none;min-height:60vh}
+.categories,.category-products{padding:30px 5% 55px;background:#f5f0e9}
+.heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.heading h2{font-size:23px}
+.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.category-card{border:1px solid #eee;background:#fff;padding:0;text-align:right;overflow:hidden;width:100%;color:#292929}
+.category-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.category-card span{display:block;padding:13px;font-size:13px}
+.category-products{display:none;min-height:60vh;background:radial-gradient(ellipse at top,#fffaf3,#f5f0e9 65%);animation:reveal .4s ease}
 .category-products.active{display:block}
-
-.category-top{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:10px;
-  margin-bottom:25px;
-}
-
-.category-top h2{font-size:22px}
-
-.back-button{
-  background:#fff;
-  border:1px solid #ddd;
-  padding:10px 15px;
-  color:#292929;
-}
-
-.sneakers-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:18px;
-}
-
-.sneaker-card,.product-card{
-  border:1px solid #eee;
-  background:#fff;
-  overflow:hidden;
-  min-width:0;
-}
-
-.sneaker-card img,.product-card img{
-  width:100%;
-  aspect-ratio:1/1.1;
-  object-fit:cover;
-  display:block;
-  background:#f5f5f5;
-}
-
-.sneaker-info,.product-info{
-  padding:15px;
-  text-align:center;
-}
-
-.sneaker-info h3,.product-info h3{
-  font-size:14px;
-  margin:5px 0 12px;
-}
-
-.sneaker-info p,.product-info p{
-  font-size:13px;
-  font-weight:700;
-}
-
-.sneaker-info button,.action-button{
-  background:#292929;
-  color:white;
-  border:0;
-  padding:12px 18px;
-  width:100%;
-  font-size:13px;
-}
-
-.action-button:disabled{
-  background:#aaa;
-  color:#fff;
-  cursor:not-allowed;
-}
-
-.empty-message{
-  text-align:center;
-  padding:55px 15px;
-  background:#fff;
-  color:#777;
-  font-size:13px;
-  border-radius:8px;
-}
-
-/* Luxury product selection modal */
-
-.order-modal{
-  display:none;
-  position:fixed;
-  inset:0;
-  z-index:10001;
-  background:rgba(25,22,18,.78);
-  backdrop-filter:blur(9px);
-  -webkit-backdrop-filter:blur(9px);
-  overflow-y:auto;
-  padding:25px 15px;
-  animation:modalFade .3s ease;
-}
-
-@keyframes modalFade{
-  from{opacity:0}
-  to{opacity:1}
-}
-
-.order-inner{
-  max-width:540px;
-  margin:20px auto;
-  padding:25px;
-  background:linear-gradient(145deg,#fffdf9,#f7f0e6);
-  border:1px solid #d9c6a8;
-  border-radius:12px;
-  box-shadow:0 25px 80px rgba(0,0,0,.25);
-  position:relative;
-  animation:modalSlide .4s cubic-bezier(.2,.8,.2,1);
-}
-
-@keyframes modalSlide{
-  from{opacity:0;transform:translateY(25px) scale(.98)}
-  to{opacity:1;transform:translateY(0) scale(1)}
-}
-
-.order-inner>.back-button{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:7px;
-  background:#29251f;
-  color:#fff;
-  border:1px solid #29251f;
-  border-radius:30px;
-  padding:9px 19px;
-  font-size:12px;
-  transition:.25s ease;
-}
-
-.order-inner>.back-button:hover{
-  background:#b09266;
-  border-color:#b09266;
-}
-
-.order-inner h2{
-  font-size:22px;
-  font-weight:800;
-  color:#29251f;
-  text-align:center;
-  margin:22px 0 18px;
-  line-height:1.9;
-}
-
-.order-inner>img{
-  width:100%;
-  height:300px;
-  object-fit:contain;
-  display:block;
-  background:#f0eae0;
-  border:1px solid #e5d9c8;
-  border-radius:8px;
-  padding:12px;
-  transition:opacity .25s ease;
-}
-
-.order-price{
-  text-align:center;
-  color:#9b784b;
-  font-size:19px;
-  font-weight:800;
-  margin:20px 0 25px;
-  padding:13px;
-  background:#f3ebdf;
-  border:1px solid #e4d4bc;
-  border-radius:8px;
-}
-
-.order-inner h3{
-  font-size:14px;
-  font-weight:800;
-  color:#302b24;
-  margin:24px 0 13px;
-  padding-right:12px;
-  border-right:3px solid #b09266;
-}
-
-/* Color selection buttons */
-
-.color-options{
-  display:flex;
-  flex-wrap:wrap;
-  align-items:center;
-  gap:13px;
-  padding:5px 2px 10px;
-}
-
-.color-options button{
-  position:relative;
-  min-width:unset;
-  min-height:48px;
-  padding:9px 16px;
-  border:1px solid #ded2c1;
-  border-radius:30px;
-  background:#fffdf9;
-  color:#5d5141;
-  font-size:12px;
-  font-weight:700;
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:9px;
-  transition:all .28s ease;
-  box-shadow:0 3px 9px rgba(70,50,25,.04);
-}
-
-.color-options button::before{
-  content:"";
-  display:block;
-  width:17px;
-  height:17px;
-  border-radius:50%;
-  border:1px solid rgba(0,0,0,.16);
-  background:var(--swatch,#c9c1b4);
-  flex-shrink:0;
-}
-
-.color-options button[data-color="black"]{--swatch:#171717}
-.color-options button[data-color="white"]{--swatch:#fff}
-.color-options button[data-color="cream"]{--swatch:#e9ddc7}
-.color-options button[data-color="gray"]{--swatch:#929292}
-.color-options button[data-color="charcoal"]{--swatch:#454545}
-.color-options button[data-color="navy"]{--swatch:#172b4d}
-.color-options button[data-color="blue"]{--swatch:#517da9}
-.color-options button[data-color="brown"]{--swatch:#805439}
-.color-options button[data-color="khaki"]{--swatch:#b3a17a}
-.color-options button[data-color="burgundy"]{--swatch:#782c3b}
-.color-options button[data-color="pistachio"]{--swatch:#a7ad82}
-
-.color-options button.active{
-  color:#fff;
-  background:#29251f;
-  border:1px solid #b09266;
-  box-shadow:0 0 0 3px rgba(176,146,102,.17),0 7px 17px rgba(41,37,31,.15);
-  transform:translateY(-2px);
-}
-
-.color-options button.active::before{
-  border:2px solid #d5b987;
-  box-shadow:0 0 0 2px rgba(255,255,255,.35);
-}
-
-.color-options button:hover{
-  border-color:#b09266;
-  transform:translateY(-2px);
-}
-
-/* Size selection buttons */
-
-.size-options{
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:10px;
-}
-
-.size-options button{
-  min-width:0;
-  padding:13px 8px;
-  border:1px solid #ded2c1;
-  border-radius:7px;
-  background:#fffdf9;
-  color:#514637;
-  font-size:14px;
-  font-weight:800;
-  transition:all .25s ease;
-  box-shadow:0 3px 9px rgba(70,50,25,.04);
-}
-
-.size-options button:hover{
-  border-color:#b09266;
-  color:#9b784b;
-  transform:translateY(-2px);
-}
-
-.size-options button.active{
-  background:#29251f;
-  color:#fff;
-  border-color:#b09266;
-  box-shadow:0 0 0 3px rgba(176,146,102,.16);
-}
-
-#new-color-label,#old-color-label,
-#new-size-label,#old-size-label{
-  font-size:12px;
-  color:#806c50;
-  font-weight:700;
-  margin:12px 0 18px;
-  padding:10px 13px;
-  background:#f2ebdf;
-  border-radius:6px;
-  border:1px solid #e7dac7;
-}
-
-.order-inner input{
-  width:100%;
-  max-width:180px;
-  padding:12px;
-  border:1px solid #d9c9b2;
-  border-radius:7px;
-  background:#fffdf9;
-  color:#29251f;
-  font-size:15px;
-  outline:none;
-  transition:.25s ease;
-}
-
-.order-inner input:focus{
-  border-color:#b09266;
-  box-shadow:0 0 0 3px rgba(176,146,102,.13);
-}
-
-.order-submit{
-  width:100%;
-  padding:16px;
-  margin-top:25px;
-  background:linear-gradient(110deg,#29251f,#514334);
-  color:#fff;
-  border:1px solid #b09266;
-  border-radius:7px;
-  font-size:14px;
-  font-weight:800;
-  letter-spacing:.2px;
-  box-shadow:0 8px 20px rgba(41,37,31,.16);
-  transition:all .3s ease;
-}
-
-.order-submit:hover{
-  background:linear-gradient(110deg,#a38459,#c1a477);
-  box-shadow:0 10px 25px rgba(176,146,102,.25);
-  transform:translateY(-2px);
-}
-
-.order-submit:active{transform:scale(.99)}
-
-.cart-floating{
-  position:fixed;
-  left:15px;
-  bottom:15px;
-  z-index:9000;
-  background:#292929;
-  color:#fff;
-  border:0;
-  border-radius:30px;
-  padding:13px 20px;
-  box-shadow:0 4px 15px #0002;
-}
-
-.cart-floating span{
-  background:#fff;
-  color:#292929;
-  border-radius:50%;
-  padding:3px 7px;
-  margin-right:5px;
-}
-
-#men-cart{
-  display:none;
-  position:fixed;
-  inset:0;
-  z-index:11000;
-  background:#0008;
-  padding:15px;
-  overflow-y:auto;
-}
-
-#men-cart.open{
-  display:flex;
-  align-items:flex-end;
-  justify-content:center;
-}
-
-.cart-panel{
-  width:100%;
-  max-width:550px;
-  max-height:88vh;
-  overflow:auto;
-  background:#fff;
-  padding:20px;
-  border-radius:12px;
-}
-
-.cart-header,.cart-total{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-}
-
-.cart-header{
-  border-bottom:1px solid #eee;
-  padding-bottom:12px;
-}
-
+@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.category-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid #ded2c1}
+.category-top h2{font-size:24px;color:#29251f;margin:0;padding-right:15px;border-right:4px solid #b09266}
+.category-top h2:after{content:"ROSEPINA COLLECTION";display:block;font:600 9px Arial;letter-spacing:3px;color:#a58a64;margin-top:7px;direction:ltr}
+.back-button{border:1px solid #cbb99e;background:#fffaf3;color:#715d43;border-radius:30px;padding:10px 20px;transition:.25s}
+.back-button:hover{background:#29251f;color:#fff}
+.sneakers-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.product-card,.sneaker-card{position:relative;border:1px solid #e8dfd2;border-radius:6px;background:#fffdf9;overflow:hidden;min-width:0;box-shadow:0 5px 18px #43311a0b;transition:.3s}
+.product-card:hover,.sneaker-card:hover{transform:translateY(-6px);border-color:#cbb28c;box-shadow:0 15px 32px #43311a1c}
+.product-card img,.sneaker-card img{width:100%;aspect-ratio:1/1.12;object-fit:cover;display:block;background:#eee9e1;transition:.5s}
+.product-card:hover img,.sneaker-card:hover img{transform:scale(1.04)}
+.product-info,.sneaker-info{padding:17px 14px 19px;text-align:center;background:linear-gradient(180deg,#fffdf9,#f9f5ee)}
+.product-info h3,.sneaker-info h3{font-size:14px;font-weight:700;color:#302b24;line-height:1.9;margin:0 0 9px}
+.product-info p,.sneaker-info p{display:inline-block;color:#9a7849;background:#f4ecdf;border:1px solid #eadbc5;border-radius:30px;padding:6px 13px;font-size:12px;font-weight:800;margin:0 0 14px}
+.action-button,.sneaker-info button{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:48px;border:1px solid #a88a60;border-radius:5px;background:linear-gradient(110deg,#29251f,#514334);color:#fff;padding:12px 10px;font-size:12px;font-weight:800;transition:all .3s ease;position:relative;overflow:hidden}
+.action-button:before,.sneaker-info button:before{content:"";position:absolute;top:0;right:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,#ffffff24,transparent);transform:skewX(-20deg);transition:.5s}
+.action-button:hover:before,.sneaker-info button:hover:before{right:130%}
+.action-button:hover,.sneaker-info button:hover{background:linear-gradient(110deg,#a38459,#c1a477);border-color:#b09266;transform:translateY(-2px);box-shadow:0 7px 18px #b0926638}
+.action-button:after,.sneaker-info button:after{content:"←";font-size:16px}
+.action-button:disabled{background:#aaa;border-color:#aaa;cursor:not-allowed;transform:none;box-shadow:none}
+.action-button:disabled:after{content:""}
+.empty-message{text-align:center;padding:55px 15px;background:#fffdf9;color:#9a876e;border:1px solid #e7dccb;border-radius:6px}
+.order-modal{display:none;position:fixed;inset:0;z-index:10001;background:#191612c9;backdrop-filter:blur(9px);overflow-y:auto;padding:20px 14px;animation:fade .25s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.order-inner{max-width:540px;margin:15px auto;padding:25px;background:linear-gradient(145deg,#fffdf9,#f7f0e6);border:1px solid #d9c6a8;border-radius:13px;box-shadow:0 25px 80px #0005;animation:slide .35s ease}
+@keyframes slide{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.order-inner>.back-button{background:#29251f;color:white;border-color:#29251f}
+.order-inner h2{text-align:center;font-size:22px;font-weight:800;color:#29251f;margin:20px 0}
+.order-inner>img{width:100%;height:290px;object-fit:contain;display:block;background:#f0eae0;border:1px solid #e5d9c8;border-radius:8px;padding:10px}
+.order-price{text-align:center;color:#9b784b;font-size:19px;font-weight:800;margin:18px 0;padding:13px;background:#f3ebdf;border:1px solid #e4d4bc;border-radius:8px}
+.order-inner h3{font-size:14px;color:#302b24;margin:23px 0 12px;padding-right:12px;border-right:3px solid #b09266}
+.color-options{display:flex;flex-wrap:wrap;gap:11px;padding:5px 2px 10px}
+.color-options button{min-height:46px;padding:9px 16px;border:1px solid #ded2c1;border-radius:30px;background:#fffdf9;color:#5d5141;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:9px;transition:.25s}
+.color-options button:before{content:"";width:17px;height:17px;border-radius:50%;border:1px solid #0003;background:var(--swatch,#c9c1b4)}
+.color-options button[data-color=black]{--swatch:#171717}
+.color-options button[data-color=white]{--swatch:#fff}
+.color-options button[data-color=cream]{--swatch:#e9ddc7}
+.color-options button[data-color=gray]{--swatch:#929292}
+.color-options button[data-color=charcoal]{--swatch:#454545}
+.color-options button[data-color=navy]{--swatch:#172b4d}
+.color-options button[data-color=blue]{--swatch:#517da9}
+.color-options button[data-color=brown]{--swatch:#805439}
+.color-options button[data-color=khaki]{--swatch:#b3a17a}
+.color-options button[data-color=burgundy]{--swatch:#782c3b}
+.color-options button[data-color=pistachio]{--swatch:#a7ad82}
+.color-options button.active{background:#29251f;color:#fff;border-color:#b09266;box-shadow:0 0 0 3px #b092662b;transform:translateY(-2px)}
+.size-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.size-options button{padding:13px 8px;border:1px solid #ded2c1;border-radius:7px;background:#fffdf9;color:#514637;font-size:14px;font-weight:800;transition:.2s}
+.size-options button:hover{border-color:#b09266;color:#9b784b}
+.size-options button.active{background:#29251f;color:#fff;border-color:#b09266;box-shadow:0 0 0 3px #b092662b}
+#new-color-label,#old-color-label,#new-size-label,#old-size-label{font-size:12px;color:#806c50;font-weight:700;margin:12px 0;padding:10px 13px;background:#f2ebdf;border-radius:6px;border:1px solid #e7dac7}
+.order-inner input{width:100%;max-width:180px;padding:12px;border:1px solid #d9c9b2;border-radius:7px;background:#fffdf9;font-size:15px;outline:none}
+.order-inner input:focus{border-color:#b09266;box-shadow:0 0 0 3px #b0926622}
+.order-submit{width:100%;padding:16px;margin-top:23px;background:linear-gradient(110deg,#29251f,#514334);color:#fff;border:1px solid #b09266;border-radius:7px;font-size:14px;font-weight:800;box-shadow:0 8px 20px #29251f29;transition:.3s}
+.order-submit:hover{background:linear-gradient(110deg,#a38459,#c1a477);transform:translateY(-2px);box-shadow:0 10px 25px #b0926640}
+.cart-floating{position:fixed;left:15px;bottom:15px;z-index:9000;background:linear-gradient(110deg,#29251f,#514334);color:#fff;border:1px solid #b09266;border-radius:30px;padding:13px 20px;box-shadow:0 4px 18px #0003;font-weight:700}
+.cart-floating span{background:#fff;color:#292929;border-radius:50%;padding:3px 7px;margin-right:5px}
+#men-cart{display:none;position:fixed;inset:0;z-index:11000;background:#0008;padding:15px;overflow-y:auto}
+#men-cart.open{display:flex;align-items:flex-end;justify-content:center}
+.cart-panel{width:100%;max-width:550px;max-height:88vh;overflow:auto;background:#fff;padding:20px;border-radius:12px}
+.cart-header,.cart-total{display:flex;justify-content:space-between;align-items:center}
+.cart-header{border-bottom:1px solid #eee;padding-bottom:12px}
 .cart-header h2{font-size:19px}
-
-.cart-close{
-  border:1px solid #ddd;
-  background:#fff;
-  padding:8px;
-}
-
+.cart-close{border:1px solid #ddd;background:#fff;padding:8px}
 .cart-empty{text-align:center;padding:35px;color:#888}
-
-.cart-item{
-  display:flex;
-  justify-content:space-between;
-  gap:10px;
-  border-bottom:1px solid #eee;
-  padding:15px 0;
-}
-
+.cart-item{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #eee;padding:15px 0}
 .cart-item h3{font-size:14px;margin:0 0 8px}
 .cart-item p{font-size:12px;color:#777;margin:4px 0}
 .cart-item-price{font-size:12px;font-weight:700;white-space:nowrap}
-
-.cart-item-actions{
-  display:flex;
-  align-items:center;
-  gap:8px;
-  margin-top:8px;
-}
-
-.cart-item-actions button{
-  border:1px solid #ddd;
-  background:#fff;
-  padding:5px 10px;
-}
-
+.cart-item-actions{display:flex;align-items:center;gap:8px;margin-top:8px}
+.cart-item-actions button{border:1px solid #ddd;background:#fff;padding:5px 10px}
 .cart-total{padding:18px 0;font-weight:700}
-
-.checkout,.clear-cart{
-  width:100%;
-  padding:14px;
-  margin-top:8px;
-  border:0;
-  font-family:inherit;
-}
-
+.checkout,.clear-cart{width:100%;padding:14px;margin-top:8px;border:0;font-family:inherit}
 .checkout{background:#292929;color:#fff}
 .clear-cart{background:#fff;border:1px solid #ddd;color:#777}
-
-.rose-toast{
-  position:fixed;
-  bottom:85px;
-  left:50%;
-  transform:translate(-50%,20px);
-  background:#292929;
-  color:#fff;
-  padding:14px 22px;
-  border-radius:12px;
-  font-size:14px;
-  z-index:20000;
-  opacity:0;
-  visibility:hidden;
-  transition:all .3s ease;
-}
-
-.rose-toast.show{
-  opacity:1;
-  visibility:visible;
-  transform:translate(-50%,0);
-}
-
-/* ROSEPINA - Luxury Product Sections */
-
-.category-products{
-  background:radial-gradient(ellipse at top,#fffaf3 0%,#f5f0e9 65%);
-  padding:45px 5% 70px;
-  position:relative;
-  animation:sectionReveal .55s ease both;
-}
-
-.category-products.active{display:block}
-
-@keyframes sectionReveal{
-  from{opacity:0;transform:translateY(18px)}
-  to{opacity:1;transform:translateY(0)}
-}
-
-.category-top{
-  position:relative;
-  padding:0 0 22px;
-  margin-bottom:30px;
-  border-bottom:1px solid #ded2c1;
-}
-
-.category-top h2{
-  font-size:25px;
-  font-weight:800;
-  color:#29251f;
-  margin:0;
-  position:relative;
-  padding-right:17px;
-}
-
-.category-top h2::before{
-  content:"";
-  position:absolute;
-  right:0;
-  top:5px;
-  width:4px;
-  height:29px;
-  border-radius:5px;
-  background:linear-gradient(180deg,#c7a46b,#8d7046);
-}
-
-.category-top h2::after{
-  content:"ROSEPINA COLLECTION";
-  display:block;
-  direction:ltr;
-  text-align:right;
-  font-family:Arial,sans-serif;
-  font-size:9px;
-  letter-spacing:3px;
-  color:#a58a64;
-  font-weight:600;
-  margin-top:7px;
-}
-
-.back-button{
-  border:1px solid #cbb99e;
-  background:#fffaf3;
-  color:#715d43;
-  border-radius:30px;
-  padding:10px 20px;
-  transition:all .25s ease;
-}
-
-.back-button:hover{
-  background:#29251f;
-  color:#fff;
-  border-color:#29251f;
-  transform:translateX(-3px);
-}
-
-.sneakers-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:24px;
-}
-
-.product-card,.sneaker-card{
-  position:relative;
-  border:1px solid #e8dfd2;
-  border-radius:5px;
-  background:#fffdf9;
-  overflow:hidden;
-  min-width:0;
-  box-shadow:0 5px 18px rgba(67,49,26,.045);
-  transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease;
-}
-
-.product-card:hover,.sneaker-card:hover{
-  transform:translateY(-7px);
-  border-color:#cbb28c;
-  box-shadow:0 16px 35px rgba(67,49,26,.12);
-}
-
-.product-card img,.sneaker-card img{
-  width:100%;
-  aspect-ratio:1/1.12;
-  object-fit:cover;
-  display:block;
-  background:#eee9e1;
-  transition:transform .6s cubic-bezier(.2,.7,.2,1);
-}
-
-.product-card:hover img,.sneaker-card:hover img{transform:scale(1.055)}
-
-.product-info,.sneaker-info{
-  padding:18px 15px 20px;
-  text-align:center;
-  background:linear-gradient(180deg,#fffdf9,#f9f5ee);
-  position:relative;
-}
-
-.product-info h3,.sneaker-info h3{
-  font-size:14px;
-  font-weight:700;
-  color:#302b24;
-  line-height:1.9;
-  margin:0 0 9px;
-}
-
-.product-info p,.sneaker-info p{
-  display:inline-block;
-  color:#9a7849;
-  background:#f4ecdf;
-  border:1px solid #eadbc5;
-  border-radius:30px;
-  padding:6px 13px;
-  font-size:12px;
-  font-weight:800;
-  margin:0 0 14px;
-}
-
-.product-info .action-button,.sneaker-info button{
-  display:block;
-  width:100%;
-  border:1px solid #29251f;
-  border-radius:3px;
-  background:#29251f;
-  color:#fff;
-  padding:13px 10px;
-  font-size:12px;
-  font-weight:600;
-  transition:all .3s ease;
-}
-
-.product-info .action-button:hover,.sneaker-info button:hover{
-  background:#b09266;
-  border-color:#b09266;
-  color:#fff;
-}
-
-.product-info .action-button:disabled{
-  background:#aaa;
-  border-color:#aaa;
-}
-
-.empty-message{
-  border:1px solid #e7dccb;
-  background:#fffdf9;
-  border-radius:5px;
-  padding:65px 15px;
-  color:#9a876e;
-  box-shadow:0 8px 25px rgba(67,49,26,.04);
-}
-
+.rose-toast{position:fixed;bottom:85px;left:50%;transform:translate(-50%,20px);background:#292929;color:#fff;padding:14px 22px;border-radius:12px;font-size:14px;z-index:20000;opacity:0;visibility:hidden;transition:.3s}
+.rose-toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
 @media(max-width:700px){
-  body>header{min-height:80px;padding:5px 4%!important}
-  body>header a:first-child img{width:75px!important;height:75px!important}
-  body>header a:last-child{font-size:12px!important}
-
-  .category-grid{grid-template-columns:repeat(2,1fr);gap:10px}
-  .sneakers-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-
-  .sneaker-info,.product-info{padding:12px 8px 14px}
-  .sneaker-info h3,.product-info h3{font-size:12px}
-  .sneaker-info p,.product-info p{font-size:11px;padding:5px 9px}
-  .product-info .action-button,.sneaker-info button{font-size:11px;padding:11px 5px}
-
-  .category-products,.categories{padding:12px 4% 45px}
-  .category-top{margin-bottom:22px;padding-bottom:17px}
-  .category-top h2{font-size:19px}
-  .category-top h2::before{height:24px}
-  .category-top h2::after{font-size:8px;letter-spacing:2px}
-  .back-button{padding:8px 13px;font-size:12px}
-
-  .order-modal{padding:10px}
-  .order-inner{
-    margin:10px auto;
-    padding:18px 15px;
-    border-radius:10px;
-  }
-  .order-inner h2{font-size:19px;margin:18px 0 14px}
-  .order-inner>img{height:240px}
-  .order-price{font-size:17px}
-  .color-options{gap:9px}
-  .color-options button{min-height:44px;padding:8px 12px;font-size:11px}
-  .color-options button::before{width:15px;height:15px}
-  .size-options{gap:7px}
-  .size-options button{padding:12px 5px;font-size:13px}
-  .order-submit{padding:15px}
+body>header{min-height:80px;padding:5px 4%!important}
+body>header a:first-child img{width:75px!important;height:75px!important}
+body>header a:last-child{font-size:12px!important}
+.category-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+.sneakers-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.product-info,.sneaker-info{padding:12px 8px 14px}
+.product-info h3,.sneaker-info h3{font-size:12px}
+.product-info p,.sneaker-info p{font-size:11px;padding:5px 9px}
+.action-button,.sneaker-info button{font-size:11px;padding:10px 4px;min-height:43px}
+.category-products,.categories{padding:18px 4% 45px}
+.category-top h2{font-size:19px}
+.category-top h2:after{font-size:8px}
+.back-button{padding:8px 13px;font-size:12px}
+.order-modal{padding:10px}
+.order-inner{margin:10px auto;padding:18px 15px}
+.order-inner h2{font-size:19px}
+.order-inner>img{height:230px}
+.color-options{gap:8px}
+.color-options button{min-height:42px;padding:8px 11px;font-size:11px}
+.size-options{gap:7px}
+.size-options button{padding:12px 5px;font-size:13px}
 }
-
-@media(hover:none){
-  .product-card:hover,.sneaker-card:hover{transform:none}
-  .product-card:hover img,.sneaker-card:hover img{transform:none}
-  .color-options button:hover,.size-options button:hover{transform:none}
-}
+@media(hover:none){.product-card:hover,.sneaker-card:hover{transform:none}.product-card:hover img,.sneaker-card:hover img{transform:none}}
 </style>
 </head>
 <body>
-
 <header>
 <a href="index.html"><img src="logo.svg" alt="ROSEPINA"></a>
 <a href="index.html">بازگشت به صفحه اصلی ↗</a>
 </header>
-
 <section class="hero"><img src="images/men-banner.png" alt="کالکشن مردانه"></section>
 
 <section class="categories" id="men-categories">
@@ -809,8 +150,8 @@ body>.hero img{display:block;width:100%;height:auto}
 <button class="category-card" onclick="showCategory('shorts')"><img src="images/shorts-category.png" alt="شلوارک"><span>شلوارک</span></button>
 <button class="category-card" onclick="showCategory('tshirts')"><img src="images/Tshirt.png" alt="تیشرت"><span>رکابی و تیشرت</span></button>
 <button class="category-card" onclick="showCategory('knitwear')"><img src="images/Baft.png" alt="بافت"><span>بافت و پلیور</span></button>
-<button class="category-card" onclick="showCategory('hoodies')"><img src="images/file_00000000ddc8820aaa3baedd32f34d47.png" alt="دورس و هودی"><span>دورس و هودی</span></button>
-<button class="category-card" onclick="showCategory('outerwear')"><img src="images/men-outerwear.png" alt="کاپشن مردانه"><span>کاپشن مردانه</span></button>
+<button class="category-card" onclick="showCategory('hoodies')"><img src="images/file_00000000ddc8820aaa3baedd32f34d47.png" alt="هودی"><span>دورس و هودی</span></button>
+<button class="category-card" onclick="showCategory('outerwear')"><img src="images/men-outerwear.png" alt="کاپشن"><span>کاپشن مردانه</span></button>
 </div>
 </section>
 
@@ -824,46 +165,10 @@ body>.hero img{display:block;width:100%;height:auto}
 </section>
 
 <section class="category-products" id="category-shirts">
-<div class="category-top">
-<h2>پیراهن مردانه</h2>
-<button class="back-button" onclick="backToCategories()">بازگشت</button>
-</div>
+<div class="category-top"><h2>پیراهن مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
 <div class="sneakers-grid">
-<article class="product-card">
-<img src="images/shirt-knit-collar-charcoal.jpg" alt="پیراهن بافت یقه‌دار">
-<div class="product-info">
-<h3>پیراهن بافت یقه‌دار</h3>
-<p>۶,۸۰۰,۰۰۰ تومان</p>
-<button class="action-button" onclick="
-newProducts.knitCollarShirt={
-name:'پیراهن بافت یقه‌دار',
-colors:{
-charcoal:{name:'ذغالی',image:'images/shirt-knit-collar-charcoal.jpg'},
-navy:{name:'سرمه‌ای',image:'images/shirt-knit-collar-navy.jpg'}
-}
-};
-openNewOrder('knitCollarShirt');
-">انتخاب رنگ و سایز</button>
-</div>
-</article>
-
-<article class="product-card">
-<img src="images/shirt-jacket-brown.jpg" alt="کت پیراهنی مردانه">
-<div class="product-info">
-<h3>کت پیراهنی مردانه</h3>
-<p>۶,۸۰۰,۰۰۰ تومان</p>
-<button class="action-button" onclick="
-newProducts.shirtJacket={
-name:'کت پیراهنی مردانه',
-colors:{
-brown:{name:'قهوه‌ای',image:'images/shirt-jacket-brown.jpg'},
-white:{name:'سفید',image:'images/shirt-jacket-white.jpg'}
-}
-};
-openNewOrder('shirtJacket');
-">انتخاب رنگ و سایز</button>
-</div>
-</article>
+<article class="product-card"><img src="images/shirt-knit-collar-charcoal.jpg" alt="پیراهن بافت یقه‌دار"><div class="product-info"><h3>پیراهن بافت یقه‌دار</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('knitCollarShirt')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/shirt-jacket-brown.jpg" alt="کت پیراهنی"><div class="product-info"><h3>کت پیراهنی مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('shirtJacket')">انتخاب رنگ و سایز</button></div></article>
 </div>
 </section>
 
@@ -877,12 +182,12 @@ openNewOrder('shirtJacket');
 <div class="category-top"><h2>بافت و پلیور</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
 <div class="sneakers-grid">
 <article class="product-card"><img src="images/sweater-charcoal.jpg" alt="بافت یقه اسکی"><div class="product-info"><h3>بافت یقه‌اسکی</h3><p>۳,۰۰۰,۰۰۰ تومان</p><button class="action-button" disabled>اتمام موجودی</button></div></article>
-<article class="product-card"><img src="images/half-zip-gray.jpg" alt="نیم‌زیپ طوسی"><div class="product-info"><h3>نیم‌زیپ طوسی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="alert('برای سفارش این محصول با فروشگاه تماس بگیرید.')">انتخاب سایز</button></div></article>
-<article class="product-card"><img src="images/knit-polo-gray.jpg" alt="پلیور یقه‌دار"><div class="product-info"><h3>پلیور یقه‌دار</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="alert('برای سفارش این محصول با فروشگاه تماس بگیرید.')">انتخاب سایز</button></div></article>
-<article class="product-card"><img src="images/polo-cream.jpg" alt="پلیور POLO"><div class="product-info"><h3>پلیور POLO</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="alert('برای سفارش این محصول با فروشگاه تماس بگیرید.')">انتخاب رنگ و سایز</button></div></article>
-<article class="product-card"><img src="images/button-collar-black.jpg" alt="بافت یقه‌دکمه‌خور"><div class="product-info"><h3>بافت یقه‌دکمه‌خور</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="alert('برای سفارش این محصول با فروشگاه تماس بگیرید.')">انتخاب رنگ و سایز</button></div></article>
-<article class="product-card"><img src="images/three-cm-navy.jpg" alt="بافت یقه سه‌سانت"><div class="product-info"><h3>بافت یقه سه‌سانت</h3><p>۳,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="alert('برای سفارش این محصول با فروشگاه تماس بگیرید.')">انتخاب رنگ و سایز</button></div></article>
-<article class="product-card"><img src="images/turtleneck-navy.jpg" alt="بافت یقه اسکی"><div class="product-info"><h3>بافت یقه اسکی</h3><p>۳,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="alert('برای سفارش این محصول با فروشگاه تماس بگیرید.')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/half-zip-gray.jpg" alt="نیم‌زیپ طوسی"><div class="product-info"><h3>نیم‌زیپ طوسی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('halfZip')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/knit-polo-gray.jpg" alt="پلیور یقه‌دار"><div class="product-info"><h3>پلیور یقه‌دار</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('knitPolo')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/polo-cream.jpg" alt="پلیور POLO"><div class="product-info"><h3>پلیور POLO</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('poloCream')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/button-collar-black.jpg" alt="بافت یقه‌دکمه‌خور"><div class="product-info"><h3>بافت یقه‌دکمه‌خور</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('buttonCollar')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/three-cm-navy.jpg" alt="بافت یقه سه‌سانت"><div class="product-info"><h3>بافت یقه سه‌سانت</h3><p>۳,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('threeCm')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/turtleneck-navy.jpg" alt="بافت یقه اسکی"><div class="product-info"><h3>بافت یقه اسکی</h3><p>۳,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('turtleneck')">انتخاب رنگ و سایز</button></div></article>
 <article class="product-card"><img src="images/hooded-knit-charcoal.jpg" alt="بافت کلاه‌دار"><div class="product-info"><h3>بافت کلاه‌دار</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('hooded')">انتخاب رنگ و سایز</button></div></article>
 <article class="product-card"><img src="images/teddy-hoodie-black.jpg" alt="بافت تدی"><div class="product-info"><h3>بافت تدی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('teddy')">انتخاب رنگ و سایز</button></div></article>
 <article class="product-card"><img src="images/crewneck-knit-black.jpg" alt="بافت کلاسیک"><div class="product-info"><h3>بافت کلاسیک</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('crewneck')">انتخاب رنگ و سایز</button></div></article>
@@ -893,7 +198,7 @@ openNewOrder('shirtJacket');
 <section class="category-products" id="category-hoodies">
 <div class="category-top"><h2>دورس و هودی مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
 <div class="sneakers-grid">
-<article class="product-card"><img src="images/blue-grey-hoodie.jpg" alt="هودی آبی با کلاه طوسی"><div class="product-info"><h3>هودی آبی با کلاه طوسی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openOldOrder('bluehoodie')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/blue-grey-hoodie.jpg" alt="هودی آبی"><div class="product-info"><h3>هودی آبی با کلاه طوسی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openOldOrder('bluehoodie')">انتخاب رنگ و سایز</button></div></article>
 <article class="product-card"><img src="images/catch-hoodie-gray.jpg" alt="هودی CATCH"><div class="product-info"><h3>هودی CATCH مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openOldOrder('catch')">انتخاب رنگ و سایز</button></div></article>
 <article class="product-card"><img src="images/fly-high-front.jpg" alt="هودی FLY HIGH"><div class="product-info"><h3>هودی FLY HIGH مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openOldOrder('flyhigh')">انتخاب رنگ و سایز</button></div></article>
 <article class="product-card"><img src="images/knight-sweatshirt-white.jpg" alt="سویشرت شوالیه"><div class="product-info"><h3>سویشرت شوالیه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openOldOrder('knight')">انتخاب رنگ و سایز</button></div></article>
@@ -907,98 +212,57 @@ openNewOrder('shirtJacket');
 <section class="category-products" id="category-outerwear">
 <div class="category-top"><h2>کاپشن مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
 <div class="sneakers-grid">
-<article class="product-card"><img src="images/sweatshirt-classic-black.jpg" alt="سویشرت کلاسیک مشکی"><div class="product-info"><h3>سویشرت کلاسیک مشکی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('sweatshirtClassicBlack')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/sweatshirt-classic-black.jpg" alt="سویشرت کلاسیک"><div class="product-info"><h3>سویشرت کلاسیک مشکی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('sweatshirtClassicBlack')">انتخاب رنگ و سایز</button></div></article>
 <article class="product-card"><img src="images/sweatshirt-pocket-black.jpg" alt="سویشرت پاکتی مشکی"><div class="product-info"><h3>سویشرت پاکتی مشکی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('sweatshirtPocketBlack')">انتخاب رنگ و سایز</button></div></article>
 <article class="product-card"><img src="images/sweatshirt-pocket-navy.jpg" alt="سویشرت پاکتی سرمه‌ای"><div class="product-info"><h3>سویشرت پاکتی سرمه‌ای</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('sweatshirtPocketNavy')">انتخاب رنگ و سایز</button></div></article>
-
-<article class="product-card">
-<img src="images/sweatshirt-oversize-gray.jpg" alt="سویشرت اورسایز مردانه طوسی">
-<div class="product-info">
-<h3>سویشرت اورسایز مردانه</h3>
-<p>۶,۸۰۰,۰۰۰ تومان</p>
-<button class="action-button" onclick="openNewOrder('oversizeSweatshirt')">انتخاب رنگ و سایز</button>
-</div>
-</article>
-
+<article class="product-card"><img src="images/sweatshirt-oversize-gray.jpg" alt="سویشرت اورسایز"><div class="product-info"><h3>سویشرت اورسایز مردانه</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('oversizeSweatshirt')">انتخاب رنگ و سایز</button></div></article>
 <article class="product-card"><img src="images/jacket-men-black.jpg" alt="کاپشن مردانه"><div class="product-info"><h3>کاپشن مردانه</h3><p>۱۰,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jacketMen')">انتخاب رنگ و سایز</button></div></article>
-<article class="product-card"><img src="images/jacket-classic-cream.jpg" alt="کاپشن کلاسیک مردانه"><div class="product-info"><h3>کاپشن کلاسیک مردانه</h3><p>۱۰,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jacketClassic')">انتخاب رنگ و سایز</button></div></article>
-
-<article class="product-card">
-<img src="images/puffer-men-black.jpg" alt="پافر مردانه مشکی">
-<div class="product-info">
-<h3>پافر مردانه</h3>
-<p>۸,۸۰۰,۰۰۰ تومان</p>
-<button class="action-button" onclick="openNewOrder('pufferMen')">انتخاب رنگ و سایز</button>
-</div>
-</article>
-
-<article class="product-card">
-<img src="images/puffer-777-black.jpg" alt="پافر کد ۷۷۷ مشکی">
-<div class="product-info">
-<h3>پافر کد ۷۷۷</h3>
-<p>۸,۸۰۰,۰۰۰ تومان</p>
-<button class="action-button" onclick="openNewOrder('puffer777')">انتخاب رنگ و سایز</button>
-</div>
-</article>
+<article class="product-card"><img src="images/jacket-classic-cream.jpg" alt="کاپشن کلاسیک"><div class="product-info"><h3>کاپشن کلاسیک مردانه</h3><p>۱۰,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jacketClassic')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/puffer-men-black.jpg" alt="پافر مردانه"><div class="product-info"><h3>پافر مردانه</h3><p>۸,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('pufferMen')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/puffer-777-black.jpg" alt="پافر کد ۷۷۷"><div class="product-info"><h3>پافر کد ۷۷۷</h3><p>۸,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('puffer777')">انتخاب رنگ و سایز</button></div></article>
 </div>
 </section>
 
-<div id="new-order" class="order-modal">
-<div class="order-inner">
+<div id="new-order" class="order-modal"><div class="order-inner">
 <button class="back-button" onclick="closeNewOrder()">بازگشت</button>
 <h2 id="new-order-title"></h2>
 <img id="new-order-image" src="" alt="محصول انتخاب‌شده">
-<p class="order-price" id="new-order-price">۶,۸۰۰,۰۰۰ تومان</p>
-<h3>انتخاب رنگ</h3>
-<div class="color-options" id="new-order-colors"></div>
+<p class="order-price" id="new-order-price"></p>
+<h3>انتخاب رنگ</h3><div class="color-options" id="new-order-colors"></div>
 <p id="new-color-label">رنگ انتخابی: انتخاب نشده</p>
 <h3>انتخاب سایز</h3>
 <div class="size-options" id="new-order-sizes">
-<button type="button" onclick="selectNewSize('M')">M</button>
-<button type="button" onclick="selectNewSize('L')">L</button>
-<button type="button" onclick="selectNewSize('XL')">XL</button>
-<button type="button" onclick="selectNewSize('XXL')">XXL</button>
+<button type="button" onclick="selectNewSize('M')">M</button><button type="button" onclick="selectNewSize('L')">L</button><button type="button" onclick="selectNewSize('XL')">XL</button><button type="button" onclick="selectNewSize('XXL')">XXL</button>
 </div>
 <p id="new-size-label">سایز انتخابی: انتخاب نشده</p>
-<h3>تعداد</h3>
-<input id="new-quantity" type="number" min="1" max="20" value="1">
+<h3>تعداد</h3><input id="new-quantity" type="number" min="1" max="20" value="1">
 <button class="order-submit" onclick="addNewToCart()">افزودن به سبد خرید</button>
-</div>
-</div>
+</div></div>
 
-<div id="old-order" class="order-modal">
-<div class="order-inner">
+<div id="old-order" class="order-modal"><div class="order-inner">
 <button class="back-button" onclick="closeOldOrder()">بازگشت</button>
 <h2 id="old-order-title"></h2>
 <img id="old-order-image" src="" alt="محصول انتخاب‌شده">
 <p class="order-price">۶,۸۰۰,۰۰۰ تومان</p>
-<h3>انتخاب رنگ</h3>
-<div class="color-options" id="old-order-colors"></div>
+<h3>انتخاب رنگ</h3><div class="color-options" id="old-order-colors"></div>
 <p id="old-color-label">رنگ انتخابی: انتخاب نشده</p>
 <h3>انتخاب سایز</h3>
 <div class="size-options" id="old-order-sizes">
-<button type="button" onclick="selectOldSize('M')">M</button>
-<button type="button" onclick="selectOldSize('L')">L</button>
-<button type="button" onclick="selectOldSize('XL')">XL</button>
-<button type="button" onclick="selectOldSize('XXL')">XXL</button>
+<button type="button" onclick="selectOldSize('M')">M</button><button type="button" onclick="selectOldSize('L')">L</button><button type="button" onclick="selectOldSize('XL')">XL</button><button type="button" onclick="selectOldSize('XXL')">XXL</button>
 </div>
 <p id="old-size-label">سایز انتخابی: انتخاب نشده</p>
-<h3>تعداد</h3>
-<input id="old-quantity" type="number" min="1" max="20" value="1">
+<h3>تعداد</h3><input id="old-quantity" type="number" min="1" max="20" value="1">
 <button class="order-submit" onclick="addOldToCart()">افزودن به سبد خرید</button>
-</div>
-</div>
+</div></div>
 
 <button class="cart-floating" onclick="openCart()">سبد خرید <span id="cart-count">۰</span></button>
-<div id="men-cart" onclick="cartBackdrop(event)">
-<div class="cart-panel">
+<div id="men-cart" onclick="cartBackdrop(event)"><div class="cart-panel">
 <div class="cart-header"><h2>سبد خرید</h2><button class="cart-close" onclick="closeCart()">بستن</button></div>
 <div id="cart-items"></div>
 <div class="cart-total"><span>مبلغ کل</span><span id="cart-total">۰ تومان</span></div>
 <button class="checkout" onclick="checkoutCart()">ثبت سفارش در واتساپ</button>
 <button class="clear-cart" onclick="clearCart()">خالی کردن سبد خرید</button>
-</div>
-</div>
+</div></div>
 <div id="rose-toast" class="rose-toast"></div>
 
 <script src="cart.js"></script>
@@ -1007,58 +271,26 @@ const WHATSAPP_NUMBER="989120193510";
 const price=6800000;
 
 const newProducts={
-hooded:{name:"بافت کلاه‌دار",colors:{
-charcoal:{name:"ذغالی",image:"images/hooded-knit-charcoal.jpg"},
-cream:{name:"کرم",image:"images/hooded-knit-cream.jpg"},
-gray:{name:"طوسی",image:"images/hooded-knit-gray.jpg"}
-}},
-teddy:{name:"بافت تدی",colors:{
-black:{name:"مشکی",image:"images/teddy-hoodie-black.jpg"},
-cream:{name:"کرم",image:"images/teddy-hoodie-cream.jpg"},
-gray:{name:"طوسی",image:"images/teddy-hoodie-gray.jpg"}
-}},
-crewneck:{name:"بافت کلاسیک",colors:{
-black:{name:"مشکی",image:"images/crewneck-knit-black.jpg"},
-cream:{name:"کرم",image:"images/crewneck-knit-cream.jpg"}
-}},
-cardigan:{name:"ژاکت زاپ‌دار",colors:{
-black:{name:"مشکی",image:"images/distressed-cardigan-black.jpg"},
-cream:{name:"کرم",image:"images/distressed-cardigan-cream.jpg"},
-gray:{name:"طوسی",image:"images/distressed-cardigan-gray.jpg"},
-pistachio:{name:"پسته‌ای",image:"images/distressed-cardigan-pistachio.jpg"}
-}},
-sweatshirtClassicBlack:{name:"سویشرت کلاسیک مشکی",colors:{
-black:{name:"مشکی",image:"images/sweatshirt-classic-black.jpg"}
-}},
-sweatshirtPocketBlack:{name:"سویشرت پاکتی مشکی",colors:{
-black:{name:"مشکی",image:"images/sweatshirt-pocket-black.jpg"}
-}},
-sweatshirtPocketNavy:{name:"سویشرت پاکتی سرمه‌ای",colors:{
-navy:{name:"سرمه‌ای",image:"images/sweatshirt-pocket-navy.jpg"}
-}},
-oversizeSweatshirt:{name:"سویشرت اورسایز مردانه",colors:{
-gray:{name:"طوسی",image:"images/sweatshirt-oversize-gray.jpg"},
-white:{name:"سفید",image:"images/sweatshirt-oversize-white.jpg"}
-}},
-pufferMen:{name:"پافر مردانه",price:8800000,colors:{
-black:{name:"مشکی",image:"images/puffer-men-black.jpg"},
-white:{name:"سفید",image:"images/puffer-men-white.jpg"},
-burgundy:{name:"زرشکی",image:"images/puffer-men-burgundy.jpg"}
-}},
-puffer777:{name:"پافر کد ۷۷۷",price:8800000,colors:{
-white:{name:"سفید",image:"images/puffer-777-white.jpg"},
-black:{name:"مشکی",image:"images/puffer-777-black.jpg"},
-khaki:{name:"خاکی",image:"images/puffer-777-khaki.jpg"}
-}},
-jacketMen:{name:"کاپشن مردانه",price:10800000,colors:{
-black:{name:"مشکی",image:"images/jacket-men-black.jpg"},
-cream:{name:"کرم",image:"images/jacket-men-cream.jpg"}
-}},
-jacketClassic:{name:"کاپشن کلاسیک مردانه",price:10800000,colors:{
-cream:{name:"کرم",image:"images/jacket-classic-cream.jpg"},
-black:{name:"مشکی",image:"images/jacket-classic-black.jpg"},
-brown:{name:"قهوه‌ای",image:"images/jacket-classic-brown.jpg"}
-}}
+hooded:{name:"بافت کلاه‌دار",colors:{charcoal:{name:"ذغالی",image:"images/hooded-knit-charcoal.jpg"},cream:{name:"کرم",image:"images/hooded-knit-cream.jpg"},gray:{name:"طوسی",image:"images/hooded-knit-gray.jpg"}}},
+teddy:{name:"بافت تدی",colors:{black:{name:"مشکی",image:"images/teddy-hoodie-black.jpg"},cream:{name:"کرم",image:"images/teddy-hoodie-cream.jpg"},gray:{name:"طوسی",image:"images/teddy-hoodie-gray.jpg"}}},
+crewneck:{name:"بافت کلاسیک",colors:{black:{name:"مشکی",image:"images/crewneck-knit-black.jpg"},cream:{name:"کرم",image:"images/crewneck-knit-cream.jpg"}}},
+cardigan:{name:"ژاکت زاپ‌دار",colors:{black:{name:"مشکی",image:"images/distressed-cardigan-black.jpg"},cream:{name:"کرم",image:"images/distressed-cardigan-cream.jpg"},gray:{name:"طوسی",image:"images/distressed-cardigan-gray.jpg"},pistachio:{name:"پسته‌ای",image:"images/distressed-cardigan-pistachio.jpg"}}},
+sweatshirtClassicBlack:{name:"سویشرت کلاسیک مشکی",colors:{black:{name:"مشکی",image:"images/sweatshirt-classic-black.jpg"}}},
+sweatshirtPocketBlack:{name:"سویشرت پاکتی مشکی",colors:{black:{name:"مشکی",image:"images/sweatshirt-pocket-black.jpg"}}},
+sweatshirtPocketNavy:{name:"سویشرت پاکتی سرمه‌ای",colors:{navy:{name:"سرمه‌ای",image:"images/sweatshirt-pocket-navy.jpg"}}},
+oversizeSweatshirt:{name:"سویشرت اورسایز مردانه",colors:{gray:{name:"طوسی",image:"images/sweatshirt-oversize-gray.jpg"},white:{name:"سفید",image:"images/sweatshirt-oversize-white.jpg"}}},
+pufferMen:{name:"پافر مردانه",price:8800000,colors:{black:{name:"مشکی",image:"images/puffer-men-black.jpg"},white:{name:"سفید",image:"images/puffer-men-white.jpg"},burgundy:{name:"زرشکی",image:"images/puffer-men-burgundy.jpg"}}},
+puffer777:{name:"پافر کد ۷۷۷",price:8800000,colors:{white:{name:"سفید",image:"images/puffer-777-white.jpg"},black:{name:"مشکی",image:"images/puffer-777-black.jpg"},khaki:{name:"خاکی",image:"images/puffer-777-khaki.jpg"}}},
+jacketMen:{name:"کاپشن مردانه",price:10800000,colors:{black:{name:"مشکی",image:"images/jacket-men-black.jpg"},cream:{name:"کرم",image:"images/jacket-men-cream.jpg"}}},
+jacketClassic:{name:"کاپشن کلاسیک مردانه",price:10800000,colors:{cream:{name:"کرم",image:"images/jacket-classic-cream.jpg"},black:{name:"مشکی",image:"images/jacket-classic-black.jpg"},brown:{name:"قهوه‌ای",image:"images/jacket-classic-brown.jpg"}}},
+halfZip:{name:"نیم‌زیپ طوسی",colors:{gray:{name:"طوسی",image:"images/half-zip-gray.jpg"}}},
+knitPolo:{name:"پلیور یقه‌دار",colors:{gray:{name:"طوسی",image:"images/knit-polo-gray.jpg"}}},
+poloCream:{name:"پلیور POLO",colors:{cream:{name:"کرم",image:"images/polo-cream.jpg"}}},
+buttonCollar:{name:"بافت یقه‌دکمه‌خور",colors:{black:{name:"مشکی",image:"images/button-collar-black.jpg"}}},
+threeCm:{name:"بافت یقه سه‌سانت",price:3800000,colors:{navy:{name:"سرمه‌ای",image:"images/three-cm-navy.jpg"}}},
+turtleneck:{name:"بافت یقه اسکی",price:3800000,colors:{navy:{name:"سرمه‌ای",image:"images/turtleneck-navy.jpg"}}},
+knitCollarShirt:{name:"پیراهن بافت یقه‌دار",colors:{charcoal:{name:"ذغالی",image:"images/shirt-knit-collar-charcoal.jpg"},navy:{name:"سرمه‌ای",image:"images/shirt-knit-collar-navy.jpg"}}},
+shirtJacket:{name:"کت پیراهنی مردانه",colors:{brown:{name:"قهوه‌ای",image:"images/shirt-jacket-brown.jpg"},white:{name:"سفید",image:"images/shirt-jacket-white.jpg"}}}
 };
 
 const oldProducts={
@@ -1072,13 +304,7 @@ afterdark:{name:"دورس AFTER DARK",colors:{black:{name:"مشکی",image:"imag
 longsleeve:{name:"LONG SLEEVE",colors:{black:{name:"مشکی",image:"images/long-sleeve-black.jpg"}}}
 };
 
-let cart=[];
-let currentProduct="";
-let currentColor="";
-let currentSize="";
-let currentOldProduct="";
-let currentOldColor="";
-let currentOldSize="";
+let cart=[],currentProduct="",currentColor="",currentSize="",currentOldProduct="",currentOldColor="",currentOldSize="";
 
 function showCategory(name){
 document.getElementById("men-categories").style.display="none";
@@ -1087,300 +313,155 @@ const target=document.getElementById("category-"+name);
 if(target)target.classList.add("active");
 window.scrollTo(0,0);
 }
-
 function backToCategories(){
 document.querySelectorAll(".category-products").forEach(x=>x.classList.remove("active"));
 document.getElementById("men-categories").style.display="block";
 window.scrollTo(0,0);
 }
-
 function buildColorButtons(containerId,product,callback){
-const area=document.getElementById(containerId);
-area.innerHTML="";
+const area=document.getElementById(containerId);area.innerHTML="";
 Object.entries(product.colors).forEach(([key,color])=>{
 const button=document.createElement("button");
-button.type="button";
-button.dataset.color=key;
-button.textContent=color.name;
-button.onclick=()=>callback(key);
-area.appendChild(button);
+button.type="button";button.dataset.color=key;button.textContent=color.name;
+button.onclick=()=>callback(key);area.appendChild(button);
 });
 }
-
 function openNewOrder(key){
-currentProduct=key;
-currentColor="";
-currentSize="";
-const product=newProducts[key];
+const product=newProducts[key];if(!product)return;
+currentProduct=key;currentColor="";currentSize="";
 document.getElementById("new-order-title").textContent=product.name;
 document.getElementById("new-order-price").textContent=(product.price||price).toLocaleString("fa-IR")+" تومان";
 document.getElementById("new-quantity").value=1;
 document.getElementById("new-color-label").textContent="رنگ انتخابی: انتخاب نشده";
 document.getElementById("new-size-label").textContent="سایز انتخابی: انتخاب نشده";
-document.getElementById("new-order-sizes").querySelectorAll("button").forEach(b=>b.classList.remove("active"));
+document.querySelectorAll("#new-order-sizes button").forEach(b=>b.classList.remove("active"));
 buildColorButtons("new-order-colors",product,selectNewColor);
 document.getElementById("new-order-image").src=Object.values(product.colors)[0].image;
-document.getElementById("new-order").style.display="block";
-document.body.style.overflow="hidden";
+document.getElementById("new-order").style.display="block";document.body.style.overflow="hidden";
 }
-
 function selectNewColor(color){
-const product=newProducts[currentProduct];
-if(!product||!product.colors[color])return;
-currentColor=color;
-const selected=product.colors[color];
+const product=newProducts[currentProduct];if(!product||!product.colors[color])return;
+currentColor=color;const selected=product.colors[color];
 document.getElementById("new-order-image").src=selected.image;
 document.getElementById("new-order-image").alt=product.name+" "+selected.name;
 document.getElementById("new-color-label").textContent="رنگ انتخابی: "+selected.name;
 document.querySelectorAll("#new-order-colors button").forEach(b=>b.classList.toggle("active",b.dataset.color===color));
 }
-
 function selectNewSize(size){
-currentSize=size;
-document.getElementById("new-size-label").textContent="سایز انتخابی: "+size;
+currentSize=size;document.getElementById("new-size-label").textContent="سایز انتخابی: "+size;
 document.querySelectorAll("#new-order-sizes button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
 }
-
-function closeNewOrder(){
-document.getElementById("new-order").style.display="none";
-document.body.style.overflow="";
-}
-
+function closeNewOrder(){document.getElementById("new-order").style.display="none";document.body.style.overflow=""}
 function openOldOrder(key){
-currentOldProduct=key;
-currentOldColor="";
-currentOldSize="";
-const product=oldProducts[key];
+const product=oldProducts[key];if(!product)return;
+currentOldProduct=key;currentOldColor="";currentOldSize="";
 document.getElementById("old-order-title").textContent=product.name;
 document.getElementById("old-quantity").value=1;
 document.getElementById("old-color-label").textContent="رنگ انتخابی: انتخاب نشده";
 document.getElementById("old-size-label").textContent="سایز انتخابی: انتخاب نشده";
-document.getElementById("old-order-sizes").querySelectorAll("button").forEach(b=>b.classList.remove("active"));
+document.querySelectorAll("#old-order-sizes button").forEach(b=>b.classList.remove("active"));
 buildColorButtons("old-order-colors",product,selectOldColor);
 document.getElementById("old-order-image").src=Object.values(product.colors)[0].image;
-document.getElementById("old-order").style.display="block";
-document.body.style.overflow="hidden";
+document.getElementById("old-order").style.display="block";document.body.style.overflow="hidden";
 }
-
 function selectOldColor(color){
-const product=oldProducts[currentOldProduct];
-if(!product||!product.colors[color])return;
-currentOldColor=color;
-const selected=product.colors[color];
+const product=oldProducts[currentOldProduct];if(!product||!product.colors[color])return;
+currentOldColor=color;const selected=product.colors[color];
 document.getElementById("old-order-image").src=selected.image;
 document.getElementById("old-order-image").alt=product.name+" "+selected.name;
 document.getElementById("old-color-label").textContent="رنگ انتخابی: "+selected.name;
 document.querySelectorAll("#old-order-colors button").forEach(b=>b.classList.toggle("active",b.dataset.color===color));
 }
-
 function selectOldSize(size){
-currentOldSize=size;
-document.getElementById("old-size-label").textContent="سایز انتخابی: "+size;
+currentOldSize=size;document.getElementById("old-size-label").textContent="سایز انتخابی: "+size;
 document.querySelectorAll("#old-order-sizes button").forEach(b=>b.classList.toggle("active",b.textContent.trim()===size));
 }
-
-function closeOldOrder(){
-document.getElementById("old-order").style.display="none";
-document.body.style.overflow="";
-}
-
+function closeOldOrder(){document.getElementById("old-order").style.display="none";document.body.style.overflow=""}
 function validQuantity(id){
-const input=document.getElementById(id);
-const value=Number(input.value);
-if(!Number.isInteger(value)||value<1||value>20){
-alert("تعداد باید بین ۱ تا ۲۰ باشد.");
-return 0;
-}
+const value=Number(document.getElementById(id).value);
+if(!Number.isInteger(value)||value<1||value>20){alert("تعداد باید بین ۱ تا ۲۰ باشد.");return 0}
 return value;
 }
-
 function addNewToCart(){
 if(!currentColor)return alert("لطفاً رنگ محصول را انتخاب کنید.");
 if(!currentSize)return alert("لطفاً سایز محصول را انتخاب کنید.");
-const qty=validQuantity("new-quantity");
-if(!qty)return;
-const product=newProducts[currentProduct];
-const selected=product.colors[currentColor];
-addItem({
-product:"men-knit-"+currentProduct,
-id:"men-knit-"+currentProduct,
-name:product.name,
-image:selected.image,
-size:currentSize,
-color:currentColor,
-colorName:selected.name,
-quantity:qty,
-price:product.price||price
-});
-closeNewOrder();
-openCart();
+const qty=validQuantity("new-quantity");if(!qty)return;
+const product=newProducts[currentProduct],selected=product.colors[currentColor];
+addItem({product:"men-knit-"+currentProduct,id:"men-knit-"+currentProduct,name:product.name,image:selected.image,size:currentSize,color:currentColor,colorName:selected.name,quantity:qty,price:product.price||price});
+closeNewOrder();openCart();
 }
-
 function addOldToCart(){
 if(!currentOldColor)return alert("لطفاً رنگ محصول را انتخاب کنید.");
 if(!currentOldSize)return alert("لطفاً سایز محصول را انتخاب کنید.");
-const qty=validQuantity("old-quantity");
-if(!qty)return;
-const product=oldProducts[currentOldProduct];
-const selected=product.colors[currentOldColor];
-addItem({
-product:"men-hoodie-"+currentOldProduct,
-id:"men-hoodie-"+currentOldProduct,
-name:product.name,
-image:selected.image,
-size:currentOldSize,
-color:currentOldColor,
-colorName:selected.name,
-quantity:qty,
-price:price
-});
-closeOldOrder();
-openCart();
+const qty=validQuantity("old-quantity");if(!qty)return;
+const product=oldProducts[currentOldProduct],selected=product.colors[currentOldColor];
+addItem({product:"men-hoodie-"+currentOldProduct,id:"men-hoodie-"+currentOldProduct,name:product.name,image:selected.image,size:currentOldSize,color:currentOldColor,colorName:selected.name,quantity:qty,price:price});
+closeOldOrder();openCart();
 }
-
 function loadSharedCart(){
 try{
-if(window.RosepinaCart&&typeof window.RosepinaCart.load==="function"){
-cart=window.RosepinaCart.load()||[];
-}else{
-cart=JSON.parse(localStorage.getItem("rosepina_shared_cart_v1")||"[]");
-}
+if(window.RosepinaCart&&typeof window.RosepinaCart.load==="function")cart=window.RosepinaCart.load()||[];
+else cart=JSON.parse(localStorage.getItem("rosepina_shared_cart_v1")||"[]");
 }catch(e){cart=[]}
 }
-
 function saveCart(){
-if(window.RosepinaCart&&typeof window.RosepinaCart.save==="function"){
-window.RosepinaCart.save(cart);
-}else{
-localStorage.setItem("rosepina_shared_cart_v1",JSON.stringify(cart));
-}
+if(window.RosepinaCart&&typeof window.RosepinaCart.save==="function")window.RosepinaCart.save(cart);
+else localStorage.setItem("rosepina_shared_cart_v1",JSON.stringify(cart));
 renderCart();
 }
-
 function addItem(item){
 loadSharedCart();
 const old=cart.find(x=>(x.product||x.id)===item.product&&x.size===item.size&&(x.color||"")===(item.color||""));
-if(old){
-old.quantity=Math.min(20,(Number(old.quantity)||0)+item.quantity);
-}else{
-cart.push(item);
+if(old)old.quantity=Math.min(20,(Number(old.quantity)||0)+item.quantity);else cart.push(item);
+saveCart();showToast("محصول با موفقیت به سبد خرید اضافه شد.");
 }
-saveCart();
-showToast("محصول با موفقیت به سبد خرید اضافه شد.");
-}
-
-function money(value){
-return (Number(value)||0).toLocaleString("fa-IR")+" تومان";
-}
-
-function safe(value){
-return String(value??"").replace(/[&<>"']/g,c=>({
-"&":"&amp;",
-"<":"&lt;",
-">":"&gt;",
-'"':"&quot;",
-"'":"&#39;"
-}[c]));
-}
-
+function money(value){return (Number(value)||0).toLocaleString("fa-IR")+" تومان"}
+function safe(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function renderCart(){
 loadSharedCart();
 document.getElementById("cart-count").textContent=cart.reduce((s,x)=>s+(Number(x.quantity)||0),0).toLocaleString("fa-IR");
 const area=document.getElementById("cart-items");
-if(!cart.length){
-area.innerHTML='<div class="cart-empty">سبد خرید شما خالی است.</div>';
-document.getElementById("cart-total").textContent="۰ تومان";
-return;
-}
+if(!cart.length){area.innerHTML='<div class="cart-empty">سبد خرید شما خالی است.</div>';document.getElementById("cart-total").textContent="۰ تومان";return}
 area.innerHTML=cart.map((x,i)=>`
 <div class="cart-item">
 <div style="display:flex;gap:12px;align-items:flex-start">
 ${x.image?`<img src="${safe(x.image)}" alt="" style="width:75px;height:75px;object-fit:cover;border-radius:6px">`:""}
-<div>
-<h3>${safe(x.name||x.product||"محصول")}</h3>
+<div><h3>${safe(x.name||x.product||"محصول")}</h3>
 <p>رنگ: ${safe(x.colorName||"—")} | سایز: ${safe(x.size||"—")}</p>
 <p>${money(x.price)} × ${x.quantity}</p>
-<div class="cart-item-actions">
-<button onclick="changeQty(${i},1)">+</button>
-<span>${x.quantity}</span>
-<button onclick="changeQty(${i},-1)">−</button>
-<button onclick="removeItem(${i})">حذف</button>
-</div>
-</div>
-</div>
-<div class="cart-item-price">${money(Number(x.price)*Number(x.quantity))}</div>
+<div class="cart-item-actions"><button onclick="changeQty(${i},1)">+</button><span>${x.quantity}</span><button onclick="changeQty(${i},-1)">−</button><button onclick="removeItem(${i})">حذف</button></div>
+</div></div><div class="cart-item-price">${money(Number(x.price)*Number(x.quantity))}</div>
 </div>`).join("");
 document.getElementById("cart-total").textContent=money(cart.reduce((s,x)=>s+(Number(x.price)||0)*(Number(x.quantity)||0),0));
 }
-
 function changeQty(i,n){
-loadSharedCart();
-if(!cart[i])return;
+loadSharedCart();if(!cart[i])return;
 cart[i].quantity=(Number(cart[i].quantity)||0)+n;
 if(cart[i].quantity<1)cart.splice(i,1);
 if(cart[i]&&cart[i].quantity>20)cart[i].quantity=20;
 saveCart();
 }
-
-function removeItem(i){
-loadSharedCart();
-cart.splice(i,1);
-saveCart();
-}
-
+function removeItem(i){loadSharedCart();cart.splice(i,1);saveCart()}
 function clearCart(){
-loadSharedCart();
-if(!cart.length)return;
-if(confirm("سبد خرید خالی شود؟")){
-cart=[];
-saveCart();
+loadSharedCart();if(!cart.length)return;
+if(confirm("سبد خرید خالی شود؟")){cart=[];saveCart()}
 }
-}
-
-function openCart(){
-renderCart();
-document.getElementById("men-cart").classList.add("open");
-document.body.style.overflow="hidden";
-}
-
-function closeCart(){
-document.getElementById("men-cart").classList.remove("open");
-document.body.style.overflow="";
-}
-
-function cartBackdrop(e){
-if(e.target.id==="men-cart")closeCart();
-}
-
+function openCart(){renderCart();document.getElementById("men-cart").classList.add("open");document.body.style.overflow="hidden"}
+function closeCart(){document.getElementById("men-cart").classList.remove("open");document.body.style.overflow=""}
+function cartBackdrop(e){if(e.target.id==="men-cart")closeCart()}
 function checkoutCart(){
-loadSharedCart();
-if(!cart.length)return alert("سبد خرید خالی است.");
-const lines=cart.map((x,i)=>
-(i+1)+". "+(x.name||x.product||"محصول")+
-"\nرنگ: "+(x.colorName||"—")+
-"\nسایز: "+(x.size||"—")+
-"\nتعداد: "+x.quantity+
-"\nقیمت: "+money(Number(x.price)*Number(x.quantity))
-);
+loadSharedCart();if(!cart.length)return alert("سبد خرید خالی است.");
+const lines=cart.map((x,i)=>(i+1)+". "+(x.name||x.product||"محصول")+"\nرنگ: "+(x.colorName||"—")+"\nسایز: "+(x.size||"—")+"\nتعداد: "+x.quantity+"\nقیمت: "+money(Number(x.price)*Number(x.quantity)));
 const total=cart.reduce((s,x)=>s+(Number(x.price)||0)*(Number(x.quantity)||0),0);
-const message="سلام، برای ثبت سفارش از ROSEPINA پیام می‌دهم.\n\n"+
-lines.join("\n\n")+
-"\n\nمبلغ کل: "+money(total)+
-"\nلطفاً موجودی و نحوه ارسال را تأیید کنید.";
+const message="سلام، برای ثبت سفارش از ROSEPINA پیام می‌دهم.\n\n"+lines.join("\n\n")+"\n\nمبلغ کل: "+money(total)+"\nلطفاً موجودی و نحوه ارسال را تأیید کنید.";
 window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
 }
-
 function showToast(message){
-const toast=document.getElementById("rose-toast");
-toast.textContent=message;
-toast.classList.add("show");
+const toast=document.getElementById("rose-toast");toast.textContent=message;toast.classList.add("show");
 setTimeout(()=>toast.classList.remove("show"),2500);
 }
-
 window.addEventListener("rosepina-cart-updated",renderCart);
-window.addEventListener("storage",function(e){
-if(e.key==="rosepina_shared_cart_v1")renderCart();
-});
+window.addEventListener("storage",e=>{if(e.key==="rosepina_shared_cart_v1")renderCart()});
 renderCart();
 </script>
 </body>
