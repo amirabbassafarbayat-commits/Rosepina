@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -172,7 +171,14 @@ body>header a:last-child{font-size:12px!important}
 </div>
 </section>
 
-<section class="category-products" id="category-outerwear"><div class="category-top"><h2>پافر و کاپشن مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
+<section class="category-products" id="category-outerwear">
+<div class="category-top"><h2>پافر، کاپشن و سویشرت مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
+<div class="sneakers-grid">
+<article class="product-card"><img src="images/sweatshirt-classic-black.jpg" alt="سویشرت کلاسیک مشکی"><div class="product-info"><h3>سویشرت کلاسیک مشکی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('sweatshirtClassicBlack')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/sweatshirt-pocket-black.jpg" alt="سویشرت پاکتی مشکی"><div class="product-info"><h3>سویشرت پاکتی مشکی</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('sweatshirtPocketBlack')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/sweatshirt-pocket-navy.jpg" alt="سویشرت پاکتی سرمه‌ای"><div class="product-info"><h3>سویشرت پاکتی سرمه‌ای</h3><p>۶,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('sweatshirtPocketNavy')">انتخاب رنگ و سایز</button></div></article>
+</div>
+</section>
 
 <div id="new-order" class="order-modal">
 <div class="order-inner">
@@ -257,6 +263,15 @@ black:{name:"مشکی",image:"images/distressed-cardigan-black.jpg"},
 cream:{name:"کرم",image:"images/distressed-cardigan-cream.jpg"},
 gray:{name:"طوسی",image:"images/distressed-cardigan-gray.jpg"},
 pistachio:{name:"پسته‌ای",image:"images/distressed-cardigan-pistachio.jpg"}
+}},
+sweatshirtClassicBlack:{name:"سویشرت کلاسیک مشکی",colors:{
+black:{name:"مشکی",image:"images/sweatshirt-classic-black.jpg"}
+}},
+sweatshirtPocketBlack:{name:"سویشرت پاکتی مشکی",colors:{
+black:{name:"مشکی",image:"images/sweatshirt-pocket-black.jpg"}
+}},
+sweatshirtPocketNavy:{name:"سویشرت پاکتی سرمه‌ای",colors:{
+navy:{name:"سرمه‌ای",image:"images/sweatshirt-pocket-navy.jpg"}
 }}
 };
 
