@@ -8,6 +8,30 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
+  body>.hero{
+margin:0!important;
+padding:0!important;
+overflow:hidden!important;
+background:none!important;
+background-image:none!important;
+position:relative;
+}
+
+body>.hero::before,
+body>.hero::after{
+content:none!important;
+display:none!important;
+background:none!important;
+}
+
+body>.hero img{
+display:block!important;
+width:100%!important;
+height:auto!important;
+margin:0!important;
+padding:0!important;
+object-fit:contain!important;
+}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;font-family:"Vazirmatn",sans-serif;color:#292929;background:#f5f0e9}
 button,input{font-family:inherit}
