@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -75,6 +74,8 @@ body>header a:last-child{white-space:nowrap}
 .color-options button[data-color=khaki]{--swatch:#b3a17a}
 .color-options button[data-color=burgundy]{--swatch:#782c3b}
 .color-options button[data-color=pistachio]{--swatch:#a7ad82}
+.color-options button[data-color=gold]{--swatch:#c9a34d}
+.color-options button[data-color=roseGold]{--swatch:#b76e79}
 .color-options button.active{background:#29251f;color:#fff;border-color:#b09266;box-shadow:0 0 0 3px #b092662b;transform:translateY(-2px)}
 .size-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
 .size-options button{padding:13px 8px;border:1px solid #ded2c1;border-radius:7px;background:#fffdf9;color:#514637;font-size:14px;font-weight:800;transition:.2s}
@@ -174,7 +175,18 @@ body>header a:last-child{font-size:12px!important}
 </section>
 
 <section class="category-products" id="category-pants"><div class="category-top"><h2>شلوار</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
-<section class="category-products" id="category-sunglasses"><div class="category-top"><h2>عینک آفتابی</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
+
+<section class="category-products" id="category-sunglasses">
+<div class="category-top"><h2>عینک آفتابی</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
+<div class="sneakers-grid">
+<article class="product-card"><img src="images/maybach-rose-gold.jpg" alt="Maybach Rose Gold"><div class="product-info"><h3>Maybach Rose Gold</h3><p>۱,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('maybachRoseGold')">انتخاب رنگ</button></div></article>
+<article class="product-card"><img src="images/lacoste-brown-sunglasses.jpg" alt="Lacoste Brown Sunglasses"><div class="product-info"><h3>Lacoste Brown Sunglasses</h3><p>۱,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('lacosteBrown')">انتخاب رنگ</button></div></article>
+<article class="product-card"><img src="images/maybach-brown-sunglasses.jpg" alt="Maybach Brown Sunglasses"><div class="product-info"><h3>Maybach Brown Sunglasses</h3><p>۱,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('maybachBrown')">انتخاب رنگ</button></div></article>
+<article class="product-card"><img src="images/maybach-round-gold-sunglasses.jpg" alt="Maybach Round Gold Sunglasses"><div class="product-info"><h3>Maybach Round Gold Sunglasses</h3><p>۱,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('maybachRoundGold')">انتخاب رنگ</button></div></article>
+<article class="product-card"><img src="images/black-sunglasses.jpg" alt="Black Sunglasses"><div class="product-info"><h3>Black Sunglasses</h3><p>۱,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('blackSunglasses')">انتخاب رنگ</button></div></article>
+</div>
+</section>
+
 <section class="category-products" id="category-sets"><div class="category-top"><h2>ست لباس</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
 <section class="category-products" id="category-shorts"><div class="category-top"><h2>شلوارک</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
 <section class="category-products" id="category-tshirts"><div class="category-top"><h2>رکابی و تیشرت</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
@@ -233,7 +245,7 @@ body>header a:last-child{font-size:12px!important}
 <p class="order-price" id="new-order-price"></p>
 <h3>انتخاب رنگ</h3><div class="color-options" id="new-order-colors"></div>
 <p id="new-color-label">رنگ انتخابی: انتخاب نشده</p>
-<h3>انتخاب سایز</h3>
+<h3 id="new-size-heading">انتخاب سایز</h3>
 <div class="size-options" id="new-order-sizes">
 <button type="button" onclick="selectNewSize('M')">M</button><button type="button" onclick="selectNewSize('L')">L</button><button type="button" onclick="selectNewSize('XL')">XL</button><button type="button" onclick="selectNewSize('XXL')">XXL</button>
 </div>
@@ -295,7 +307,13 @@ buttonCollar:{name:"بافت یقه‌دکمه‌خور",colors:{black:{name:"م
 threeCm:{name:"بافت یقه سه‌سانت",price:3800000,colors:{navy:{name:"سرمه‌ای",image:"images/three-cm-navy.jpg"}}},
 turtleneck:{name:"بافت یقه اسکی",price:3800000,colors:{navy:{name:"سرمه‌ای",image:"images/turtleneck-navy.jpg"}}},
 knitCollarShirt:{name:"پیراهن بافت یقه‌دار",colors:{charcoal:{name:"ذغالی",image:"images/shirt-knit-collar-charcoal.jpg"},navy:{name:"سرمه‌ای",image:"images/shirt-knit-collar-navy.jpg"}}},
-shirtJacket:{name:"کت پیراهنی مردانه",colors:{brown:{name:"قهوه‌ای",image:"images/shirt-jacket-brown.jpg"},white:{name:"سفید",image:"images/shirt-jacket-white.jpg"}}}
+shirtJacket:{name:"کت پیراهنی مردانه",colors:{brown:{name:"قهوه‌ای",image:"images/shirt-jacket-brown.jpg"},white:{name:"سفید",image:"images/shirt-jacket-white.jpg"}}},
+
+maybachRoseGold:{name:"Maybach Rose Gold",price:1800000,colors:{roseGold:{name:"رزگلد",image:"images/maybach-rose-gold.jpg"}}},
+lacosteBrown:{name:"Lacoste Brown Sunglasses",price:1800000,colors:{brown:{name:"قهوه‌ای",image:"images/lacoste-brown-sunglasses.jpg"}}},
+maybachBrown:{name:"Maybach Brown Sunglasses",price:1800000,colors:{brown:{name:"قهوه‌ای",image:"images/maybach-brown-sunglasses.jpg"}}},
+maybachRoundGold:{name:"Maybach Round Gold Sunglasses",price:1800000,colors:{gold:{name:"طلایی",image:"images/maybach-round-gold-sunglasses.jpg"}}},
+blackSunglasses:{name:"Black Sunglasses",price:1800000,colors:{black:{name:"مشکی",image:"images/black-sunglasses.jpg"}}}
 };
 
 const oldProducts={
@@ -308,6 +326,8 @@ whiteart:{name:"دورس WHITE ART",colors:{white:{name:"سفید",image:"images
 afterdark:{name:"دورس AFTER DARK",colors:{black:{name:"مشکی",image:"images/after-dark.jpg"}}},
 longsleeve:{name:"LONG SLEEVE",colors:{black:{name:"مشکی",image:"images/long-sleeve-black.jpg"}}}
 };
+
+const sunglassesProducts=["maybachRoseGold","lacosteBrown","maybachBrown","maybachRoundGold","blackSunglasses"];
 
 let cart=[],currentProduct="",currentColor="",currentSize="",currentOldProduct="",currentOldColor="",currentOldSize="";
 
@@ -333,12 +353,18 @@ button.onclick=()=>callback(key);area.appendChild(button);
 }
 function openNewOrder(key){
 const product=newProducts[key];if(!product)return;
+const isSunglasses=sunglassesProducts.includes(key);
 currentProduct=key;currentColor="";currentSize="";
 document.getElementById("new-order-title").textContent=product.name;
 document.getElementById("new-order-price").textContent=(product.price||price).toLocaleString("fa-IR")+" تومان";
 document.getElementById("new-quantity").value=1;
 document.getElementById("new-color-label").textContent="رنگ انتخابی: انتخاب نشده";
 document.getElementById("new-size-label").textContent="سایز انتخابی: انتخاب نشده";
+
+document.getElementById("new-size-heading").style.display=isSunglasses?"none":"";
+document.getElementById("new-order-sizes").style.display=isSunglasses?"none":"";
+document.getElementById("new-size-label").style.display=isSunglasses?"none":"";
+
 document.querySelectorAll("#new-order-sizes button").forEach(b=>b.classList.remove("active"));
 buildColorButtons("new-order-colors",product,selectNewColor);
 document.getElementById("new-order-image").src=Object.values(product.colors)[0].image;
@@ -388,11 +414,12 @@ if(!Number.isInteger(value)||value<1||value>20){alert("تعداد باید بی�
 return value;
 }
 function addNewToCart(){
+const isSunglasses=sunglassesProducts.includes(currentProduct);
 if(!currentColor)return alert("لطفاً رنگ محصول را انتخاب کنید.");
-if(!currentSize)return alert("لطفاً سایز محصول را انتخاب کنید.");
+if(!isSunglasses&&!currentSize)return alert("لطفاً سایز محصول را انتخاب کنید.");
 const qty=validQuantity("new-quantity");if(!qty)return;
 const product=newProducts[currentProduct],selected=product.colors[currentColor];
-addItem({product:"men-knit-"+currentProduct,id:"men-knit-"+currentProduct,name:product.name,image:selected.image,size:currentSize,color:currentColor,colorName:selected.name,quantity:qty,price:product.price||price});
+addItem({product:"men-knit-"+currentProduct,id:"men-knit-"+currentProduct,name:product.name,image:selected.image,size:isSunglasses?"بدون سایزبندی":currentSize,color:currentColor,colorName:selected.name,quantity:qty,price:product.price||price});
 closeNewOrder();openCart();
 }
 function addOldToCart(){
