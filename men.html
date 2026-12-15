@@ -378,6 +378,77 @@ body>header a:last-child{font-size:12px!important}
     transform:none;
   }
 }
+  /* ROSEPINA - Compact Luxury Intro */
+
+.intro{
+  position:relative;
+  margin:0;
+  padding:12px 15px 10px;
+  background:#f5f0e9;
+  text-align:center;
+  border-bottom:1px solid #e8dfd2;
+}
+
+.intro strong{
+  display:block;
+  font-family:Arial,sans-serif;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:4px;
+  color:#a18459;
+  margin-bottom:5px;
+}
+
+.intro p{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  margin:0;
+  font-size:14px;
+  font-weight:600;
+  color:#302b24;
+  letter-spacing:.2px;
+}
+
+.intro p::before,
+.intro p::after{
+  content:"";
+  display:block;
+  width:24px;
+  height:1px;
+  background:#b99a6b;
+}
+
+.categories{
+  padding-top:12px;
+}
+
+@media(max-width:700px){
+  .intro{
+    padding:9px 12px 8px;
+  }
+
+  .intro strong{
+    font-size:9px;
+    letter-spacing:3px;
+    margin-bottom:3px;
+  }
+
+  .intro p{
+    font-size:12px;
+    gap:7px;
+  }
+
+  .intro p::before,
+  .intro p::after{
+    width:17px;
+  }
+
+  .categories{
+    padding-top:9px;
+  }
+}
 </style>
 </head>
 <body>
