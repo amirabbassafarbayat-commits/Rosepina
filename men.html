@@ -115,6 +115,269 @@ body>header a:last-child{font-size:12px!important}
 .category-products,.categories{padding:22px 4% 45px}
 .category-top h2{font-size:18px}
 }
+  /* ROSEPINA - Luxury Product Sections */
+
+.category-products{
+  background:
+    radial-gradient(ellipse at top, #fffaf3 0%, #f5f0e9 65%);
+  padding:45px 5% 70px;
+  position:relative;
+  animation:sectionReveal .55s ease both;
+}
+
+.category-products.active{
+  display:block;
+}
+
+@keyframes sectionReveal{
+  from{
+    opacity:0;
+    transform:translateY(18px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.category-top{
+  position:relative;
+  padding:0 0 22px;
+  margin-bottom:30px;
+  border-bottom:1px solid #ded2c1;
+}
+
+.category-top h2{
+  font-size:25px;
+  font-weight:800;
+  color:#29251f;
+  margin:0;
+  position:relative;
+  padding-right:17px;
+}
+
+.category-top h2::before{
+  content:"";
+  position:absolute;
+  right:0;
+  top:5px;
+  width:4px;
+  height:29px;
+  border-radius:5px;
+  background:linear-gradient(180deg,#c7a46b,#8d7046);
+}
+
+.category-top h2::after{
+  content:"ROSEPINA COLLECTION";
+  display:block;
+  direction:ltr;
+  text-align:right;
+  font-family:Arial,sans-serif;
+  font-size:9px;
+  letter-spacing:3px;
+  color:#a58a64;
+  font-weight:600;
+  margin-top:7px;
+}
+
+.back-button{
+  border:1px solid #cbb99e;
+  background:#fffaf3;
+  color:#715d43;
+  border-radius:30px;
+  padding:10px 20px;
+  transition:all .25s ease;
+}
+
+.back-button:hover{
+  background:#29251f;
+  color:#fff;
+  border-color:#29251f;
+  transform:translateX(-3px);
+}
+
+.sneakers-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:24px;
+}
+
+.product-card,
+.sneaker-card{
+  position:relative;
+  border:1px solid #e8dfd2;
+  border-radius:5px;
+  background:#fffdf9;
+  overflow:hidden;
+  min-width:0;
+  box-shadow:0 5px 18px rgba(67,49,26,.045);
+  transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease;
+}
+
+.product-card:hover,
+.sneaker-card:hover{
+  transform:translateY(-7px);
+  border-color:#cbb28c;
+  box-shadow:0 16px 35px rgba(67,49,26,.12);
+}
+
+.product-card img,
+.sneaker-card img{
+  width:100%;
+  aspect-ratio:1/1.12;
+  object-fit:cover;
+  display:block;
+  background:#eee9e1;
+  transition:transform .6s cubic-bezier(.2,.7,.2,1);
+}
+
+.product-card:hover img,
+.sneaker-card:hover img{
+  transform:scale(1.055);
+}
+
+.product-info,
+.sneaker-info{
+  padding:18px 15px 20px;
+  text-align:center;
+  background:linear-gradient(180deg,#fffdf9,#f9f5ee);
+  position:relative;
+}
+
+.product-info h3,
+.sneaker-info h3{
+  font-size:14px;
+  font-weight:700;
+  color:#302b24;
+  line-height:1.9;
+  margin:0 0 9px;
+}
+
+.product-info p,
+.sneaker-info p{
+  display:inline-block;
+  color:#9a7849;
+  background:#f4ecdf;
+  border:1px solid #eadbc5;
+  border-radius:30px;
+  padding:6px 13px;
+  font-size:12px;
+  font-weight:800;
+  margin:0 0 14px;
+}
+
+.product-info .action-button,
+.sneaker-info button{
+  display:block;
+  width:100%;
+  border:1px solid #29251f;
+  border-radius:3px;
+  background:#29251f;
+  color:#fff;
+  padding:13px 10px;
+  font-size:12px;
+  font-weight:600;
+  transition:all .3s ease;
+}
+
+.product-info .action-button:hover,
+.sneaker-info button:hover{
+  background:#b09266;
+  border-color:#b09266;
+  color:#fff;
+}
+
+.product-info .action-button:disabled{
+  background:#aaa;
+  border-color:#aaa;
+}
+
+.empty-message{
+  border:1px solid #e7dccb;
+  background:#fffdf9;
+  border-radius:5px;
+  padding:65px 15px;
+  color:#9a876e;
+  box-shadow:0 8px 25px rgba(67,49,26,.04);
+}
+
+@media(max-width:700px){
+  .category-products{
+    padding:30px 4% 55px;
+  }
+
+  .category-top{
+    margin-bottom:22px;
+    padding-bottom:17px;
+  }
+
+  .category-top h2{
+    font-size:19px;
+  }
+
+  .category-top h2::before{
+    height:24px;
+  }
+
+  .category-top h2::after{
+    font-size:8px;
+    letter-spacing:2px;
+  }
+
+  .sneakers-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:13px;
+  }
+
+  .product-card,
+  .sneaker-card{
+    border-radius:4px;
+  }
+
+  .product-card img,
+  .sneaker-card img{
+    aspect-ratio:1/1.15;
+  }
+
+  .product-info,
+  .sneaker-info{
+    padding:12px 8px 14px;
+  }
+
+  .product-info h3,
+  .sneaker-info h3{
+    font-size:12px;
+  }
+
+  .product-info p,
+  .sneaker-info p{
+    font-size:11px;
+    padding:5px 9px;
+  }
+
+  .product-info .action-button,
+  .sneaker-info button{
+    font-size:11px;
+    padding:11px 5px;
+  }
+
+  .back-button{
+    padding:8px 13px;
+    font-size:12px;
+  }
+}
+
+@media(hover:none){
+  .product-card:hover,
+  .sneaker-card:hover{
+    transform:none;
+  }
+
+  .product-card:hover img,
+  .sneaker-card:hover img{
+    transform:none;
+  }
+}
 </style>
 </head>
 <body>
