@@ -129,8 +129,30 @@ body>header a:last-child{font-size:12px!important}
 </section>
 
 <section class="category-products" id="category-shirts">
-<div class="category-top"><h2>پیراهن مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
-<div class="empty-message">برای مشاهده و سفارش پیراهن با فروشگاه تماس بگیرید.</div>
+<div class="category-top">
+<h2>پیراهن مردانه</h2>
+<button class="back-button" onclick="backToCategories()">بازگشت</button>
+</div>
+
+<div class="sneakers-grid">
+<article class="product-card">
+<img src="images/shirt-knit-collar-charcoal.jpg" alt="پیراهن بافت یقه‌دار">
+<div class="product-info">
+<h3>پیراهن بافت یقه‌دار</h3>
+<p>۶,۸۰۰,۰۰۰ تومان</p>
+<button class="action-button" onclick="
+newProducts.knitCollarShirt={
+name:'پیراهن بافت یقه‌دار',
+colors:{
+charcoal:{name:'ذغالی',image:'images/shirt-knit-collar-charcoal.jpg'},
+navy:{name:'سرمه‌ای',image:'images/shirt-knit-collar-navy.jpg'}
+}
+};
+openNewOrder('knitCollarShirt');
+">انتخاب رنگ و سایز</button>
+</div>
+</article>
+</div>
 </section>
 
 <section class="category-products" id="category-pants"><div class="category-top"><h2>شلوار</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
