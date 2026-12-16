@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -67,6 +66,7 @@ body>header a:last-child{white-space:nowrap}
 .color-options button[data-color=black]{--swatch:#171717}
 .color-options button[data-color=white]{--swatch:#fff}
 .color-options button[data-color=cream]{--swatch:#e9ddc7}
+.color-options button[data-color=ivory]{--swatch:#e9ddc7}
 .color-options button[data-color=gray]{--swatch:#929292}
 .color-options button[data-color=charcoal]{--swatch:#454545}
 .color-options button[data-color=navy]{--swatch:#172b4d}
@@ -77,6 +77,7 @@ body>header a:last-child{white-space:nowrap}
 .color-options button[data-color=pistachio]{--swatch:#a7ad82}
 .color-options button[data-color=gold]{--swatch:#c9a34d}
 .color-options button[data-color=roseGold]{--swatch:#b76e79}
+.color-options button[data-color=sadri]{--swatch:#8f9b83}
 .color-options button.active{background:#29251f;color:#fff;border-color:#b09266;box-shadow:0 0 0 3px #b092662b;transform:translateY(-2px)}
 .size-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
 .size-options button{padding:13px 8px;border:1px solid #ded2c1;border-radius:7px;background:#fffdf9;color:#514637;font-size:14px;font-weight:800;transition:.2s}
@@ -136,10 +137,12 @@ body>header a:last-child{font-size:12px!important}
 </style>
 </head>
 <body>
+
 <header>
 <a href="index.html"><img src="logo.svg" alt="ROSEPINA"></a>
 <a href="index.html">بازگشت به صفحه اصلی ↗</a>
 </header>
+
 <section class="hero"><img src="images/men-banner.png" alt="کالکشن مردانه"></section>
 
 <section class="categories" id="men-categories">
@@ -176,8 +179,10 @@ body>header a:last-child{font-size:12px!important}
 </section>
 
 <section class="category-products" id="category-pants">
-<div class="category-top"><h2>شلوار جین مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
+<div class="category-top"><h2>شلوار مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
 <div class="sneakers-grid">
+
+<!-- شلوارهای جین قبلی -->
 <article class="product-card"><img src="images/jeans-b1.jpg" alt="شلوار جین نیم‌بگ B1"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B1</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB1')">انتخاب سایز</button></div></article>
 <article class="product-card"><img src="images/jeans-b2.jpg" alt="شلوار جین نیم‌بگ B2"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B2</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB2')">انتخاب سایز</button></div></article>
 <article class="product-card"><img src="images/jeans-b3.jpg" alt="شلوار جین نیم‌بگ ذغالی B3"><div class="product-info"><h3>شلوار جین نیم‌بگ ذغالی – کد B3</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB3')">انتخاب سایز</button></div></article>
@@ -189,6 +194,19 @@ body>header a:last-child{font-size:12px!important}
 <article class="product-card"><img src="images/jeans-b9.jpg" alt="شلوار جین نیم‌بگ B9"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B9</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB9')">انتخاب سایز</button></div></article>
 <article class="product-card"><img src="images/jeans-b10.jpg" alt="شلوار جین نیم‌بگ B10"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B10</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB10')">انتخاب سایز</button></div></article>
 <article class="product-card"><img src="images/jeans-b11.jpg" alt="شلوار جین نیم‌بگ B11"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B11</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB11')">انتخاب سایز</button></div></article>
+
+<!-- ۱۰ مدل شلوار جدید -->
+<article class="product-card"><img src="images/pants-6638-white.jpg" alt="شلوار کد ۶۶۳۸"><div class="product-info"><h3>شلوار کد ۶۶۳۸</h3><p>۴,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('pants6638')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/pants-8053-black.jpg" alt="شلوار کد ۸۰۵۳"><div class="product-info"><h3>شلوار کد ۸۰۵۳</h3><p>۴,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('pants8053')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/pants-61686-black.jpg" alt="شلوار کد ۶۱۶۸۶"><div class="product-info"><h3>شلوار کد ۶۱۶۸۶</h3><p>۴,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('pants61686')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/pants-m155-ivory.jpg" alt="شلوار کد M155"><div class="product-info"><h3>شلوار کد M155</h3><p>۴,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('pantsM155')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/pants-6378-black.jpg" alt="شلوار کد ۶۳۷۸"><div class="product-info"><h3>شلوار کد ۶۳۷۸</h3><p>۴,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('pants6378')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/pants-m117-black.jpg" alt="شلوار کد M117"><div class="product-info"><h3>شلوار کد M117</h3><p>۴,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('pantsM117')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/pants-66079-black.jpg" alt="شلوار کد ۶۶۰۷۹"><div class="product-info"><h3>شلوار کد ۶۶۰۷۹</h3><p>۴,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('pants66079')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/pants-6228-black.jpg" alt="شلوار کد ۶۲۲۸"><div class="product-info"><h3>شلوار کد ۶۲۲۸</h3><p>۴,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('pants6228')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/pants-6607-ivory.jpg" alt="شلوار کد ۶۶۰۷"><div class="product-info"><h3>شلوار کد ۶۶۰۷</h3><p>۴,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('pants6607')">انتخاب رنگ و سایز</button></div></article>
+<article class="product-card"><img src="images/pants-6609-black.jpg" alt="شلوار کد ۶۶۰۹"><div class="product-info"><h3>شلوار کد ۶۶۰۹</h3><p>۴,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('pants6609')">انتخاب رنگ و سایز</button></div></article>
+
 </div>
 </section>
 
@@ -287,6 +305,7 @@ body>header a:last-child{font-size:12px!important}
 </div></div>
 
 <button class="cart-floating" onclick="openCart()">سبد خرید <span id="cart-count">۰</span></button>
+
 <div id="men-cart" onclick="cartBackdrop(event)"><div class="cart-panel">
 <div class="cart-header"><h2>سبد خرید</h2><button class="cart-close" onclick="closeCart()">بستن</button></div>
 <div id="cart-items"></div>
@@ -331,6 +350,7 @@ maybachBrown:{name:"Maybach Brown Sunglasses",price:1800000,colors:{brown:{name:
 maybachRoundGold:{name:"Maybach Round Gold Sunglasses",price:1800000,colors:{gold:{name:"طلایی",image:"images/maybach-round-gold-sunglasses.jpg"}}},
 blackSunglasses:{name:"Black Sunglasses",price:1800000,colors:{black:{name:"مشکی",image:"images/black-sunglasses.jpg"}}},
 
+/* شلوارهای جین قبلی */
 jeansB1:{name:"شلوار جین نیم‌بگ – کد B1",price:5800000,colors:{default:{name:"",image:"images/jeans-b1.jpg"}}},
 jeansB2:{name:"شلوار جین نیم‌بگ – کد B2",price:5800000,colors:{default:{name:"",image:"images/jeans-b2.jpg"}}},
 jeansB3:{name:"شلوار جین نیم‌بگ ذغالی – کد B3",price:5800000,colors:{default:{name:"",image:"images/jeans-b3.jpg"}}},
@@ -341,7 +361,19 @@ jeansB7:{name:"شلوار جین نیم‌بگ – کد B7",price:5800000,colors
 jeansB8:{name:"شلوار جین نیم‌بگ – کد B8",price:5800000,colors:{default:{name:"",image:"images/jeans-b8.jpg"}}},
 jeansB9:{name:"شلوار جین نیم‌بگ – کد B9",price:5800000,colors:{default:{name:"",image:"images/jeans-b9.jpg"}}},
 jeansB10:{name:"شلوار جین نیم‌بگ – کد B10",price:5800000,colors:{default:{name:"",image:"images/jeans-b10.jpg"}}},
-jeansB11:{name:"شلوار جین نیم‌بگ – کد B11",price:5800000,colors:{default:{name:"",image:"images/jeans-b11.jpg"}}}
+jeansB11:{name:"شلوار جین نیم‌بگ – کد B11",price:5800000,colors:{default:{name:"",image:"images/jeans-b11.jpg"}}},
+
+/* ۱۰ مدل شلوار جدید */
+pants6638:{name:"شلوار کد ۶۶۳۸",price:4800000,colors:{white:{name:"سفید",image:"images/pants-6638-white.jpg"},black:{name:"مشکی",image:"images/pants-6638-black.jpg"}}},
+pants8053:{name:"شلوار کد ۸۰۵۳",price:4800000,colors:{black:{name:"مشکی",image:"images/pants-8053-black.jpg"},sadri:{name:"صدری",image:"images/pants-8053-sadri.jpg"}}},
+pants61686:{name:"شلوار کد ۶۱۶۸۶",price:4800000,colors:{black:{name:"مشکی",image:"images/pants-61686-black.jpg"}}},
+pantsM155:{name:"شلوار کد M155",price:4800000,colors:{ivory:{name:"شیری",image:"images/pants-m155-ivory.jpg"},gray:{name:"طوسی",image:"images/pants-m155-gray.jpg"}}},
+pants6378:{name:"شلوار کد ۶۳۷۸",price:4800000,colors:{black:{name:"مشکی",image:"images/pants-6378-black.jpg"}}},
+pantsM117:{name:"شلوار کد M117",price:4800000,colors:{black:{name:"مشکی",image:"images/pants-m117-black.jpg"}}},
+pants66079:{name:"شلوار کد ۶۶۰۷۹",price:4800000,colors:{black:{name:"مشکی",image:"images/pants-66079-black.jpg"}}},
+pants6228:{name:"شلوار کد ۶۲۲۸",price:4800000,colors:{black:{name:"مشکی",image:"images/pants-6228-black.jpg"}}},
+pants6607:{name:"شلوار کد ۶۶۰۷",price:4800000,colors:{ivory:{name:"شیری",image:"images/pants-6607-ivory.jpg"},black:{name:"مشکی",image:"images/pants-6607-black.jpg"}}},
+pants6609:{name:"شلوار کد ۶۶۰۹",price:4800000,colors:{black:{name:"مشکی",image:"images/pants-6609-black.jpg"}}}
 };
 
 const oldProducts={
@@ -357,6 +389,8 @@ longsleeve:{name:"LONG SLEEVE",colors:{black:{name:"مشکی",image:"images/long
 
 const sunglassesProducts=["maybachRoseGold","lacosteBrown","maybachBrown","maybachRoundGold","blackSunglasses"];
 const jeansProducts=["jeansB1","jeansB2","jeansB3","jeansB4","jeansB5","jeansB6","jeansB7","jeansB8","jeansB9","jeansB10","jeansB11"];
+const pantsProducts=["pants6638","pants8053","pants61686","pantsM155","pants6378","pantsM117","pants66079","pants6228","pants6607","pants6609"];
+const numericSizePants=["pants6638","pants8053","pants66079"];
 
 let cart=[],currentProduct="",currentColor="",currentSize="",currentOldProduct="",currentOldColor="",currentOldSize="";
 
@@ -384,6 +418,9 @@ function openNewOrder(key){
 const product=newProducts[key];if(!product)return;
 const isSunglasses=sunglassesProducts.includes(key);
 const isJeans=jeansProducts.includes(key);
+const isPants=pantsProducts.includes(key);
+const isNumericPants=numericSizePants.includes(key);
+
 currentProduct=key;currentColor="";currentSize="";
 document.getElementById("new-order-title").textContent=product.name;
 document.getElementById("new-order-price").textContent=(product.price||price).toLocaleString("fa-IR")+" تومان";
@@ -402,6 +439,8 @@ document.getElementById("new-size-label").style.display=isSunglasses?"none":"";
 const sizeArea=document.getElementById("new-order-sizes");
 if(isJeans){
 sizeArea.innerHTML=[29,30,31,32,33,34,35,36].map(s=>`<button type="button" onclick="selectNewSize('${s}')">${s}</button>`).join("");
+}else if(isNumericPants){
+sizeArea.innerHTML=[30,31,32,33,34].map(s=>`<button type="button" onclick="selectNewSize('${s}')">${s}</button>`).join("");
 }else{
 sizeArea.innerHTML=["M","L","XL","XXL"].map(s=>`<button type="button" onclick="selectNewSize('${s}')">${s}</button>`).join("");
 }
@@ -465,14 +504,19 @@ return value;
 function addNewToCart(){
 const isSunglasses=sunglassesProducts.includes(currentProduct);
 const isJeans=jeansProducts.includes(currentProduct);
+const isPants=pantsProducts.includes(currentProduct);
+
 if(!isSunglasses&&!isJeans&&!currentColor)return alert("لطفاً رنگ محصول را انتخاب کنید.");
 if(!isSunglasses&&!currentSize)return alert("لطفاً سایز محصول را انتخاب کنید.");
+
 const qty=validQuantity("new-quantity");if(!qty)return;
 const product=newProducts[currentProduct];
 const selected=product.colors[isJeans?"default":currentColor];
+const cartProductId=isPants?"men-pants-"+currentProduct:"men-knit-"+currentProduct;
+
 addItem({
-product:"men-knit-"+currentProduct,
-id:"men-knit-"+currentProduct,
+product:cartProductId,
+id:cartProductId,
 name:product.name,
 image:selected.image,
 size:isSunglasses?"بدون سایزبندی":currentSize,
