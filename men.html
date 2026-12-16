@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -174,7 +175,22 @@ body>header a:last-child{font-size:12px!important}
 </div>
 </section>
 
-<section class="category-products" id="category-pants"><div class="category-top"><h2>شلوار</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div><div class="empty-message">محصولات این دسته به‌زودی اضافه می‌شوند.</div></section>
+<section class="category-products" id="category-pants">
+<div class="category-top"><h2>شلوار جین مردانه</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
+<div class="sneakers-grid">
+<article class="product-card"><img src="images/jeans-b1.jpg" alt="شلوار جین نیم‌بگ B1"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B1</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB1')">انتخاب سایز</button></div></article>
+<article class="product-card"><img src="images/jeans-b2.jpg" alt="شلوار جین نیم‌بگ B2"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B2</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB2')">انتخاب سایز</button></div></article>
+<article class="product-card"><img src="images/jeans-b3.jpg" alt="شلوار جین نیم‌بگ ذغالی B3"><div class="product-info"><h3>شلوار جین نیم‌بگ ذغالی – کد B3</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB3')">انتخاب سایز</button></div></article>
+<article class="product-card"><img src="images/jeans-b4.jpg" alt="شلوار جین نیم‌بگ B4"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B4</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB4')">انتخاب سایز</button></div></article>
+<article class="product-card"><img src="images/jeans-b5.jpg" alt="شلوار جین نیم‌بگ B5"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B5</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB5')">انتخاب سایز</button></div></article>
+<article class="product-card"><img src="images/jeans-b6.jpg" alt="شلوار جین نیم‌بگ B6"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B6</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB6')">انتخاب سایز</button></div></article>
+<article class="product-card"><img src="images/jeans-b7.jpg" alt="شلوار جین نیم‌بگ B7"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B7</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB7')">انتخاب سایز</button></div></article>
+<article class="product-card"><img src="images/jeans-b8.jpg" alt="شلوار جین نیم‌بگ B8"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B8</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB8')">انتخاب سایز</button></div></article>
+<article class="product-card"><img src="images/jeans-b9.jpg" alt="شلوار جین نیم‌بگ B9"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B9</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB9')">انتخاب سایز</button></div></article>
+<article class="product-card"><img src="images/jeans-b10.jpg" alt="شلوار جین نیم‌بگ B10"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B10</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB10')">انتخاب سایز</button></div></article>
+<article class="product-card"><img src="images/jeans-b11.jpg" alt="شلوار جین نیم‌بگ B11"><div class="product-info"><h3>شلوار جین نیم‌بگ – کد B11</h3><p>۵,۸۰۰,۰۰۰ تومان</p><button class="action-button" onclick="openNewOrder('jeansB11')">انتخاب سایز</button></div></article>
+</div>
+</section>
 
 <section class="category-products" id="category-sunglasses">
 <div class="category-top"><h2>عینک آفتابی</h2><button class="back-button" onclick="backToCategories()">بازگشت</button></div>
@@ -243,7 +259,7 @@ body>header a:last-child{font-size:12px!important}
 <h2 id="new-order-title"></h2>
 <img id="new-order-image" src="" alt="محصول انتخاب‌شده">
 <p class="order-price" id="new-order-price"></p>
-<h3>انتخاب رنگ</h3><div class="color-options" id="new-order-colors"></div>
+<h3 id="new-color-heading">انتخاب رنگ</h3><div class="color-options" id="new-order-colors"></div>
 <p id="new-color-label">رنگ انتخابی: انتخاب نشده</p>
 <h3 id="new-size-heading">انتخاب سایز</h3>
 <div class="size-options" id="new-order-sizes">
@@ -313,7 +329,19 @@ maybachRoseGold:{name:"Maybach Rose Gold",price:1800000,colors:{roseGold:{name:"
 lacosteBrown:{name:"Lacoste Brown Sunglasses",price:1800000,colors:{brown:{name:"قهوه‌ای",image:"images/lacoste-brown-sunglasses.jpg"}}},
 maybachBrown:{name:"Maybach Brown Sunglasses",price:1800000,colors:{brown:{name:"قهوه‌ای",image:"images/maybach-brown-sunglasses.jpg"}}},
 maybachRoundGold:{name:"Maybach Round Gold Sunglasses",price:1800000,colors:{gold:{name:"طلایی",image:"images/maybach-round-gold-sunglasses.jpg"}}},
-blackSunglasses:{name:"Black Sunglasses",price:1800000,colors:{black:{name:"مشکی",image:"images/black-sunglasses.jpg"}}}
+blackSunglasses:{name:"Black Sunglasses",price:1800000,colors:{black:{name:"مشکی",image:"images/black-sunglasses.jpg"}}},
+
+jeansB1:{name:"شلوار جین نیم‌بگ – کد B1",price:5800000,colors:{default:{name:"",image:"images/jeans-b1.jpg"}}},
+jeansB2:{name:"شلوار جین نیم‌بگ – کد B2",price:5800000,colors:{default:{name:"",image:"images/jeans-b2.jpg"}}},
+jeansB3:{name:"شلوار جین نیم‌بگ ذغالی – کد B3",price:5800000,colors:{default:{name:"",image:"images/jeans-b3.jpg"}}},
+jeansB4:{name:"شلوار جین نیم‌بگ – کد B4",price:5800000,colors:{default:{name:"",image:"images/jeans-b4.jpg"}}},
+jeansB5:{name:"شلوار جین نیم‌بگ – کد B5",price:5800000,colors:{default:{name:"",image:"images/jeans-b5.jpg"}}},
+jeansB6:{name:"شلوار جین نیم‌بگ – کد B6",price:5800000,colors:{default:{name:"",image:"images/jeans-b6.jpg"}}},
+jeansB7:{name:"شلوار جین نیم‌بگ – کد B7",price:5800000,colors:{default:{name:"",image:"images/jeans-b7.jpg"}}},
+jeansB8:{name:"شلوار جین نیم‌بگ – کد B8",price:5800000,colors:{default:{name:"",image:"images/jeans-b8.jpg"}}},
+jeansB9:{name:"شلوار جین نیم‌بگ – کد B9",price:5800000,colors:{default:{name:"",image:"images/jeans-b9.jpg"}}},
+jeansB10:{name:"شلوار جین نیم‌بگ – کد B10",price:5800000,colors:{default:{name:"",image:"images/jeans-b10.jpg"}}},
+jeansB11:{name:"شلوار جین نیم‌بگ – کد B11",price:5800000,colors:{default:{name:"",image:"images/jeans-b11.jpg"}}}
 };
 
 const oldProducts={
@@ -328,6 +356,7 @@ longsleeve:{name:"LONG SLEEVE",colors:{black:{name:"مشکی",image:"images/long
 };
 
 const sunglassesProducts=["maybachRoseGold","lacosteBrown","maybachBrown","maybachRoundGold","blackSunglasses"];
+const jeansProducts=["jeansB1","jeansB2","jeansB3","jeansB4","jeansB5","jeansB6","jeansB7","jeansB8","jeansB9","jeansB10","jeansB11"];
 
 let cart=[],currentProduct="",currentColor="",currentSize="",currentOldProduct="",currentOldColor="",currentOldSize="";
 
@@ -354,6 +383,7 @@ button.onclick=()=>callback(key);area.appendChild(button);
 function openNewOrder(key){
 const product=newProducts[key];if(!product)return;
 const isSunglasses=sunglassesProducts.includes(key);
+const isJeans=jeansProducts.includes(key);
 currentProduct=key;currentColor="";currentSize="";
 document.getElementById("new-order-title").textContent=product.name;
 document.getElementById("new-order-price").textContent=(product.price||price).toLocaleString("fa-IR")+" تومان";
@@ -361,14 +391,33 @@ document.getElementById("new-quantity").value=1;
 document.getElementById("new-color-label").textContent="رنگ انتخابی: انتخاب نشده";
 document.getElementById("new-size-label").textContent="سایز انتخابی: انتخاب نشده";
 
+document.getElementById("new-color-heading").style.display=isJeans?"none":"";
+document.getElementById("new-order-colors").style.display=isJeans?"none":"";
+document.getElementById("new-color-label").style.display=isJeans?"none":"";
+
 document.getElementById("new-size-heading").style.display=isSunglasses?"none":"";
 document.getElementById("new-order-sizes").style.display=isSunglasses?"none":"";
 document.getElementById("new-size-label").style.display=isSunglasses?"none":"";
 
+const sizeArea=document.getElementById("new-order-sizes");
+if(isJeans){
+sizeArea.innerHTML=[29,30,31,32,33,34,35,36].map(s=>`<button type="button" onclick="selectNewSize('${s}')">${s}</button>`).join("");
+}else{
+sizeArea.innerHTML=["M","L","XL","XXL"].map(s=>`<button type="button" onclick="selectNewSize('${s}')">${s}</button>`).join("");
+}
+
 document.querySelectorAll("#new-order-sizes button").forEach(b=>b.classList.remove("active"));
+
+if(isJeans){
+currentColor="default";
+}else{
 buildColorButtons("new-order-colors",product,selectNewColor);
+}
+
 document.getElementById("new-order-image").src=Object.values(product.colors)[0].image;
-document.getElementById("new-order").style.display="block";document.body.style.overflow="hidden";
+document.getElementById("new-order-image").alt=product.name;
+document.getElementById("new-order").style.display="block";
+document.body.style.overflow="hidden";
 }
 function selectNewColor(color){
 const product=newProducts[currentProduct];if(!product||!product.colors[color])return;
@@ -415,11 +464,23 @@ return value;
 }
 function addNewToCart(){
 const isSunglasses=sunglassesProducts.includes(currentProduct);
-if(!currentColor)return alert("لطفاً رنگ محصول را انتخاب کنید.");
+const isJeans=jeansProducts.includes(currentProduct);
+if(!isSunglasses&&!isJeans&&!currentColor)return alert("لطفاً رنگ محصول را انتخاب کنید.");
 if(!isSunglasses&&!currentSize)return alert("لطفاً سایز محصول را انتخاب کنید.");
 const qty=validQuantity("new-quantity");if(!qty)return;
-const product=newProducts[currentProduct],selected=product.colors[currentColor];
-addItem({product:"men-knit-"+currentProduct,id:"men-knit-"+currentProduct,name:product.name,image:selected.image,size:isSunglasses?"بدون سایزبندی":currentSize,color:currentColor,colorName:selected.name,quantity:qty,price:product.price||price});
+const product=newProducts[currentProduct];
+const selected=product.colors[isJeans?"default":currentColor];
+addItem({
+product:"men-knit-"+currentProduct,
+id:"men-knit-"+currentProduct,
+name:product.name,
+image:selected.image,
+size:isSunglasses?"بدون سایزبندی":currentSize,
+color:isJeans?"":currentColor,
+colorName:isJeans?"—":selected.name,
+quantity:qty,
+price:product.price||price
+});
 closeNewOrder();openCart();
 }
 function addOldToCart(){
